@@ -20,7 +20,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 22008
+  score: 22054
 - id: huggingface-model-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: text-to-image
@@ -40,7 +40,7 @@
     - endpoints_compatible
     - diffusers:FluxPipeline
     - region:us
-  score: 16424
+  score: 16433
 - id: huggingface-model-deepseek-ai/DeepSeek-R1
   title: deepseek-ai/DeepSeek-R1
   summary: text-generation
@@ -65,7 +65,7 @@
     - fp8
     - deploy:sagemaker
     - region:us
-  score: 14494
+  score: 14496
 - id: huggingface-model-Lightricks/LTX-2.5
   title: Lightricks/LTX-2.5
   summary: image-to-video
@@ -107,7 +107,7 @@
     - arxiv:2601.03233
     - license:other
     - region:us
-  score: 13871
+  score: 13956
 - id: huggingface-model-moonshotai/Kimi-K3
   title: moonshotai/Kimi-K3
   summary: image-text-to-text
@@ -131,7 +131,7 @@
     - 8-bit
     - deploy:sagemaker
     - region:us
-  score: 12035
+  score: 12039
 - id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
   title: meta-llama/Llama-3.1-8B-Instruct
   summary: text-generation
@@ -170,7 +170,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 9206
+  score: 9210
 - id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
   title: stabilityai/stable-diffusion-xl-base-1.0
   summary: text-to-image
@@ -197,7 +197,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 8520
+  score: 8524
 - id: huggingface-model-facebook/sam3
   title: facebook/sam3
   summary: mask-generation
@@ -220,7 +220,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 8460
+  score: 8509
 - id: huggingface-model-Qwen/Qwen3.8-Flash-Next
   title: Qwen/Qwen3.8-Flash-Next
   summary: image-text-to-text
@@ -239,7 +239,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 7640
+  score: 7663
 - id: huggingface-model-hexgrad/Kokoro-82M
   title: hexgrad/Kokoro-82M
   summary: text-to-speech
@@ -259,7 +259,7 @@
     - doi:10.57967/hf/4329
     - license:apache-2.0
     - region:us
-  score: 7570
+  score: 7575
 - id: huggingface-model-MiniMaxAI/MiniMax-H3
   title: MiniMaxAI/MiniMax-H3
   summary: image-text-to-video
@@ -296,7 +296,7 @@
     - nl
     - license:other
     - region:us
-  score: 7466
+  score: 7490
 - id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
   title: unsloth/Qwen3.8-27B-GGUF
   summary: gguf, qwen3_5, unsloth
@@ -318,7 +318,7 @@
     - region:us
     - imatrix
     - conversational
-  score: 7215
+  score: 7240
 - id: huggingface-model-CompVis/stable-diffusion-v1-4
   title: CompVis/stable-diffusion-v1-4
   summary: text-to-image
@@ -367,7 +367,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 7028
+  score: 7030
 - id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
   title: deepseek-ai/DeepSeek-V4.1-Flash-1017
   summary: image-text-to-text
@@ -392,7 +392,36 @@
     - deploy:azure
     - region:us
     - azure
-  score: 6875
+  score: 6914
+- id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
+  title: meta-llama/Meta-Llama-3-8B-Instruct
+  summary: text-generation
+  details: >-
+    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3,
+    conversational, en, license:llama3, eval-results, text-generation-inference,
+    endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
+  url: https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - llama
+    - text-generation
+    - facebook
+    - meta
+    - pytorch
+    - llama-3
+    - conversational
+    - en
+    - license:llama3
+    - eval-results
+    - text-generation-inference
+    - endpoints_compatible
+    - deploy:sagemaker
+    - deploy:azure
+    - region:us
+    - azure
+  score: 6893
 - id: huggingface-model-openai/whisper-large-v3
   title: openai/whisper-large-v3
   summary: automatic-speech-recognition
@@ -522,36 +551,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 6865
-- id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
-  title: meta-llama/Meta-Llama-3-8B-Instruct
-  summary: text-generation
-  details: >-
-    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3,
-    conversational, en, license:llama3, eval-results, text-generation-inference,
-    endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
-  url: https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - llama
-    - text-generation
-    - facebook
-    - meta
-    - pytorch
-    - llama-3
-    - conversational
-    - en
-    - license:llama3
-    - eval-results
-    - text-generation-inference
-    - endpoints_compatible
-    - deploy:sagemaker
-    - deploy:azure
-    - region:us
-    - azure
-  score: 6853
+  score: 6867
 - id: huggingface-model-meta-llama/Meta-Llama-3-8B
   title: meta-llama/Meta-Llama-3-8B
   summary: text-generation
@@ -577,7 +577,29 @@
     - endpoints_compatible
     - region:us
     - deploy:sagemaker
-  score: 6823
+  score: 6826
+- id: huggingface-model-thinkingmachines/Inkling-2-Mini
+  title: thinkingmachines/Inkling-2-Mini
+  summary: image-text-to-text
+  details: >-
+    Model · transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe,
+    license:apache-2.0, eval-results, endpoints_compatible, 8-bit, modelopt, region:us
+  url: https://huggingface.co/thinkingmachines/Inkling-2-Mini
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - inkling2_loop
+    - image-text-to-text
+    - conversational
+    - moe
+    - license:apache-2.0
+    - eval-results
+    - endpoints_compatible
+    - 8-bit
+    - modelopt
+    - region:us
+  score: 6732
 - id: huggingface-model-xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
   title: xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic
   summary: text-generation
@@ -625,29 +647,7 @@
     - license:apache-2.0
     - endpoints_compatible
     - region:us
-  score: 6695
-- id: huggingface-model-thinkingmachines/Inkling-2-Mini
-  title: thinkingmachines/Inkling-2-Mini
-  summary: image-text-to-text
-  details: >-
-    Model · transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe,
-    license:apache-2.0, eval-results, endpoints_compatible, 8-bit, modelopt, region:us
-  url: https://huggingface.co/thinkingmachines/Inkling-2-Mini
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - inkling2_loop
-    - image-text-to-text
-    - conversational
-    - moe
-    - license:apache-2.0
-    - eval-results
-    - endpoints_compatible
-    - 8-bit
-    - modelopt
-    - region:us
-  score: 6636
+  score: 6698
 - id: huggingface-model-autotrust/AutoTrust-Decider-Pro-Vision-27B
   title: autotrust/AutoTrust-Decider-Pro-Vision-27B
   summary: image-text-to-text
@@ -757,7 +757,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 6201
+  score: 6219
 - id: huggingface-model-convaiinnovations/laya
   title: convaiinnovations/laya
   summary: text-classification
@@ -787,7 +787,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 6031
+  score: 6033
 - id: huggingface-model-abenzerps/Qwen-Image-2.1-Turbo-Quantized
   title: abenzerps/Qwen-Image-2.1-Turbo-Quantized
   summary: text-to-image
@@ -811,29 +811,36 @@
     - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
     - license:other
     - region:us
-  score: 6007
-- id: huggingface-model-deepseek-ai/DeepSeek-V4-Pro
-  title: deepseek-ai/DeepSeek-V4-Pro
-  summary: text-generation
+  score: 6010
+- id: huggingface-model-pyannote/speaker-diarization-3.1
+  title: pyannote/speaker-diarization-3.1
+  summary: automatic-speech-recognition
   details: >-
-    Model · transformers, safetensors, deepseek_v4, text-generation, arxiv:2606.19348, license:mit,
-    eval-results, endpoints_compatible, 8-bit, fp8, deploy:sagemaker, region:us
-  url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+    Model · pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker,
+    speaker-diarization, speaker-change-detection, voice-activity-detection,
+    overlapped-speech-detection, automatic-speech-recognition, arxiv:2111.14448, arxiv:2012.01477,
+    license:mit, endpoints_compatible, region:us
+  url: https://huggingface.co/pyannote/speaker-diarization-3.1
   source: huggingface
   tags:
-    - transformers
-    - safetensors
-    - deepseek_v4
-    - text-generation
-    - arxiv:2606.19348
+    - pyannote-audio
+    - pyannote
+    - pyannote-audio-pipeline
+    - audio
+    - voice
+    - speech
+    - speaker
+    - speaker-diarization
+    - speaker-change-detection
+    - voice-activity-detection
+    - overlapped-speech-detection
+    - automatic-speech-recognition
+    - arxiv:2111.14448
+    - arxiv:2012.01477
     - license:mit
-    - eval-results
     - endpoints_compatible
-    - 8-bit
-    - fp8
-    - deploy:sagemaker
     - region:us
-  score: 5747
+  score: 5750
 - id: huggingface-space-enzostvs/deepsite
   title: enzostvs/deepsite
   summary: docker, region:us
@@ -863,7 +870,7 @@
     - eval:math
     - region:us
     - llm
-  score: 14174
+  score: 14175
 - id: huggingface-space-jbilcke-hf/ai-comic-factory
   title: jbilcke-hf/ai-comic-factory
   summary: docker, region:us
@@ -893,7 +900,7 @@
   tags:
     - gradio
     - region:us
-  score: 9590
+  score: 9589
 - id: huggingface-space-mteb/leaderboard
   title: mteb/leaderboard
   summary: docker, leaderboard, region:us
@@ -904,7 +911,7 @@
     - docker
     - leaderboard
     - region:us
-  score: 7796
+  score: 7797
 - id: huggingface-space-dalle-mini/dalle-mini
   title: dalle-mini/dalle-mini
   summary: static, region:us
@@ -989,7 +996,7 @@
   tags:
     - static
     - region:us
-  score: 4163
+  score: 4164
 - id: huggingface-space-mrfakename/Z-Image-Turbo
   title: mrfakename/Z-Image-Turbo
   summary: gradio, mcp-server, region:us
@@ -1060,7 +1067,7 @@
   tags:
     - gradio
     - region:us
-  score: 3570
+  score: 3572
 - id: huggingface-space-tencent/Hunyuan3D-2
   title: tencent/Hunyuan3D-2
   summary: gradio, region:us
@@ -1070,7 +1077,7 @@
   tags:
     - gradio
     - region:us
-  score: 3452
+  score: 3451
 - id: huggingface-space-HuggingFaceTB/smol-training-playbook
   title: HuggingFaceTB/smol-training-playbook
   summary: docker, research-article-template, research paper
@@ -1097,7 +1104,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3356
+  score: 3361
 - id: huggingface-space-akhaliq/anycoder
   title: akhaliq/anycoder
   summary: docker, region:us
@@ -1117,4 +1124,4 @@
   tags:
     - gradio
     - region:us
-  score: 3023
+  score: 3029
