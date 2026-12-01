@@ -1,0 +1,263 @@
+- id: arxiv-2611.37942v1
+  title: 'PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37942v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:58:10.000Z'
+- id: arxiv-2611.37917v1
+  title: 'Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37917v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-11-27T18:52:43.000Z'
+- id: arxiv-2611.37906v1
+  title: A Proactive Longitudinal Clinical Agent for ICU Monitoring
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37906v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:48:28.000Z'
+- id: arxiv-2611.37880v1
+  title: The Role of Recurrent Memory in Event-Based Vision
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37880v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:32:25.000Z'
+- id: arxiv-2611.37877v1
+  title: >-
+    EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for
+    Echocardiography Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37877v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:31:14.000Z'
+- id: arxiv-2611.37857v1
+  title: Monitoring Activations for Real-Time Detection of Cyber Misuse
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37857v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:12:13.000Z'
+- id: arxiv-2611.37841v1
+  title: Generalization, Explainability and Limitation of Weight-Space Programming
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37841v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:03:35.000Z'
+- id: arxiv-2611.37839v1
+  title: A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37839v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T18:02:29.000Z'
+- id: arxiv-2611.37838v1
+  title: 'GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37838v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-11-27T18:00:24.000Z'
+- id: arxiv-2611.37828v1
+  title: Explanation-Guided Distillation for Human-Aligned LLM-Judges
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37828v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-11-27T17:52:26.000Z'
+- id: arxiv-2611.37761v1
+  title: 'Semantic Network Management: What Standardized APIs Leave Unsaid, and What It Costs AI Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37761v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-11-27T17:01:51.000Z'
+- id: arxiv-2611.37746v1
+  title: 'HistXLS: Cross-Lingual Text Summarization of Historical Documents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37746v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T16:54:34.000Z'
+- id: arxiv-2611.37738v1
+  title: Scaling Engram Inference with Tiered CXL Memory and Cross-Block Execution
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37738v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T16:51:07.000Z'
+- id: arxiv-2611.37699v1
+  title: 'From Space to Math: Teaching MLLMs to Abstract Spatial Reasoning as Mathematics'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37699v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T16:22:02.000Z'
+- id: arxiv-2611.37680v1
+  title: 'Human Reviewers'' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37680v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-11-27T16:14:44.000Z'
+- id: arxiv-2611.37670v1
+  title: 'SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37670v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T16:06:37.000Z'
+- id: arxiv-2611.37668v1
+  title: 'SongSculpt: Plan-Conditioned Fine-Grained Song Generation via Structured Temporal Planning'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37668v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T16:06:25.000Z'
+- id: arxiv-2611.37664v1
+  title: A Comparative Reproducibility Study of Jev and Leading Reranking Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37664v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T16:03:03.000Z'
+- id: arxiv-2611.37612v1
+  title: Critical Model Lifecycle Dependency for Scientific Progress
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37612v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T15:33:05.000Z'
+- id: arxiv-2611.37610v1
+  title: 'AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37610v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T15:32:12.000Z'
+- id: arxiv-2611.37603v1
+  title: The Growth Constant for Multichains in Young's Lattice
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37603v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T15:25:37.000Z'
+- id: arxiv-2611.37596v1
+  title: >-
+    Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas
+    and Audience Engagement
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37596v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T15:17:17.000Z'
+- id: arxiv-2611.37569v1
+  title: 'How Audio-Visual LLMs Build Their Words: Tracing Generated-Token Logits across Modalities'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37569v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-11-27T14:56:17.000Z'
+- id: arxiv-2611.37561v1
+  title: 'DMTP: A Better First Token for Block Drafting via MTP'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37561v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-11-27T14:53:23.000Z'
+- id: arxiv-2611.37553v1
+  title: >-
+    ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large
+    Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2611.37553v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-11-27T14:47:11.000Z'
