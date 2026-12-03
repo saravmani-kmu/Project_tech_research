@@ -1,0 +1,276 @@
+- id: arxiv-2612.04357v1
+  title: Grounded Policy Learning for Computer Use Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04357v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T18:59:45.000Z'
+- id: arxiv-2612.04349v1
+  title: >-
+    Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative
+    Trajectories for 4D Understanding
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04349v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T18:59:03.000Z'
+- id: arxiv-2612.04312v1
+  title: >-
+    Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in
+    Frontline Encounters of the AI Kind
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04312v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T18:41:52.000Z'
+- id: arxiv-2612.04309v1
+  title: 'Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04309v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T18:40:59.000Z'
+- id: arxiv-2612.04257v1
+  title: 'Crashtral: A Foundation Model for Full-Vehicle Crash Simulation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04257v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T18:02:05.000Z'
+- id: arxiv-2612.04162v1
+  title: 'DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04162v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T16:55:51.000Z'
+- id: arxiv-2612.04126v1
+  title: 'Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04126v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T16:35:06.000Z'
+- id: arxiv-2612.04116v1
+  title: 'JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04116v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T16:28:35.000Z'
+- id: arxiv-2612.04106v1
+  title: >-
+    Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT
+    Cold-Start to Reinforcement Learning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04106v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T16:24:56.000Z'
+- id: arxiv-2612.04095v1
+  title: AgenticRei:A Holistic Security Framework for Agentic AI Systems
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04095v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-02T16:17:26.000Z'
+- id: arxiv-2612.04093v1
+  title: 'Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04093v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T16:15:54.000Z'
+- id: arxiv-2612.04074v1
+  title: 'MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04074v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T16:07:42.000Z'
+- id: arxiv-2612.04034v1
+  title: Sequential Stopping Rules for LLM Reasoning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04034v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T15:42:20.000Z'
+- id: arxiv-2612.04010v1
+  title: >-
+    OOM@GermEval Shared Task 2026: Classical ML, ModernGBERT, and Few-Shot LLMs for German Offensive
+    Language Detection
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.04010v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T15:32:34.000Z'
+- id: arxiv-2612.03993v1
+  title: A probabilistic operator framework for epistemological control in large language models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03993v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T15:20:14.000Z'
+- id: arxiv-2612.03981v1
+  title: >-
+    From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization
+    Framework for Math Word Problem Generation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03981v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T15:11:18.000Z'
+- id: arxiv-2612.03979v1
+  title: >-
+    Financial News and Next-Day Equity Returns: A Controlled Study of Text Representations,
+    Automatic News Selection, and LLM Forecasts
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03979v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T15:08:01.000Z'
+- id: arxiv-2612.03978v1
+  title: Multilingual Content Production with AI Assistance
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03978v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T15:07:24.000Z'
+- id: arxiv-2612.03972v1
+  title: >-
+    The Value of the CT in the Scores: A Text-Only Baseline and a Multimodal LLM CT Reader on
+    CT-SpatialVQA
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03972v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T15:05:26.000Z'
+- id: arxiv-2612.03971v1
+  title: Toward Information-Aware and Verifiable Agentic Systems for Software Engineering
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03971v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-02T15:04:33.000Z'
+- id: arxiv-2612.03968v1
+  title: Agentic program search for primordial black hole models in single-field inflation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03968v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-02T15:03:48.000Z'
+- id: arxiv-2612.03907v1
+  title: 'Recurloop Transformer: Superposition Across Depth and Tokens'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03907v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T14:25:40.000Z'
+- id: arxiv-2612.03867v1
+  title: 'EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03867v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-02T13:59:22.000Z'
+- id: arxiv-2612.03856v1
+  title: 'AutoCache: Agent-Designed Caching for Image and Video Generation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03856v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-02T13:52:08.000Z'
+- id: arxiv-2612.03849v1
+  title: Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.03849v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-02T13:48:21.000Z'
