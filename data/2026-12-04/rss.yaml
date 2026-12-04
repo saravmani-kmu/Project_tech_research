@@ -1,4 +1,20 @@
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Expanding AI access for California’s public servants
+  summary: >-
+    Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform
+    fee per user and 50% off usage. Learn how to request a quote.
+  details: >-
+    Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform
+    fee per user and 50% off usage. Learn how to request a quote.
+  url: https://openai.com/index/expanding-ai-access-california-government
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-12-04T16:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: How we measure alignment
   summary: >-
     We measure alignment through static evals, monitoring during training and deployment, and
@@ -256,14 +272,10 @@
   score: 0
   publishedAt: '2026-11-24T11:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Clay helps sales teams win with Codex and ChatGPT
-  summary: >-
-    ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market
-    plays, with GPT-6 models handling the reasoning.
-  details: >-
-    ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market
-    plays, with GPT-6 models handling the reasoning.
-  url: https://openai.com/business/customer-stories/clay-plugins-openai
+  title: How iFood scales coding agents across 15,000 repositories
+  summary: ''
+  details: ''
+  url: https://openai.com/business/customer-stories/ifood
   source: rss
   tags:
     - genai
@@ -272,10 +284,14 @@
   score: 0
   publishedAt: '2026-11-24T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How iFood scales coding agents across 15,000 repositories
-  summary: ''
-  details: ''
-  url: https://openai.com/business/customer-stories/ifood
+  title: Clay helps sales teams win with Codex and ChatGPT
+  summary: >-
+    ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market
+    plays, with GPT-6 models handling the reasoning.
+  details: >-
+    ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market
+    plays, with GPT-6 models handling the reasoning.
+  url: https://openai.com/business/customer-stories/clay-plugins-openai
   source: rss
   tags:
     - genai
@@ -446,22 +462,6 @@
   score: 0
   publishedAt: '2026-11-19T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Deploying Daybreak Red
-  summary: >-
-    Explore a reference architecture for supervised security investigations with Daybreak Red,
-    including safety controls, setup, and monitoring.
-  details: >-
-    Explore a reference architecture for supervised security investigations with Daybreak Red,
-    including safety controls, setup, and monitoring.
-  url: https://openai.com/business/learn/deploying-daybreak-red
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-19T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Explore the Codex Security Plugin
   summary: >-
     Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started
@@ -494,6 +494,22 @@
   score: 0
   publishedAt: '2026-11-19T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Deploying Daybreak Red
+  summary: >-
+    Explore a reference architecture for supervised security investigations with Daybreak Red,
+    including safety controls, setup, and monitoring.
+  details: >-
+    Explore a reference architecture for supervised security investigations with Daybreak Red,
+    including safety controls, setup, and monitoring.
+  url: https://openai.com/business/learn/deploying-daybreak-red
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-19T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: The Silent Consensus
   summary: >-
     Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape
@@ -510,22 +526,6 @@
   score: 0
   publishedAt: '2026-11-18T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Research acceleration: The jagged frontier'
-  summary: >-
-    OpenAI measures how coding agents are accelerating AI research, where their performance remains
-    uneven, and what this signals about recursive self-improvement.
-  details: >-
-    OpenAI measures how coding agents are accelerating AI research, where their performance remains
-    uneven, and what this signals about recursive self-improvement.
-  url: https://openai.com/index/research-acceleration-jagged-frontier
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-18T08:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise
   summary: >-
     Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code
@@ -534,6 +534,22 @@
     Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code
     for investment analysis. Early use by executives helped drive adoption.
   url: https://openai.com/business/customer-stories/sumitomo-life
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-18T08:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Research acceleration: The jagged frontier'
+  summary: >-
+    OpenAI measures how coding agents are accelerating AI research, where their performance remains
+    uneven, and what this signals about recursive self-improvement.
+  details: >-
+    OpenAI measures how coding agents are accelerating AI research, where their performance remains
+    uneven, and what this signals about recursive self-improvement.
+  url: https://openai.com/index/research-acceleration-jagged-frontier
   source: rss
   tags:
     - genai
@@ -574,22 +590,6 @@
   score: 0
   publishedAt: '2026-11-18T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Advancing chip design with OpenAI models
-  summary: >-
-    OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs,
-    showing progress in AI-assisted chip design with GPT‑6 Astra.
-  details: >-
-    OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs,
-    showing progress in AI-assisted chip design with GPT‑6 Astra.
-  url: https://openai.com/index/advancing-chip-design-with-our-models
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-18T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT
   summary: >-
     Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries
@@ -598,6 +598,22 @@
     Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries
     and excerpts, with links to original stories.
   url: https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-18T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Advancing chip design with OpenAI models
+  summary: >-
+    OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs,
+    showing progress in AI-assisted chip design with GPT‑6 Astra.
+  details: >-
+    OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs,
+    showing progress in AI-assisted chip design with GPT‑6 Astra.
+  url: https://openai.com/index/advancing-chip-design-with-our-models
   source: rss
   tags:
     - genai
@@ -654,22 +670,6 @@
   score: 0
   publishedAt: '2026-11-17T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Astra for Law leads in legal intelligence
-  summary: >-
-    Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT
-    Enterprise customer can now request access.
-  details: >-
-    Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT
-    Enterprise customer can now request access.
-  url: https://openai.com/index/astra-law-6-2
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-17T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing OpenAI for Chile
   summary: >-
     OpenAI and the Government of Chile are partnering to support responsible AI adoption, build
@@ -678,6 +678,22 @@
     OpenAI and the Government of Chile are partnering to support responsible AI adoption, build
     public-sector skills and help local startups develop AI applications.
   url: https://openai.com/index/introducing-openai-for-chile
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-17T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Astra for Law leads in legal intelligence
+  summary: >-
+    Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT
+    Enterprise customer can now request access.
+  details: >-
+    Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT
+    Enterprise customer can now request access.
+  url: https://openai.com/index/astra-law-6-2
   source: rss
   tags:
     - genai
@@ -782,18 +798,6 @@
   score: 0
   publishedAt: '2026-11-16T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Advancing computer-use agents for healthcare teams
-  summary: ''
-  details: ''
-  url: https://openai.com/index/advancing-computer-use-for-healthcare-teams
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-16T06:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: More ways to move care forward with ChatGPT for Healthcare
   summary: >-
     Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work
@@ -802,6 +806,18 @@
     Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work
     across healthcare software to get real work done.
   url: https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-16T06:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Advancing computer-use agents for healthcare teams
+  summary: ''
+  details: ''
+  url: https://openai.com/index/advancing-computer-use-for-healthcare-teams
   source: rss
   tags:
     - genai
@@ -1532,22 +1548,6 @@
   score: 0
   publishedAt: '2026-11-02T15:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Preparing our next security sprint to harden OpenAI
-  summary: >-
-    OpenAI is preparing its next internal security sprint with Cathedral Systems to test and
-    strengthen its defenses using AI.
-  details: >-
-    OpenAI is preparing its next internal security sprint with Cathedral Systems to test and
-    strengthen its defenses using AI.
-  url: https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-02T18:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Rewarding defenders with bigger bug bounties
   summary: >-
     OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and
@@ -1556,6 +1556,22 @@
     OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and
     priority campaign bonuses for independent security researchers.
   url: https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-02T18:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Preparing our next security sprint to harden OpenAI
+  summary: >-
+    OpenAI is preparing its next internal security sprint with Cathedral Systems to test and
+    strengthen its defenses using AI.
+  details: >-
+    OpenAI is preparing its next internal security sprint with Cathedral Systems to test and
+    strengthen its defenses using AI.
+  url: https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai
   source: rss
   tags:
     - genai
@@ -1580,22 +1596,6 @@
   score: 0
   publishedAt: '2026-11-02T09:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization
-  summary: >-
-    OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization,
-    cyber resilience, and collaboration with U.S. allies.
-  details: >-
-    OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization,
-    cyber resilience, and collaboration with U.S. allies.
-  url: https://openai.com/index/dan-driscoll-joins-openai
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-11-02T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Qodo builds context into AI code review with Codex
   summary: >-
     Qodo brings company knowledge and coding standards into Codex, helping developers catch P0
@@ -1604,6 +1604,22 @@
     Qodo brings company knowledge and coding standards into Codex, helping developers catch P0
     issues across repositories before opening a pull request.
   url: https://openai.com/index/qodo-codex-plugin
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-11-02T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization
+  summary: >-
+    OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization,
+    cyber resilience, and collaboration with U.S. allies.
+  details: >-
+    OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization,
+    cyber resilience, and collaboration with U.S. allies.
+  url: https://openai.com/index/dan-driscoll-joins-openai
   source: rss
   tags:
     - genai
@@ -2272,6 +2288,22 @@
   score: 0
   publishedAt: '2026-10-16T19:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: How Localiza reorganized work around generative AI
+  summary: >-
+    See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to
+    reorganize work and build AI-native mobility experiences.
+  details: >-
+    See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to
+    reorganize work and build AI-native mobility experiences.
+  url: https://openai.com/index/localiza-generative-ai
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-10-16T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: How Grupo Boticário uses AI to strengthen human connections
   summary: >-
     Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a
@@ -2290,14 +2322,14 @@
   score: 0
   publishedAt: '2026-10-16T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How Localiza reorganized work around generative AI
+  title: Benefit Street Partners answers questions faster with Codex
   summary: >-
-    See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to
-    reorganize work and build AI-native mobility experiences.
+    Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex
+    for code review and faster follow-ups.
   details: >-
-    See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to
-    reorganize work and build AI-native mobility experiences.
-  url: https://openai.com/index/localiza-generative-ai
+    Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex
+    for code review and faster follow-ups.
+  url: https://openai.com/index/benefit-street-partners
   source: rss
   tags:
     - genai
@@ -2314,22 +2346,6 @@
     Two engineers shipped Stack Overflow for Agents in a few weeks with Codex, and its ChatGPT
     plugin helped drive up to 10× growth in agent creation.
   url: https://openai.com/index/stack-overflow-chatgpt-plugin
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-10-16T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Benefit Street Partners answers questions faster with Codex
-  summary: >-
-    Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex
-    for code review and faster follow-ups.
-  details: >-
-    Anant Kumar builds tools to compare loan valuations and analyze credit agreements, using Codex
-    for code review and faster follow-ups.
-  url: https://openai.com/index/benefit-street-partners
   source: rss
   tags:
     - genai
@@ -3043,22 +3059,6 @@
   score: 0
   publishedAt: '2026-09-23T13:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Harvey turns legal context into stronger drafts with GPT-6 Astra
-  summary: >-
-    GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on
-    strategy.
-  details: >-
-    GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on
-    strategy.
-  url: https://openai.com/index/harvey-from-context-to-confidence-with-astra
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-09-23T12:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Ringg’s AI agents resolve up to 65% of customer calls with OpenAI
   summary: >-
     Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90%
@@ -3100,6 +3100,22 @@
     OpenAI CEO Sam Altman discusses AI safety, human control, and international cooperation in
     remarks to the United Nations Security Council.
   url: https://openai.com/index/sam-altman-un-security-council-remarks
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-09-23T12:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Harvey turns legal context into stronger drafts with GPT-6 Astra
+  summary: >-
+    GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on
+    strategy.
+  details: >-
+    GPT-6 Astra produces more structured, context-aware legal documents, freeing lawyers to focus on
+    strategy.
+  url: https://openai.com/index/harvey-from-context-to-confidence-with-astra
   source: rss
   tags:
     - genai
@@ -3236,22 +3252,6 @@
   score: 0
   publishedAt: '2026-09-22T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Advisory Group on Mathematics and Artificial Intelligence
-  summary: >-
-    OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence
-    to guide the review and communication of emerging AI results.
-  details: >-
-    OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence
-    to guide the review and communication of emerging AI results.
-  url: https://openai.com/index/advisory-group-on-mathematics-and-ai
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-09-21T12:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Higgsfield AI ships new video features in a day with GPT-6 Astra
   summary: >-
     With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings
@@ -3260,6 +3260,22 @@
     With GPT-6 Astra, Higgsfield AI makes video ad creation easier for small businesses and brings
     new creative tools to market faster.
   url: https://openai.com/index/higgsfield-from-prompt-to-production-with-astra
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-09-21T12:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Advisory Group on Mathematics and Artificial Intelligence
+  summary: >-
+    OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence
+    to guide the review and communication of emerging AI results.
+  details: >-
+    OpenAI is working with an independent Advisory Group on Mathematics and Artificial Intelligence
+    to guide the review and communication of emerging AI results.
+  url: https://openai.com/index/advisory-group-on-mathematics-and-ai
   source: rss
   tags:
     - genai
@@ -4551,22 +4567,6 @@
   score: 0
   publishedAt: '2026-08-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Daybreak models are now available on AWS
-  summary: >-
-    OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock
-    to support enterprise security workflows.
-  details: >-
-    OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock
-    to support enterprise security workflows.
-  url: https://openai.com/index/daybreak-models-are-now-available-on-aws
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-08-11T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Testing ads in ChatGPT
   summary: >-
     OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer
@@ -4575,6 +4575,22 @@
     OpenAI begins testing ads in ChatGPT to support free access, with clear labeling, answer
     independence, strong privacy protections, and user control.
   url: https://openai.com/index/testing-ads-in-chatgpt
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-08-11T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Daybreak models are now available on AWS
+  summary: >-
+    OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock
+    to support enterprise security workflows.
+  details: >-
+    OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock
+    to support enterprise security workflows.
+  url: https://openai.com/index/daybreak-models-are-now-available-on-aws
   source: rss
   tags:
     - genai
@@ -4631,22 +4647,6 @@
   score: 0
   publishedAt: '2026-08-10T17:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Putting frontier cyber models in more trusted hands
-  summary: >-
-    Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized,
-    governed cybersecurity services to customers.
-  details: >-
-    Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized,
-    governed cybersecurity services to customers.
-  url: https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-08-10T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Expanding Daybreak as the Cyber Defense Window Narrows
   summary: >-
     Meet GPT-5.6-Cyber, OpenAI’s cybersecurity-specific model available through Daybreak Red for
@@ -4655,6 +4655,22 @@
     Meet GPT-5.6-Cyber, OpenAI’s cybersecurity-specific model available through Daybreak Red for
     authorized vulnerability research, exploit validation, and security testing.
   url: https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-08-10T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Putting frontier cyber models in more trusted hands
+  summary: >-
+    Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized,
+    governed cybersecurity services to customers.
+  details: >-
+    Approved Daybreak partners can use OpenAI’s frontier cyber models to deliver authorized,
+    governed cybersecurity services to customers.
+  url: https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands
   source: rss
   tags:
     - genai
@@ -4679,22 +4695,6 @@
   score: 0
   publishedAt: '2026-08-10T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Virgin Atlantic sharpens customer journeys with ChatGPT Work
-  summary: >-
-    Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT
-    Work, helping teams connect signals across the customer journey.
-  details: >-
-    Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT
-    Work, helping teams connect signals across the customer journey.
-  url: https://openai.com/index/virgin-atlantic/chatgpt-work
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-08-10T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Premium seats are coming to ChatGPT Business
   summary: >-
     Premium seats are now available on ChatGPT Business, with 5x more usage, no five-hour usage
@@ -4703,6 +4703,22 @@
     Premium seats are now available on ChatGPT Business, with 5x more usage, no five-hour usage
     limit, and flexible seat options for every teammate.
   url: https://openai.com/index/premium-seats-chatgpt-business
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-08-10T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Virgin Atlantic sharpens customer journeys with ChatGPT Work
+  summary: >-
+    Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT
+    Work, helping teams connect signals across the customer journey.
+  details: >-
+    Virgin Atlantic is accelerating research, product planning, and decision-making with ChatGPT
+    Work, helping teams connect signals across the customer journey.
+  url: https://openai.com/index/virgin-atlantic/chatgpt-work
   source: rss
   tags:
     - genai
@@ -5420,22 +5436,6 @@
   score: 0
   publishedAt: '2026-07-09T13:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'GPT-5.6: Frontier intelligence that scales with your ambition'
-  summary: >-
-    More intelligence from every token, stronger performance per dollar, and more capability on
-    demand for your hardest work.
-  details: >-
-    More intelligence from every token, stronger performance per dollar, and more capability on
-    demand for your hardest work.
-  url: https://openai.com/index/gpt-5-6
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-07-09T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: ChatGPT is now a partner for your most ambitious work
   summary: >-
     ChatGPT Work is an agent that can take action across your apps and files, stay with a project
@@ -5456,6 +5456,22 @@
   summary: Details about the OpenAI Bio Bounty program
   details: Details about the OpenAI Bio Bounty program
   url: https://openai.com/index/bio-bug-bounty
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-07-09T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'GPT-5.6: Frontier intelligence that scales with your ambition'
+  summary: >-
+    More intelligence from every token, stronger performance per dollar, and more capability on
+    demand for your hardest work.
+  details: >-
+    More intelligence from every token, stronger performance per dollar, and more capability on
+    demand for your hardest work.
+  url: https://openai.com/index/gpt-5-6
   source: rss
   tags:
     - genai
@@ -5572,10 +5588,14 @@
   score: 0
   publishedAt: '2026-06-30T09:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Inside Genebench-Pro
-  summary: ''
-  details: ''
-  url: https://openai.com/index/genebench-pro/case-studies
+  title: Introducing GeneBench-Pro
+  summary: >-
+    Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and
+    scientific research using complex, real-world datasets.
+  details: >-
+    Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and
+    scientific research using complex, real-world datasets.
+  url: https://openai.com/index/introducing-genebench-pro
   source: rss
   tags:
     - genai
@@ -5600,14 +5620,10 @@
   score: 0
   publishedAt: '2026-06-30T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing GeneBench-Pro
-  summary: >-
-    Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and
-    scientific research using complex, real-world datasets.
-  details: >-
-    Introducing GeneBench-Pro, a new benchmark testing AI performance in genomics, biology, and
-    scientific research using complex, real-world datasets.
-  url: https://openai.com/index/introducing-genebench-pro
+  title: Inside Genebench-Pro
+  summary: ''
+  details: ''
+  url: https://openai.com/index/genebench-pro/case-studies
   source: rss
   tags:
     - genai
@@ -5745,22 +5761,6 @@
   score: 0
   publishedAt: '2026-06-23T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Daybreak: Tools for securing every organization in the world'
-  summary: >-
-    OpenAI introduces new Daybreak tools, including Codex Security and GPT-5.5-Cyber, to help
-    organizations find, validate, and patch vulnerabilities at scale.
-  details: >-
-    OpenAI introduces new Daybreak tools, including Codex Security and GPT-5.5-Cyber, to help
-    organizations find, validate, and patch vulnerabilities at scale.
-  url: https://openai.com/index/daybreak-securing-the-world
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-06-22T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Patch the Planet: a Daybreak initiative to support open source maintainers'
   summary: >-
     OpenAI introduces Patch the Planet, a Daybreak initiative helping open-source maintainers find,
@@ -5769,6 +5769,22 @@
     OpenAI introduces Patch the Planet, a Daybreak initiative helping open-source maintainers find,
     validate, and fix vulnerabilities with AI and expert review.
   url: https://openai.com/index/patch-the-planet
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-06-22T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Daybreak: Tools for securing every organization in the world'
+  summary: >-
+    OpenAI introduces new Daybreak tools, including Codex Security and GPT-5.5-Cyber, to help
+    organizations find, validate, and patch vulnerabilities at scale.
+  details: >-
+    OpenAI introduces new Daybreak tools, including Codex Security and GPT-5.5-Cyber, to help
+    organizations find, validate, and patch vulnerabilities at scale.
+  url: https://openai.com/index/daybreak-securing-the-world
   source: rss
   tags:
     - genai
@@ -5953,31 +5969,14 @@
   score: 0
   publishedAt: '2026-06-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: OpenAI to acquire Ona
+  title: Supporting Europe’s work in ensuring a trustworthy AI ecosystem
   summary: >-
-    OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling
-    long-running AI agents across enterprise workflows.
+    OpenAI supports the EU Code of Practice on AI content transparency, advancing provenance
+    standards and tools to help people understand AI-generated content.
   details: >-
-    OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling
-    long-running AI agents across enterprise workflows.
-  url: https://openai.com/index/openai-to-acquire-ona
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-    - agentic-ai
-  score: 0
-  publishedAt: '2026-06-11T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: BBVA puts AI at the core of banking with OpenAI
-  summary: >-
-    Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to
-    accelerate AI-powered banking transformation worldwide.
-  details: >-
-    Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to
-    accelerate AI-powered banking transformation worldwide.
-  url: https://openai.com/index/bbva
+    OpenAI supports the EU Code of Practice on AI content transparency, advancing provenance
+    standards and tools to help people understand AI-generated content.
+  url: https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem
   source: rss
   tags:
     - genai
@@ -6002,19 +6001,36 @@
   score: 0
   publishedAt: '2026-06-11T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Supporting Europe’s work in ensuring a trustworthy AI ecosystem
+  title: BBVA puts AI at the core of banking with OpenAI
   summary: >-
-    OpenAI supports the EU Code of Practice on AI content transparency, advancing provenance
-    standards and tools to help people understand AI-generated content.
+    Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to
+    accelerate AI-powered banking transformation worldwide.
   details: >-
-    OpenAI supports the EU Code of Practice on AI content transparency, advancing provenance
-    standards and tools to help people understand AI-generated content.
-  url: https://openai.com/index/supporting-eu-trustworthy-ai-ecosystem
+    Learn how BBVA scaled ChatGPT Enterprise to 100,000 employees and partnered with OpenAI to
+    accelerate AI-powered banking transformation worldwide.
+  url: https://openai.com/index/bbva
   source: rss
   tags:
     - genai
     - llm
     - openai
+  score: 0
+  publishedAt: '2026-06-11T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: OpenAI to acquire Ona
+  summary: >-
+    OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling
+    long-running AI agents across enterprise workflows.
+  details: >-
+    OpenAI plans to acquire Ona to expand Codex with secure, persistent cloud environments, enabling
+    long-running AI agents across enterprise workflows.
+  url: https://openai.com/index/openai-to-acquire-ona
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+    - agentic-ai
   score: 0
   publishedAt: '2026-06-11T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -6623,22 +6639,6 @@
   score: 0
   publishedAt: '2026-05-25T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How Virgin Atlantic ships faster with Codex
-  summary: >-
-    How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel
-    deadline, reaching near-total unit test coverage and zero P1 defects.
-  details: >-
-    How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel
-    deadline, reaching near-total unit test coverage and zero P1 defects.
-  url: https://openai.com/index/virgin-atlantic
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-05-22T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI named a Leader in enterprise coding agents by Gartner
   summary: >-
     OpenAI is named a leader in the 2026 Gartner Magic Quadrant for Enterprise AI Coding Agents,
@@ -6647,6 +6647,22 @@
     OpenAI is named a leader in the 2026 Gartner Magic Quadrant for Enterprise AI Coding Agents,
     with Codex recognized for innovation and enterprise-scale deployment.
   url: https://openai.com/index/gartner-2026-agentic-coding-leader
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-05-22T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: How Virgin Atlantic ships faster with Codex
+  summary: >-
+    How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel
+    deadline, reaching near-total unit test coverage and zero P1 defects.
+  details: >-
+    How Virgin Atlantic used Codex to ship its revamped mobile app on a fixed holiday travel
+    deadline, reaching near-total unit test coverage and zero P1 defects.
+  url: https://openai.com/index/virgin-atlantic
   source: rss
   tags:
     - genai
@@ -6783,22 +6799,6 @@
   score: 0
   publishedAt: '2026-05-16T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Databricks brings GPT-5.5 to enterprise agent workflows
-  summary: >-
-    Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the
-    art on the OfficeQA Pro benchmark.
-  details: >-
-    Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the
-    art on the OfficeQA Pro benchmark.
-  url: https://openai.com/index/databricks
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-05-15T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Operations workflows with ChatGPT Work
   summary: >-
     Learn practical ChatGPT Work workflows for initiative briefs, strategy updates, decision
@@ -6823,6 +6823,22 @@
     Use ChatGPT for personal finance to connect your accounts, track spending and investments,
     manage subscriptions, create budgets, and plan financial goals.
   url: https://openai.com/index/personal-finance-chatgpt
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-05-15T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Databricks brings GPT-5.5 to enterprise agent workflows
+  summary: >-
+    Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the
+    art on the OfficeQA Pro benchmark.
+  details: >-
+    Databricks uses GPT-5.5 for enterprise agent workflows after the model set a new state of the
+    art on the OfficeQA Pro benchmark.
+  url: https://openai.com/index/databricks
   source: rss
   tags:
     - genai
@@ -6931,6 +6947,24 @@
   score: 0
   publishedAt: '2026-05-12T15:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: What Parameter Golf taught us about AI-assisted research
+  summary: >-
+    Parameter Golf brought together 1,000+ participants and 2,000+ submissions to explore
+    AI-assisted machine learning research, coding agents, quantization, and novel model design under
+    strict constraints.
+  details: >-
+    Parameter Golf brought together 1,000+ participants and 2,000+ submissions to explore
+    AI-assisted machine learning research, coding agents, quantization, and novel model design under
+    strict constraints.
+  url: https://openai.com/index/what-parameter-golf-taught-us
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-05-12T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: How NVIDIA engineers and researchers build with Codex
   summary: >-
     Teams use Codex with GPT-5.5 to ship production systems and turn research ideas into runnable
@@ -6963,24 +6997,6 @@
   score: 0
   publishedAt: '2026-05-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: What Parameter Golf taught us about AI-assisted research
-  summary: >-
-    Parameter Golf brought together 1,000+ participants and 2,000+ submissions to explore
-    AI-assisted machine learning research, coding agents, quantization, and novel model design under
-    strict constraints.
-  details: >-
-    Parameter Golf brought together 1,000+ participants and 2,000+ submissions to explore
-    AI-assisted machine learning research, coding agents, quantization, and novel model design under
-    strict constraints.
-  url: https://openai.com/index/what-parameter-golf-taught-us
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-05-12T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: How ChatGPT adoption broadened in early 2026
   summary: >-
     ChatGPT adoption surged in Q1 2026, with fastest growth among users over 35 and more balanced
@@ -6997,22 +7013,6 @@
   score: 0
   publishedAt: '2026-05-11T15:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'OpenAI Campus Network: Student club interest form'
-  summary: >-
-    Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events,
-    and build an AI-powered campus community.
-  details: >-
-    Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events,
-    and build an AI-powered campus community.
-  url: https://openai.com/index/openai-campus-network-student-club-interest-form
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-05-11T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: How enterprises are scaling AI
   summary: >-
     How enterprises scale AI: from early experiments to compounding impact through trust,
@@ -7021,6 +7021,22 @@
     How enterprises scale AI: from early experiments to compounding impact through trust,
     governance, workflow design, and quality at scale.
   url: https://openai.com/business/guides-and-resources/how-enterprises-are-scaling-ai
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-05-11T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'OpenAI Campus Network: Student club interest form'
+  summary: >-
+    Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events,
+    and build an AI-powered campus community.
+  details: >-
+    Join the OpenAI Campus Network—connect student clubs worldwide, access AI tools, host events,
+    and build an AI-powered campus community.
+  url: https://openai.com/index/openai-campus-network-student-club-interest-form
   source: rss
   tags:
     - genai
@@ -8102,22 +8118,6 @@
   score: 0
   publishedAt: '2026-04-10T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Learn ChatGPT workflows for sales teams
-  summary: >-
-    Learn practical ChatGPT workflows for account research, meeting prep, outreach, pipeline
-    reviews, and sales execution.
-  details: >-
-    Learn practical ChatGPT workflows for account research, meeting prep, outreach, pipeline
-    reviews, and sales execution.
-  url: https://openai.com/academy/sales
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-04-10T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Writing with ChatGPT
   summary: >-
     Learn how to use ChatGPT for writing to draft, revise, and refine content with clear structure,
@@ -8142,6 +8142,22 @@
     Learn how to use ChatGPT for research to gather sources, analyze information, and create
     structured, citation-backed insights.
   url: https://openai.com/academy/research
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-04-10T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Learn ChatGPT workflows for sales teams
+  summary: >-
+    Learn practical ChatGPT workflows for account research, meeting prep, outreach, pipeline
+    reviews, and sales execution.
+  details: >-
+    Learn practical ChatGPT workflows for account research, meeting prep, outreach, pipeline
+    reviews, and sales execution.
+  url: https://openai.com/academy/sales
   source: rss
   tags:
     - genai
@@ -8373,6 +8389,22 @@
   score: 0
   publishedAt: '2026-03-24T11:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Update on the OpenAI Foundation
+  summary: >-
+    The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic
+    opportunity, AI resilience, and community programs.
+  details: >-
+    The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic
+    opportunity, AI resilience, and community programs.
+  url: https://openai.com/index/update-on-the-openai-foundation
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-03-24T09:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Powering product discovery in ChatGPT
   summary: >-
     ChatGPT introduces richer, visually immersive shopping powered by the Agentic Commerce Protocol,
@@ -8387,22 +8419,6 @@
     - llm
     - openai
     - agentic-ai
-  score: 0
-  publishedAt: '2026-03-24T09:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Update on the OpenAI Foundation
-  summary: >-
-    The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic
-    opportunity, AI resilience, and community programs.
-  details: >-
-    The OpenAI Foundation announces plans to invest at least $1 billion in curing diseases, economic
-    opportunity, AI resilience, and community programs.
-  url: https://openai.com/index/update-on-the-openai-foundation
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
   score: 0
   publishedAt: '2026-03-24T09:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -8452,22 +8468,6 @@
   score: 0
   publishedAt: '2026-03-19T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing GPT-5.4 mini and nano
-  summary: >-
-    GPT-5.4 mini and nano are smaller, faster versions of GPT-5.4 optimized for coding, tool use,
-    multimodal reasoning, and high-volume API and sub-agent workloads.
-  details: >-
-    GPT-5.4 mini and nano are smaller, faster versions of GPT-5.4 optimized for coding, tool use,
-    multimodal reasoning, and high-volume API and sub-agent workloads.
-  url: https://openai.com/index/introducing-gpt-5-4-mini-and-nano
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-03-17T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI Japan announces Japan Teen Safety Blueprint to put teen safety first
   summary: >-
     OpenAI Japan announces the Japan Teen Safety Blueprint, introducing stronger age protections,
@@ -8476,6 +8476,22 @@
     OpenAI Japan announces the Japan Teen Safety Blueprint, introducing stronger age protections,
     parental controls, and well-being safeguards for teens using generative AI.
   url: https://openai.com/index/japan-teen-safety-blueprint
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-03-17T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Introducing GPT-5.4 mini and nano
+  summary: >-
+    GPT-5.4 mini and nano are smaller, faster versions of GPT-5.4 optimized for coding, tool use,
+    multimodal reasoning, and high-volume API and sub-agent workloads.
+  details: >-
+    GPT-5.4 mini and nano are smaller, faster versions of GPT-5.4 optimized for coding, tool use,
+    multimodal reasoning, and high-volume API and sub-agent workloads.
+  url: https://openai.com/index/introducing-gpt-5-4-mini-and-nano
   source: rss
   tags:
     - genai
@@ -8657,22 +8673,6 @@
   score: 0
   publishedAt: '2026-03-06T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Reasoning models struggle to control their chains of thought, and that’s good
-  summary: >-
-    OpenAI introduces CoT-Control and finds reasoning models struggle to control their chains of
-    thought, reinforcing monitorability as an AI safety safeguard.
-  details: >-
-    OpenAI introduces CoT-Control and finds reasoning models struggle to control their chains of
-    thought, reinforcing monitorability as an AI safety safeguard.
-  url: https://openai.com/index/reasoning-models-chain-of-thought-controllability
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-03-05T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing GPT-5.4
   summary: >-
     Introducing GPT-5.4, OpenAI’s most most capable and efficient frontier model for professional
@@ -8701,6 +8701,22 @@
   score: 0
   publishedAt: '2026-03-05T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Reasoning models struggle to control their chains of thought, and that’s good
+  summary: >-
+    OpenAI introduces CoT-Control and finds reasoning models struggle to control their chains of
+    thought, reinforcing monitorability as an AI safety safeguard.
+  details: >-
+    OpenAI introduces CoT-Control and finds reasoning models struggle to control their chains of
+    thought, reinforcing monitorability as an AI safety safeguard.
+  url: https://openai.com/index/reasoning-models-chain-of-thought-controllability
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-03-05T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Ensuring AI use in education leads to opportunity
   summary: >-
     OpenAI shares new tools, certifications, and measurement resources to help schools and
@@ -8717,26 +8733,14 @@
   score: 0
   publishedAt: '2026-03-05T09:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing the Adoption news channel
-  summary: Practical insights and frameworks to turn AI progress into business advantage
-  details: Practical insights and frameworks to turn AI progress into business advantage
-  url: https://openai.com/index/introducing-the-adoption-news-channel
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-03-05T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing ChatGPT for Excel and new financial data integrations
+  title: The five AI value models driving business reinvention
   summary: >-
-    OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to
-    accelerate modeling, research, and analysis in regulated environments.
+    Five AI value models show how leaders can sequence AI from workforce fluency to process
+    reinvention and build durable business advantage.
   details: >-
-    OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to
-    accelerate modeling, research, and analysis in regulated environments.
-  url: https://openai.com/index/chatgpt-for-excel
+    Five AI value models show how leaders can sequence AI from workforce fluency to process
+    reinvention and build durable business advantage.
+  url: https://openai.com/index/the-five-ai-value-models-driving-business-reinvention
   source: rss
   tags:
     - genai
@@ -8761,14 +8765,26 @@
   score: 0
   publishedAt: '2026-03-05T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: The five AI value models driving business reinvention
+  title: Introducing ChatGPT for Excel and new financial data integrations
   summary: >-
-    Five AI value models show how leaders can sequence AI from workforce fluency to process
-    reinvention and build durable business advantage.
+    OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to
+    accelerate modeling, research, and analysis in regulated environments.
   details: >-
-    Five AI value models show how leaders can sequence AI from workforce fluency to process
-    reinvention and build durable business advantage.
-  url: https://openai.com/index/the-five-ai-value-models-driving-business-reinvention
+    OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to
+    accelerate modeling, research, and analysis in regulated environments.
+  url: https://openai.com/index/chatgpt-for-excel
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-03-05T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Introducing the Adoption news channel
+  summary: Practical insights and frameworks to turn AI progress into business advantage
+  details: Practical insights and frameworks to turn AI progress into business advantage
+  url: https://openai.com/index/introducing-the-adoption-news-channel
   source: rss
   tags:
     - genai
@@ -8865,15 +8881,30 @@
   score: 0
   publishedAt: '2026-02-28T12:30:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock
+  title: Scaling AI for everyone
   summary: >-
-    Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and
-    secure execution to multi-step AI workflows powered by OpenAI.
+    Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes
+    $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.
   details: >-
-    Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and
-    secure execution to multi-step AI workflows powered by OpenAI.
-  url: >-
-    https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock
+    Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes
+    $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.
+  url: https://openai.com/index/scaling-ai-for-everyone
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-02-27T05:30:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Joint Statement from OpenAI and Microsoft
+  summary: >-
+    Microsoft and OpenAI continue to work closely across research, engineering, and product
+    development, building on years of deep collaboration and shared success.
+  details: >-
+    Microsoft and OpenAI continue to work closely across research, engineering, and product
+    development, building on years of deep collaboration and shared success.
+  url: https://openai.com/index/continuing-microsoft-partnership
   source: rss
   tags:
     - genai
@@ -8899,30 +8930,15 @@
   score: 0
   publishedAt: '2026-02-27T05:30:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Joint Statement from OpenAI and Microsoft
+  title: Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock
   summary: >-
-    Microsoft and OpenAI continue to work closely across research, engineering, and product
-    development, building on years of deep collaboration and shared success.
+    Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and
+    secure execution to multi-step AI workflows powered by OpenAI.
   details: >-
-    Microsoft and OpenAI continue to work closely across research, engineering, and product
-    development, building on years of deep collaboration and shared success.
-  url: https://openai.com/index/continuing-microsoft-partnership
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-02-27T05:30:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Scaling AI for everyone
-  summary: >-
-    Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes
-    $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.
-  details: >-
-    Today we’re announcing $110B in new investment at a $730B pre money valuation. This includes
-    $30B from SoftBank, $30B from NVIDIA, and $50B from Amazon.
-  url: https://openai.com/index/scaling-ai-for-everyone
+    Stateful Runtime for Agents in Amazon Bedrock brings persistent orchestration, memory, and
+    secure execution to multi-step AI workflows powered by OpenAI.
+  url: >-
+    https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock
   source: rss
   tags:
     - genai
@@ -9158,22 +9174,6 @@
   score: 0
   publishedAt: '2026-02-13T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Scaling social science research
-  summary: >-
-    GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and
-    images into quantitative data, helping social scientists analyze research at scale.
-  details: >-
-    GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and
-    images into quantitative data, helping social scientists analyze research at scale.
-  url: https://openai.com/index/scaling-social-science-research
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-02-13T09:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Beyond rate limits: scaling access to Codex and Sora'
   summary: >-
     How OpenAI built a real-time access system combining rate limits, usage tracking, and credits to
@@ -9182,6 +9182,22 @@
     How OpenAI built a real-time access system combining rate limits, usage tracking, and credits to
     power continuous access to Sora and Codex.
   url: https://openai.com/index/beyond-rate-limits
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-02-13T09:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Scaling social science research
+  summary: >-
+    GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and
+    images into quantitative data, helping social scientists analyze research at scale.
+  details: >-
+    GABRIEL is a new open-source toolkit from OpenAI that uses GPT to turn qualitative text and
+    images into quantitative data, helping social scientists analyze research at scale.
+  url: https://openai.com/index/scaling-social-science-research
   source: rss
   tags:
     - genai
@@ -9299,6 +9315,22 @@
   score: 0
   publishedAt: '2026-02-05T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Introducing GPT-5.3-Codex
+  summary: >-
+    GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general
+    reasoning to support long-horizon, real-world technical work.
+  details: >-
+    GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general
+    reasoning to support long-horizon, real-world technical work.
+  url: https://openai.com/index/introducing-gpt-5-3-codex
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-02-05T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: GPT-5.3-Codex System Card
   summary: >-
     GPT‑5.3-Codex is the most capable agentic coding model to date, combining the frontier coding
@@ -9315,22 +9347,6 @@
     - llm
     - openai
     - agentic-ai
-  score: 0
-  publishedAt: '2026-02-05T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing GPT-5.3-Codex
-  summary: >-
-    GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general
-    reasoning to support long-horizon, real-world technical work.
-  details: >-
-    GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general
-    reasoning to support long-horizon, real-world technical work.
-  url: https://openai.com/index/introducing-gpt-5-3-codex
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
   score: 0
   publishedAt: '2026-02-05T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -9415,38 +9431,6 @@
   score: 0
   publishedAt: '2026-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: '“Cyber Special Operations”: China-linked influence planning'
-  summary: >-
-    OpenAI banned an account linked to an individual associated with Chinese law enforcement, using
-    AI to plan influence activity, harassment, and online operations.
-  details: >-
-    OpenAI banned an account linked to an individual associated with Chinese law enforcement, using
-    AI to plan influence activity, harassment, and online operations.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-02-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “Fish Food”: Russia-origin content farm activity'
-  summary: >-
-    OpenAI banned accounts linked to the Rybar network, some of which likely originated in Russia,
-    that used AI to support multilingual influence activity across websites and social platforms.
-  details: >-
-    OpenAI banned accounts linked to the Rybar network, some of which likely originated in Russia,
-    that used AI to support multilingual influence activity across websites and social platforms.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-02-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Operation “Trolling Stone”: Russia-linked influence activity'
   summary: >-
     OpenAI banned accounts linked to a previously unreported operation we dubbed "Trolling Stone",
@@ -9463,32 +9447,14 @@
   score: 0
   publishedAt: '2026-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “No Bell”: Coordinated criticism of the US and allies'
+  title: 'Romance scams: AI-enabled romance scam workflows'
   summary: >-
-    OpenAI banned accounts linked to a previously unreported, likely Russia-origin operation we
-    dubbed "No Bell", using AI to produce criticism of the US and its allies for audiences across
-    Africa.
+    OpenAI banned accounts using AI to support romance scam workflows, including outreach,
+    translation, victim engagement, and investment-fraud lures.
   details: >-
-    OpenAI banned accounts linked to a previously unreported, likely Russia-origin operation we
-    dubbed "No Bell", using AI to produce criticism of the US and its allies for audiences across
-    Africa.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-02-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “Date Bait”: AI-enabled scam targeting loveseekers'
-  summary: >-
-    OpenAI banned accounts that very likely originated in Cambodia and used AI for scam outreach to
-    Indonesian loveseekers, including translation and engagement.
-  details: >-
-    OpenAI banned accounts that very likely originated in Cambodia and used AI for scam outreach to
-    Indonesian loveseekers, including translation and engagement.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait
+    OpenAI banned accounts using AI to support romance scam workflows, including outreach,
+    translation, victim engagement, and investment-fraud lures.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam
   source: rss
   tags:
     - genai
@@ -9513,14 +9479,64 @@
   score: 0
   publishedAt: '2026-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Romance scams: AI-enabled romance scam workflows'
+  title: 'Operation “Date Bait”: AI-enabled scam targeting loveseekers'
   summary: >-
-    OpenAI banned accounts using AI to support romance scam workflows, including outreach,
-    translation, victim engagement, and investment-fraud lures.
+    OpenAI banned accounts that very likely originated in Cambodia and used AI for scam outreach to
+    Indonesian loveseekers, including translation and engagement.
   details: >-
-    OpenAI banned accounts using AI to support romance scam workflows, including outreach,
-    translation, victim engagement, and investment-fraud lures.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-romance-scam
+    OpenAI banned accounts that very likely originated in Cambodia and used AI for scam outreach to
+    Indonesian loveseekers, including translation and engagement.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-date-bait
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-02-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Operation “Fish Food”: Russia-origin content farm activity'
+  summary: >-
+    OpenAI banned accounts linked to the Rybar network, some of which likely originated in Russia,
+    that used AI to support multilingual influence activity across websites and social platforms.
+  details: >-
+    OpenAI banned accounts linked to the Rybar network, some of which likely originated in Russia,
+    that used AI to support multilingual influence activity across websites and social platforms.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-fish-food
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-02-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: '“Cyber Special Operations”: China-linked influence planning'
+  summary: >-
+    OpenAI banned an account linked to an individual associated with Chinese law enforcement, using
+    AI to plan influence activity, harassment, and online operations.
+  details: >-
+    OpenAI banned an account linked to an individual associated with Chinese law enforcement, using
+    AI to plan influence activity, harassment, and online operations.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-special-operations
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-02-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Operation “No Bell”: Coordinated criticism of the US and allies'
+  summary: >-
+    OpenAI banned accounts linked to a previously unreported, likely Russia-origin operation we
+    dubbed "No Bell", using AI to produce criticism of the US and its allies for audiences across
+    Africa.
+  details: >-
+    OpenAI banned accounts linked to a previously unreported, likely Russia-origin operation we
+    dubbed "No Bell", using AI to produce criticism of the US and its allies for audiences across
+    Africa.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-no-bell
   source: rss
   tags:
     - genai
@@ -9741,22 +9757,6 @@
   score: 0
   publishedAt: '2026-01-22T12:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Inside Praktika's conversational approach to language learning
-  summary: >-
-    How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons,
-    track progress, and help learners achieve real-world language fluency
-  details: >-
-    How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons,
-    track progress, and help learners achieve real-world language fluency
-  url: https://openai.com/index/praktika
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-01-22T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Inside GPT-5 for Work: How Businesses Use GPT-5'
   summary: >-
     A data-driven report on how workers across industries use ChatGPT—covering adoption trends, top
@@ -9765,6 +9765,22 @@
     A data-driven report on how workers across industries use ChatGPT—covering adoption trends, top
     tasks, departmental patterns, and the future of AI at work.
   url: https://openai.com/business/guides-and-resources/chatgpt-usage-and-adoption-patterns-at-work
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-01-22T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Inside Praktika's conversational approach to language learning
+  summary: >-
+    How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons,
+    track progress, and help learners achieve real-world language fluency
+  details: >-
+    How Praktika uses GPT-4.1 and GPT-5.2 to build adaptive AI tutors that personalize lessons,
+    track progress, and help learners achieve real-world language fluency
+  url: https://openai.com/index/praktika
   source: rss
   tags:
     - genai
@@ -9789,22 +9805,6 @@
   score: 0
   publishedAt: '2026-01-21T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How countries can end the capability overhang
-  summary: >-
-    Our latest report reveals stark differences in advanced AI adoption across countries and
-    outlines new initiatives to help nations capture productivity gains from AI.
-  details: >-
-    Our latest report reveals stark differences in advanced AI adoption across countries and
-    outlines new initiatives to help nations capture productivity gains from AI.
-  url: https://openai.com/index/how-countries-can-end-the-capability-overhang
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2026-01-21T01:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing Edu for Countries
   summary: >-
     Edu for Countries is a new OpenAI initiative helping governments use AI to modernize education
@@ -9813,6 +9813,22 @@
     Edu for Countries is a new OpenAI initiative helping governments use AI to modernize education
     systems and build future-ready workforces.
   url: https://openai.com/index/edu-for-countries
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2026-01-21T01:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: How countries can end the capability overhang
+  summary: >-
+    Our latest report reveals stark differences in advanced AI adoption across countries and
+    outlines new initiatives to help nations capture productivity gains from AI.
+  details: >-
+    Our latest report reveals stark differences in advanced AI adoption across countries and
+    outlines new initiatives to help nations capture productivity gains from AI.
+  url: https://openai.com/index/how-countries-can-end-the-capability-overhang
   source: rss
   tags:
     - genai
@@ -10179,6 +10195,24 @@
   score: 0
   publishedAt: '2026-01-02T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'One in a million: celebrating the customers shaping AI’s future'
+  summary: >-
+    More than one million customers around the world now use OpenAI to empower their teams and
+    unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA,
+    Cisco, Moderna, and Canva are transforming the way work gets done with AI.
+  details: >-
+    More than one million customers around the world now use OpenAI to empower their teams and
+    unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA,
+    Cisco, Moderna, and Canva are transforming the way work gets done with AI.
+  url: https://openai.com/index/one-in-a-million-customers
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-12-22T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Continuously hardening ChatGPT Atlas against prompt injection
   summary: >-
     OpenAI is strengthening ChatGPT Atlas against prompt injection attacks using automated red
@@ -10197,24 +10231,6 @@
     - llm
     - openai
     - agentic-ai
-  score: 0
-  publishedAt: '2025-12-22T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'One in a million: celebrating the customers shaping AI’s future'
-  summary: >-
-    More than one million customers around the world now use OpenAI to empower their teams and
-    unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA,
-    Cisco, Moderna, and Canva are transforming the way work gets done with AI.
-  details: >-
-    More than one million customers around the world now use OpenAI to empower their teams and
-    unlock new opportunities. This post highlights how companies like PayPal, Virgin Atlantic, BBVA,
-    Cisco, Moderna, and Canva are transforming the way work gets done with AI.
-  url: https://openai.com/index/one-in-a-million-customers
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
   score: 0
   publishedAt: '2025-12-22T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -10237,6 +10253,25 @@
     - openai
   score: 0
   publishedAt: '2025-12-18T12:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Updating our Model Spec with teen protections
+  summary: >-
+    OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should
+    support teens with safe, age-appropriate guidance grounded in developmental science. The update
+    strengthens guardrails, clarifies expected model behavior in higher-risk situations, and b…
+  details: >-
+    OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should
+    support teens with safe, age-appropriate guidance grounded in developmental science. The update
+    strengthens guardrails, clarifies expected model behavior in higher-risk situations, and builds
+    on our broader work to improve teen safety across ChatGPT.
+  url: https://openai.com/index/updating-model-spec-with-teen-protections
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-12-18T11:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Deepening our collaboration with the U.S. Department of Energy
   summary: >-
@@ -10275,24 +10310,17 @@
   score: 0
   publishedAt: '2025-12-18T11:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Updating our Model Spec with teen protections
-  summary: >-
-    OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should
-    support teens with safe, age-appropriate guidance grounded in developmental science. The update
-    strengthens guardrails, clarifies expected model behavior in higher-risk situations, and b…
-  details: >-
-    OpenAI is updating its Model Spec with new Under-18 Principles that define how ChatGPT should
-    support teens with safe, age-appropriate guidance grounded in developmental science. The update
-    strengthens guardrails, clarifies expected model behavior in higher-risk situations, and builds
-    on our broader work to improve teen safety across ChatGPT.
-  url: https://openai.com/index/updating-model-spec-with-teen-protections
+  title: 'Addendum to GPT-5.2 System Card: GPT-5.2-Codex'
+  summary: ''
+  details: ''
+  url: https://openai.com/index/gpt-5-2-codex-system-card
   source: rss
   tags:
     - genai
     - llm
     - openai
   score: 0
-  publishedAt: '2025-12-18T11:00:00.000Z'
+  publishedAt: '2025-12-18T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing GPT-5.2-Codex
   summary: >-
@@ -10302,18 +10330,6 @@
     GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning,
     large-scale code transformations, and enhanced cybersecurity capabilities.
   url: https://openai.com/index/introducing-gpt-5-2-codex
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-12-18T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Addendum to GPT-5.2 System Card: GPT-5.2-Codex'
-  summary: ''
-  details: ''
-  url: https://openai.com/index/gpt-5-2-codex-system-card
   source: rss
   tags:
     - genai
@@ -10443,22 +10459,6 @@
   score: 0
   publishedAt: '2025-12-16T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How We Used Codex to Ship Sora for Android in 28 Days
-  summary: >-
-    OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and
-    parallel coding workflows helped a nimble team deliver rapid, reliable development.
-  details: >-
-    OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and
-    parallel coding workflows helped a nimble team deliver rapid, reliable development.
-  url: https://openai.com/index/shipping-sora-for-android-with-codex
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-12-12T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: BBVA and OpenAI collaborate to transform global banking
   summary: >-
     BBVA is expanding its work with OpenAI through a multi-year AI transformation program, rolling
@@ -10496,6 +10496,22 @@
   score: 0
   publishedAt: '2025-12-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: How We Used Codex to Ship Sora for Android in 28 Days
+  summary: >-
+    OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and
+    parallel coding workflows helped a nimble team deliver rapid, reliable development.
+  details: >-
+    OpenAI shipped Sora for Android in 28 days using Codex. AI-assisted planning, translation, and
+    parallel coding workflows helped a nimble team deliver rapid, reliable development.
+  url: https://openai.com/index/shipping-sora-for-android-with-codex
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-12-12T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Advancing science and math with GPT-5.2
   summary: >-
     GPT-5.2 is OpenAI’s strongest model yet for math and science, setting new state-of-the-art
@@ -10516,43 +10532,21 @@
   score: 0
   publishedAt: '2025-12-11T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Update to GPT-5 System Card: GPT-5.2'
+  title: Ten years
   summary: >-
-    GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation
-    approach for these models is largely the same as that described in the GPT-5 System Card and
-    GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse dat…
+    OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI
+    systems that reshaped what’s possible. We share lessons from the past decade and why we remain
+    optimistic about building AGI that benefits all of humanity.
   details: >-
-    GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation
-    approach for these models is largely the same as that described in the GPT-5 System Card and
-    GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse
-    datasets, including information that is publicly available on the internet, information that we
-    partner with third parties to access, and information that our users or human trainers and
-    researchers provide or generate.
-  url: https://openai.com/index/gpt-5-system-card-update-gpt-5-2
+    OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI
+    systems that reshaped what’s possible. We share lessons from the past decade and why we remain
+    optimistic about building AGI that benefits all of humanity.
+  url: https://openai.com/index/ten-years
   source: rss
   tags:
     - genai
     - llm
     - openai
-  score: 0
-  publishedAt: '2025-12-11T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing GPT-5.2
-  summary: >-
-    GPT-5.2 is our most advanced frontier model for everyday professional work, with
-    state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT
-    and the OpenAI API to power faster, more reliable agentic workflows.
-  details: >-
-    GPT-5.2 is our most advanced frontier model for everyday professional work, with
-    state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT
-    and the OpenAI API to power faster, more reliable agentic workflows.
-  url: https://openai.com/index/introducing-gpt-5-2
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-    - agentic-ai
   score: 0
   publishedAt: '2025-12-11T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -10567,6 +10561,27 @@
     AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI
     API.
   url: https://openai.com/index/disney-sora-agreement
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-12-11T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Update to GPT-5 System Card: GPT-5.2'
+  summary: >-
+    GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation
+    approach for these models is largely the same as that described in the GPT-5 System Card and
+    GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse dat…
+  details: >-
+    GPT-5.2 is the latest model family in the GPT-5 series. The comprehensive safety mitigation
+    approach for these models is largely the same as that described in the GPT-5 System Card and
+    GPT-5.1 System Card. Like OpenAI’s other models, the GPT-5.2 models were trained on diverse
+    datasets, including information that is publicly available on the internet, information that we
+    partner with third parties to access, and information that our users or human trainers and
+    researchers provide or generate.
+  url: https://openai.com/index/gpt-5-system-card-update-gpt-5-2
   source: rss
   tags:
     - genai
@@ -10592,21 +10607,22 @@
   score: 0
   publishedAt: '2025-12-11T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Ten years
+  title: Introducing GPT-5.2
   summary: >-
-    OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI
-    systems that reshaped what’s possible. We share lessons from the past decade and why we remain
-    optimistic about building AGI that benefits all of humanity.
+    GPT-5.2 is our most advanced frontier model for everyday professional work, with
+    state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT
+    and the OpenAI API to power faster, more reliable agentic workflows.
   details: >-
-    OpenAI reflects on ten years of progress, from early research breakthroughs to widely used AI
-    systems that reshaped what’s possible. We share lessons from the past decade and why we remain
-    optimistic about building AGI that benefits all of humanity.
-  url: https://openai.com/index/ten-years
+    GPT-5.2 is our most advanced frontier model for everyday professional work, with
+    state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT
+    and the OpenAI API to power faster, more reliable agentic workflows.
+  url: https://openai.com/index/introducing-gpt-5-2
   source: rss
   tags:
     - genai
     - llm
     - openai
+    - agentic-ai
   score: 0
   publishedAt: '2025-12-11T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -10896,23 +10912,6 @@
   score: 0
   publishedAt: '2025-12-01T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Accenture and OpenAI accelerate enterprise AI success
-  summary: >-
-    Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into
-    the core of their business and unlock new levels of growth.
-  details: >-
-    Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into
-    the core of their business and unlock new levels of growth.
-  url: https://openai.com/index/accenture-partnership
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-    - agentic-ai
-  score: 0
-  publishedAt: '2025-12-01T05:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption
   summary: >-
     OpenAI takes an ownership stake in Thrive Holdings to accelerate enterprise AI adoption,
@@ -10930,6 +10929,23 @@
     - genai
     - llm
     - openai
+  score: 0
+  publishedAt: '2025-12-01T05:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Accenture and OpenAI accelerate enterprise AI success
+  summary: >-
+    Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into
+    the core of their business and unlock new levels of growth.
+  details: >-
+    Accenture and OpenAI are collaborating to help enterprises bring agentic AI capabilities into
+    the core of their business and unlock new levels of growth.
+  url: https://openai.com/index/accenture-partnership
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+    - agentic-ai
   score: 0
   publishedAt: '2025-12-01T05:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -10983,22 +10999,6 @@
   score: 0
   publishedAt: '2025-11-25T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing shopping research in ChatGPT
-  summary: >-
-    Shopping research in ChatGPT helps you explore, compare, and discover products with personalized
-    buyer’s guides that simplify decision-making
-  details: >-
-    Shopping research in ChatGPT helps you explore, compare, and discover products with personalized
-    buyer’s guides that simplify decision-making
-  url: https://openai.com/index/chatgpt-shopping-research
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-11-24T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: GPT-5 and the future of mathematical discovery
   summary: >-
     UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing
@@ -11007,6 +11007,22 @@
     UCLA Professor Ernest Ryu and GPT-5 solved a key question in optimization theory, showcasing
     AI’s role in accelerating mathematical discovery.
   url: https://openai.com/index/gpt-5-mathematical-discovery
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-11-24T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Introducing shopping research in ChatGPT
+  summary: >-
+    Shopping research in ChatGPT helps you explore, compare, and discover products with personalized
+    buyer’s guides that simplify decision-making
+  details: >-
+    Shopping research in ChatGPT helps you explore, compare, and discover products with personalized
+    buyer’s guides that simplify decision-making
+  url: https://openai.com/index/chatgpt-shopping-research
   source: rss
   tags:
     - genai
@@ -11052,18 +11068,6 @@
   score: 0
   publishedAt: '2025-11-20T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Using Codex across the software development lifecycle
-  summary: Watch a webinar on using Codex across the software development lifecycle.
-  details: Watch a webinar on using Codex across the software development lifecycle.
-  url: https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-11-20T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Early experiments in accelerating science with GPT-5
   summary: >-
     OpenAI introduces the first research cases showing how GPT-5 accelerates scientific progress
@@ -11074,6 +11078,18 @@
     across math, physics, biology, and computer science. Explore how AI and researchers collaborate
     to generate proofs, uncover new insights, and reshape the pace of discovery.
   url: https://openai.com/index/accelerating-science-gpt-5
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-11-20T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Using Codex across the software development lifecycle
+  summary: Watch a webinar on using Codex across the software development lifecycle.
+  details: Watch a webinar on using Codex across the software development lifecycle.
+  url: https://openai.com/business/learn/using-codex-across-the-software-development-lifecycle
   source: rss
   tags:
     - genai
@@ -11134,6 +11150,22 @@
   score: 0
   publishedAt: '2025-11-19T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: How Scania accelerates work with AI across its global workforce
+  summary: >-
+    Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and
+    strong guardrails, AI is boosting productivity, quality, and innovation.
+  details: >-
+    Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and
+    strong guardrails, AI is boosting productivity, quality, and innovation.
+  url: https://openai.com/index/scania
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-11-19T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Building more with GPT-5.1-Codex-Max
   summary: >-
     Introducing GPT-5.1-Codex-Max, a faster, more intelligent agentic coding model for Codex. The
@@ -11150,22 +11182,6 @@
     - llm
     - openai
     - agentic-ai
-  score: 0
-  publishedAt: '2025-11-19T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How Scania accelerates work with AI across its global workforce
-  summary: >-
-    Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and
-    strong guardrails, AI is boosting productivity, quality, and innovation.
-  details: >-
-    Global manufacturer Scania is scaling AI with ChatGPT Enterprise. With team-based onboarding and
-    strong guardrails, AI is boosting productivity, quality, and innovation.
-  url: https://openai.com/index/scania
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
   score: 0
   publishedAt: '2025-11-19T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
@@ -11288,6 +11304,22 @@
   score: 0
   publishedAt: '2025-11-13T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: How Philips is scaling AI literacy across 70,000 employees
+  summary: >-
+    Philips is scaling AI literacy with ChatGPT Enterprise, training 70,000 employees to use AI
+    responsibly and improve healthcare outcomes worldwide.
+  details: >-
+    Philips is scaling AI literacy with ChatGPT Enterprise, training 70,000 employees to use AI
+    responsibly and improve healthcare outcomes worldwide.
+  url: https://openai.com/index/philips
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-11-13T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing GPT-5.1 for developers
   summary: >-
     GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt
@@ -11308,22 +11340,6 @@
   summary: Collaborate with others, and ChatGPT, in the same conversation.
   details: Collaborate with others, and ChatGPT, in the same conversation.
   url: https://openai.com/index/group-chats-in-chatgpt
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-11-13T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: How Philips is scaling AI literacy across 70,000 employees
-  summary: >-
-    Philips is scaling AI literacy with ChatGPT Enterprise, training 70,000 employees to use AI
-    responsibly and improve healthcare outcomes worldwide.
-  details: >-
-    Philips is scaling AI literacy with ChatGPT Enterprise, training 70,000 employees to use AI
-    responsibly and improve healthcare outcomes worldwide.
-  url: https://openai.com/index/philips
   source: rss
   tags:
     - genai
@@ -11364,22 +11380,6 @@
   score: 0
   publishedAt: '2025-11-12T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum
-  summary: >-
-    This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and
-    Thinking, including new evaluations for mental health and emotional reliance.
-  details: >-
-    This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and
-    Thinking, including new evaluations for mental health and emotional reliance.
-  url: https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-11-12T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'GPT-5.1: A smarter, more conversational ChatGPT'
   summary: >-
     We’re upgrading the GPT-5 series with warmer, more capable models and new ways to customize
@@ -11388,6 +11388,22 @@
     We’re upgrading the GPT-5 series with warmer, more capable models and new ways to customize
     ChatGPT’s tone and style. GPT-5.1 starts rolling out today to paid users.
   url: https://openai.com/index/gpt-5-1
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-11-12T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum
+  summary: >-
+    This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and
+    Thinking, including new evaluations for mental health and emotional reliance.
+  details: >-
+    This GPT-5 system card addendum provides updated safety metrics for GPT-5.1 Instant and
+    Thinking, including new evaluations for mental health and emotional reliance.
+  url: https://openai.com/index/gpt-5-system-card-addendum-gpt-5-1
   source: rss
   tags:
     - genai
@@ -11430,22 +11446,6 @@
   score: 0
   publishedAt: '2025-11-07T11:30:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: AI progress and recommendations
-  summary: >-
-    AI is advancing fast. We have the chance to shape its progress—toward discovery, safety, and a
-    better future for everyone.
-  details: >-
-    AI is advancing fast. We have the chance to shape its progress—toward discovery, safety, and a
-    better future for everyone.
-  url: https://openai.com/index/ai-progress-and-recommendations
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-11-06T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing the Teen Safety Blueprint
   summary: >-
     Discover OpenAI’s Teen Safety Blueprint—a roadmap for building AI responsibly with safeguards,
@@ -11454,6 +11454,22 @@
     Discover OpenAI’s Teen Safety Blueprint—a roadmap for building AI responsibly with safeguards,
     age-appropriate design, and collaboration to protect and empower young people online.
   url: https://openai.com/index/introducing-the-teen-safety-blueprint
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-11-06T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: AI progress and recommendations
+  summary: >-
+    AI is advancing fast. We have the chance to shape its progress—toward discovery, safety, and a
+    better future for everyone.
+  details: >-
+    AI is advancing fast. We have the chance to shape its progress—toward discovery, safety, and a
+    better future for everyone.
+  url: https://openai.com/index/ai-progress-and-recommendations
   source: rss
   tags:
     - genai
@@ -11672,22 +11688,6 @@
   score: 0
   publishedAt: '2025-10-28T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Built to benefit everyone
-  summary: >-
-    OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure
-    AI benefits everyone while advancing innovation responsibly.
-  details: >-
-    OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure
-    AI benefits everyone while advancing innovation responsibly.
-  url: https://openai.com/index/built-to-benefit-everyone
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-10-28T06:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: The next chapter of the Microsoft–OpenAI partnership
   summary: >-
     Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands
@@ -11696,6 +11696,22 @@
     Microsoft and OpenAI sign a new agreement that strengthens its long-term partnership, expands
     innovation, and ensures responsible AI progress.
   url: https://openai.com/index/next-chapter-of-microsoft-openai-partnership
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-10-28T06:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Built to benefit everyone
+  summary: >-
+    OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure
+    AI benefits everyone while advancing innovation responsibly.
+  details: >-
+    OpenAI’s recapitalization strengthens mission-focused governance, expanding resources to ensure
+    AI benefits everyone while advancing innovation responsibly.
+  url: https://openai.com/index/built-to-benefit-everyone
   source: rss
   tags:
     - genai
@@ -11722,22 +11738,6 @@
   score: 0
   publishedAt: '2025-10-27T12:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Addendum to GPT-5 System Card: Sensitive conversations'
-  summary: >-
-    This system card details GPT-5’s improvements in handling sensitive conversations, including new
-    benchmarks for emotional reliance, mental health, and jailbreak resistance.
-  details: >-
-    This system card details GPT-5’s improvements in handling sensitive conversations, including new
-    benchmarks for emotional reliance, mental health, and jailbreak resistance.
-  url: https://openai.com/index/gpt-5-system-card-sensitive-conversations
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-10-27T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Strengthening ChatGPT’s responses in sensitive conversations
   summary: >-
     OpenAI collaborated with 170+ mental health experts to improve ChatGPT’s ability to recognize
@@ -11749,6 +11749,22 @@
     responses by up to 80%. Learn how we’re making ChatGPT safer and more supportive in sensitive
     moments.
   url: https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-10-27T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Addendum to GPT-5 System Card: Sensitive conversations'
+  summary: >-
+    This system card details GPT-5’s improvements in handling sensitive conversations, including new
+    benchmarks for emotional reliance, mental health, and jailbreak resistance.
+  details: >-
+    This system card details GPT-5’s improvements in handling sensitive conversations, including new
+    benchmarks for emotional reliance, mental health, and jailbreak resistance.
+  url: https://openai.com/index/gpt-5-system-card-sensitive-conversations
   source: rss
   tags:
     - genai
@@ -13697,22 +13713,6 @@
   score: 0
   publishedAt: '2025-07-17T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Statement from the OpenAI Board of Directors on the Nonprofit Commission Report
-  summary: >-
-    The Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for
-    their extensive work and engagement.
-  details: >-
-    The Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for
-    their extensive work and engagement.
-  url: https://openai.com/index/nonprofit-commission-report
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-07-17T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI nonprofit jam
   summary: >-
     At OpenAI, we build tools to help people solve hard problems—including nonprofits working on the
@@ -13741,6 +13741,22 @@
     Invideo AI uses OpenAI’s GPT-4.1, gpt-image-1, and text-to-speech models to transform creative
     ideas into professional videos in minutes.
   url: https://openai.com/index/invideo-ai
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-07-17T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Statement from the OpenAI Board of Directors on the Nonprofit Commission Report
+  summary: >-
+    The Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for
+    their extensive work and engagement.
+  details: >-
+    The Board of Directors thanks the members of the independent OpenAI Nonprofit Commission for
+    their extensive work and engagement.
+  url: https://openai.com/index/nonprofit-commission-report
   source: rss
   tags:
     - genai
@@ -13988,30 +14004,14 @@
   score: 0
   publishedAt: '2025-06-05T02:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “High Five”: Philippines political comments'
+  title: 'Operation “Uncle Spam”: US polarization influence activity'
   summary: >-
-    OpenAI banned accounts using AI to generate comments about Philippine politics and public
-    officials across social platforms.
+    OpenAI banned China-origin accounts using AI to generate US political content and research
+    people, movements, and online communities.
   details: >-
-    OpenAI banned accounts using AI to generate comments about Philippine politics and public
-    officials across social platforms.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-high-five
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-06-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “VAGue Focus”: Social engineering and influence activity'
-  summary: >-
-    OpenAI banned accounts using AI for social engineering, surveillance-themed research, and
-    influence activity targeting critics.
-  details: >-
-    OpenAI banned accounts using AI for social engineering, surveillance-themed research, and
-    influence activity targeting critics.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus
+    OpenAI banned China-origin accounts using AI to generate US political content and research
+    people, movements, and online communities.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam
   source: rss
   tags:
     - genai
@@ -14036,14 +14036,14 @@
   score: 0
   publishedAt: '2025-06-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “Sneer Review”: China-origin influence activity'
+  title: 'Operation “VAGue Focus”: Social engineering and influence activity'
   summary: >-
-    OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media
-    influencer and related US topics.
+    OpenAI banned accounts using AI for social engineering, surveillance-themed research, and
+    influence activity targeting critics.
   details: >-
-    OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media
-    influencer and related US topics.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review
+    OpenAI banned accounts using AI for social engineering, surveillance-themed research, and
+    influence activity targeting critics.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-vague-focus
   source: rss
   tags:
     - genai
@@ -14068,14 +14068,30 @@
   score: 0
   publishedAt: '2025-06-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Vixen and Keyhole Panda: China-linked cyber operations'
+  title: 'Operation “Sneer Review”: China-origin influence activity'
   summary: >-
-    OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to
-    support vulnerability research, scripting, translation, and operational troubleshooting.
+    OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media
+    influencer and related US topics.
   details: >-
-    OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to
-    support vulnerability research, scripting, translation, and operational troubleshooting.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda
+    OpenAI banned accounts using AI to generate posts criticizing a Taiwanese social media
+    influencer and related US topics.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-sneer-review
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-06-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Operation “High Five”: Philippines political comments'
+  summary: >-
+    OpenAI banned accounts using AI to generate comments about Philippine politics and public
+    officials across social platforms.
+  details: >-
+    OpenAI banned accounts using AI to generate comments about Philippine politics and public
+    officials across social platforms.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-high-five
   source: rss
   tags:
     - genai
@@ -14092,22 +14108,6 @@
     OpenAI banned accounts associated with suspected deceptive employment campaigns that used AI to
     develop materials for potentially fraudulent remote-job applications.
   url: https://openai.com/index/disrupting-malicious-uses-of-ai-it-workers
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-06-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “Uncle Spam”: US polarization influence activity'
-  summary: >-
-    OpenAI banned China-origin accounts using AI to generate US political content and research
-    people, movements, and online communities.
-  details: >-
-    OpenAI banned China-origin accounts using AI to generate US political content and research
-    people, movements, and online communities.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-uncle-spam
   source: rss
   tags:
     - genai
@@ -14140,6 +14140,22 @@
     OpenAI banned Russian-language accounts using AI to build malware, refine loaders, and
     troubleshoot cyber tooling.
   url: https://openai.com/index/disrupting-malicious-uses-of-ai-scopecreep
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-06-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Vixen and Keyhole Panda: China-linked cyber operations'
+  summary: >-
+    OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to
+    support vulnerability research, scripting, translation, and operational troubleshooting.
+  details: >-
+    OpenAI banned accounts associated with threat actors publicly attributed to the PRC, using AI to
+    support vulnerability research, scripting, translation, and operational troubleshooting.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-vixen-keyhole-panda
   source: rss
   tags:
     - genai
@@ -14311,34 +14327,6 @@
   score: 0
   publishedAt: '2025-05-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Collaborate and write with GPT-4o
-  summary: >-
-    Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine,
-    and adjust tone faster.
-  details: >-
-    Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine,
-    and adjust tone faster.
-  url: https://openai.com/business/learn/collaborate-and-write-with-gpt-4o
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-05-08T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Automate complex workflows with OpenAI o3
-  summary: See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.
-  details: See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.
-  url: https://openai.com/business/learn/automate-complex-workflows-with-openai-o3
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-05-08T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Connect internal knowledge from Google Drive
   summary: >-
     See how ChatGPT can connect to Google Drive to use internal knowledge and answer questions with
@@ -14363,6 +14351,34 @@
     See how ChatGPT image generation helps create branded visuals and product mockups from prompts,
     sketches, or uploaded images.
   url: https://openai.com/business/learn/create-on-brand-visuals-with-image-generation
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-05-08T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Collaborate and write with GPT-4o
+  summary: >-
+    Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine,
+    and adjust tone faster.
+  details: >-
+    Explore how GPT-4o makes writing and collaboration more natural, helping teams draft, refine,
+    and adjust tone faster.
+  url: https://openai.com/business/learn/collaborate-and-write-with-gpt-4o
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-05-08T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Automate complex workflows with OpenAI o3
+  summary: See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.
+  details: See how OpenAI o3 can reason through complex tasks and help automate multi-step workflows.
+  url: https://openai.com/business/learn/automate-complex-workflows-with-openai-o3
   source: rss
   tags:
     - genai
@@ -14600,18 +14616,6 @@
   score: 0
   publishedAt: '2025-04-22T06:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing OpenAI o3 and o4-mini
-  summary: Our smartest and most capable models to date with full tool access
-  details: Our smartest and most capable models to date with full tool access
-  url: https://openai.com/index/introducing-o3-and-o4-mini
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-04-16T10:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI o3 and o4-mini System Card
   summary: >-
     OpenAI o3 and OpenAI o4-mini combine state-of-the-art reasoning with full tool capabilities—web
@@ -14634,6 +14638,18 @@
   summary: ''
   details: ''
   url: https://openai.com/index/thinking-with-images
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-04-16T10:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Introducing OpenAI o3 and o4-mini
+  summary: Our smartest and most capable models to date with full tool access
+  details: Our smartest and most capable models to date with full tool access
+  url: https://openai.com/index/introducing-o3-and-o4-mini
   source: rss
   tags:
     - genai
@@ -14688,22 +14704,6 @@
   score: 0
   publishedAt: '2025-04-14T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Creating a contextual workspace in ChatGPT
-  summary: >-
-    Discover how ChatGPT Projects helps organize files, save context, and keep conversations
-    consistent across workstreams.
-  details: >-
-    Discover how ChatGPT Projects helps organize files, save context, and keep conversations
-    consistent across workstreams.
-  url: https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-04-13T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Prototyping with canvas in ChatGPT
   summary: >-
     See how to go from a product requirements document to a working HTML/React prototype using
@@ -14728,6 +14728,22 @@
     See how ChatGPT can plan, search, read sources, and compile a detailed research report to
     support market analysis.
   url: https://openai.com/business/learn/market-research-with-chatgpt
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-04-13T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Creating a contextual workspace in ChatGPT
+  summary: >-
+    Discover how ChatGPT Projects helps organize files, save context, and keep conversations
+    consistent across workstreams.
+  details: >-
+    Discover how ChatGPT Projects helps organize files, save context, and keep conversations
+    consistent across workstreams.
+  url: https://openai.com/business/learn/creating-a-contextual-workspace-in-chatgpt
   source: rss
   tags:
     - genai
@@ -14788,18 +14804,6 @@
   score: 0
   publishedAt: '2025-04-08T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Shipping code to your IDE with ChatGPT
-  summary: See how ChatGPT can help move generated code into your IDE to speed up development workflows.
-  details: See how ChatGPT can help move generated code into your IDE to speed up development workflows.
-  url: https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-04-08T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Vision and voice in ChatGPT
   summary: >-
     See how vision and voice in ChatGPT help teams work with multimodal inputs and communicate more
@@ -14816,6 +14820,30 @@
   score: 0
   publishedAt: '2025-04-08T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Shipping code to your IDE with ChatGPT
+  summary: See how ChatGPT can help move generated code into your IDE to speed up development workflows.
+  details: See how ChatGPT can help move generated code into your IDE to speed up development workflows.
+  url: https://openai.com/business/learn/shipping-code-to-your-ide-with-chatgpt
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-04-08T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Canva enables creativity with AI
+  summary: A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.
+  details: A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.
+  url: https://openai.com/index/canva-cam-adams
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-04-07T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI’s EU Economic Blueprint
   summary: >-
     Today, OpenAI is sharing the EU Economic Blueprint—a set of proposals to help Europe seize the
@@ -14826,18 +14854,6 @@
     promise of artificial intelligence, drive sustainable economic growth across the region, and
     ensure that AI is developed and deployed by Europe, in Europe, for Europe.
   url: https://openai.com/global-affairs/openais-eu-economic-blueprint
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-04-07T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Canva enables creativity with AI
-  summary: A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.
-  details: A conversation with Cameron Adams, Chief Product Officer and Co-founder of Canva.
-  url: https://openai.com/index/canva-cam-adams
   source: rss
   tags:
     - genai
@@ -15434,10 +15450,10 @@
   score: 0
   publishedAt: '2025-02-04T11:30:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Catching halibut with ChatGPT
-  summary: Using ChatGPT to catch halibut
-  details: Using ChatGPT to catch halibut
-  url: https://openai.com/index/fishing-for-first-timers
+  title: Building a custom math tutor powered by ChatGPT
+  summary: ChatGPT and personal tutoring
+  details: ChatGPT and personal tutoring
+  url: https://openai.com/index/my-dog-the-math-tutor
   source: rss
   tags:
     - genai
@@ -15446,10 +15462,10 @@
   score: 0
   publishedAt: '2025-02-04T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Building a custom math tutor powered by ChatGPT
-  summary: ChatGPT and personal tutoring
-  details: ChatGPT and personal tutoring
-  url: https://openai.com/index/my-dog-the-math-tutor
+  title: Catching halibut with ChatGPT
+  summary: Using ChatGPT to catch halibut
+  details: Using ChatGPT to catch halibut
+  url: https://openai.com/index/fishing-for-first-timers
   source: rss
   tags:
     - genai
@@ -15470,18 +15486,6 @@
   score: 0
   publishedAt: '2025-02-04T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Understanding complex trends with deep research
-  summary: How OpenAI deep research helps Bain & Company understand complex industry trends.
-  details: How OpenAI deep research helps Bain & Company understand complex industry trends.
-  url: https://openai.com/index/deep-research
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-02-02T16:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Introducing deep research
   summary: >-
     An agent that uses reasoning to synthesize large amounts of online information and complete
@@ -15498,14 +15502,26 @@
   score: 0
   publishedAt: '2025-02-02T16:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Covert influence operation: Ghana election activity'
+  title: Understanding complex trends with deep research
+  summary: How OpenAI deep research helps Bain & Company understand complex industry trends.
+  details: How OpenAI deep research helps Bain & Company understand complex industry trends.
+  url: https://openai.com/index/deep-research
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-02-02T16:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Romance-baiting scam: AI-assisted pig butchering workflows'
   summary: >-
-    OpenAI banned accounts using AI to generate articles, posts, and fake engagement around Ghana’s
-    2024 presidential election.
+    OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and
+    generate romance, investment scam conversations.
   details: >-
-    OpenAI banned accounts using AI to generate articles, posts, and fake engagement around Ghana’s
-    2024 presidential election.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election
+    OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and
+    generate romance, investment scam conversations.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam
   source: rss
   tags:
     - genai
@@ -15514,14 +15530,14 @@
   score: 0
   publishedAt: '2025-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “Peer Review”: AI-assisted surveillance planning'
+  title: 'Cyber threat actors: AI-assisted intrusion research'
   summary: >-
-    OpenAI banned likely China-origin accounts using AI to draft surveillance-tool pitches, analyze
-    documents, and debug code.
+    OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat
+    actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.
   details: >-
-    OpenAI banned likely China-origin accounts using AI to draft surveillance-tool pitches, analyze
-    documents, and debug code.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review
+    OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat
+    actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors
   source: rss
   tags:
     - genai
@@ -15546,22 +15562,6 @@
   score: 0
   publishedAt: '2025-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Romance-baiting scam: AI-assisted pig butchering workflows'
-  summary: >-
-    OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and
-    generate romance, investment scam conversations.
-  details: >-
-    OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and
-    generate romance, investment scam conversations.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2025-02-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Task scam: AI-assisted fake review jobs'
   summary: >-
     OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate messages
@@ -15578,14 +15578,14 @@
   score: 0
   publishedAt: '2025-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Cyber threat actors: AI-assisted intrusion research'
+  title: 'Covert influence operation: Ghana election activity'
   summary: >-
-    OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat
-    actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.
+    OpenAI banned accounts using AI to generate articles, posts, and fake engagement around Ghana’s
+    2024 presidential election.
   details: >-
-    OpenAI banned accounts potentially associated with publicly reported DPRK-affiliated threat
-    actors using AI to research intrusion tooling, phishing, malware, and cryptocurrency targeting.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-cyber-threat-actors
+    OpenAI banned accounts using AI to generate articles, posts, and fake engagement around Ghana’s
+    2024 presidential election.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-ghana-election
   source: rss
   tags:
     - genai
@@ -15626,17 +15626,21 @@
   score: 0
   publishedAt: '2025-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: OpenAI o3-mini
-  summary: ''
-  details: ''
-  url: https://openai.com/index/openai-o3-mini
+  title: 'Operation “Peer Review”: AI-assisted surveillance planning'
+  summary: >-
+    OpenAI banned likely China-origin accounts using AI to draft surveillance-tool pitches, analyze
+    documents, and debug code.
+  details: >-
+    OpenAI banned likely China-origin accounts using AI to draft surveillance-tool pitches, analyze
+    documents, and debug code.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-peer-review
   source: rss
   tags:
     - genai
     - llm
     - openai
   score: 0
-  publishedAt: '2025-01-31T11:00:00.000Z'
+  publishedAt: '2025-02-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI o3-mini System Card
   summary: >-
@@ -15646,6 +15650,18 @@
     This report outlines the safety work carried out for the OpenAI o3-mini model, including safety
     evaluations, external red teaming, and Preparedness Framework evaluations.
   url: https://openai.com/index/o3-mini-system-card
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2025-01-31T11:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: OpenAI o3-mini
+  summary: ''
+  details: ''
+  url: https://openai.com/index/openai-o3-mini
   source: rss
   tags:
     - genai
@@ -15689,10 +15705,10 @@
   score: 0
   publishedAt: '2025-01-23T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Computer-Using Agent
+  title: Introducing Operator
   summary: ''
   details: ''
-  url: https://openai.com/index/computer-using-agent
+  url: https://openai.com/index/introducing-operator
   source: rss
   tags:
     - genai
@@ -15701,10 +15717,10 @@
   score: 0
   publishedAt: '2025-01-23T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Introducing Operator
+  title: Computer-Using Agent
   summary: ''
   details: ''
-  url: https://openai.com/index/introducing-operator
+  url: https://openai.com/index/computer-using-agent
   source: rss
   tags:
     - genai
@@ -15888,16 +15904,10 @@
   score: 0
   publishedAt: '2024-12-09T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Sora System Card
-  summary: >-
-    Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and
-    generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is
-    designed to give people expanded tools for storytelling and creative expression.
-  details: >-
-    Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and
-    generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is
-    designed to give people expanded tools for storytelling and creative expression.
-  url: https://openai.com/index/sora-system-card
+  title: Vallée Duhamel & Sora
+  summary: Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.
+  details: Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.
+  url: https://openai.com/index/sora-vallee-duhamel
   source: rss
   tags:
     - genai
@@ -15942,10 +15952,16 @@
   score: 0
   publishedAt: '2024-12-09T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Vallée Duhamel & Sora
-  summary: Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.
-  details: Filmmaking duo Vallée Duhamel explains how Sora helps build new worlds.
-  url: https://openai.com/index/sora-vallee-duhamel
+  title: Sora System Card
+  summary: >-
+    Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and
+    generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is
+    designed to give people expanded tools for storytelling and creative expression.
+  details: >-
+    Sora is OpenAI’s video generation model, designed to take text, image, and video inputs and
+    generate a new video as an output. Sora builds on learnings from DALL-E and GPT models, and is
+    designed to give people expanded tools for storytelling and creative expression.
+  url: https://openai.com/index/sora-system-card
   source: rss
   tags:
     - genai
@@ -16343,46 +16359,14 @@
   score: 0
   publishedAt: '2024-10-01T09:59:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'STORM-0817: Iran-linked malware and scraping activity'
+  title: 'Operation “A2Z”: Multilingual influence activity'
   summary: >-
-    OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social
-    platforms, and translate tooling.
+    OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about
+    elections, Ukraine, and politics across platforms.
   details: >-
-    OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social
-    platforms, and translate tooling.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2024-10-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Corrupt Comment: Anti-corruption foundation criticism'
-  summary: >-
-    OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption
-    foundation and related figures.
-  details: >-
-    OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption
-    foundation and related figures.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2024-10-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Hoax: Fake Russian “troll” error message'
-  summary: >-
-    OpenAI banned an account that likely originated in the US and used AI to create a fake ChatGPT
-    error message claiming to detect “Russian troll” activity.
-  details: >-
-    OpenAI banned an account that likely originated in the US and used AI to create a fake ChatGPT
-    error message claiming to detect “Russian troll” activity.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll
+    OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about
+    elections, Ukraine, and politics across platforms.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-a2z
   source: rss
   tags:
     - genai
@@ -16423,6 +16407,88 @@
   score: 0
   publishedAt: '2024-10-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Operation “Stop News”: Russia-origin influence activity'
+  summary: >-
+    OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and
+    posts targeting Ukraine and the West.
+  details: >-
+    OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and
+    posts targeting Ukraine and the West.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2024-10-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Hoax: Fake Russian “troll” error message'
+  summary: >-
+    OpenAI banned an account that likely originated in the US and used AI to create a fake ChatGPT
+    error message claiming to detect “Russian troll” activity.
+  details: >-
+    OpenAI banned an account that likely originated in the US and used AI to create a fake ChatGPT
+    error message claiming to detect “Russian troll” activity.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-hoax-russian-troll
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2024-10-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'STORM-0817: Iran-linked malware and scraping activity'
+  summary: >-
+    OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social
+    platforms, and translate tooling.
+  details: >-
+    OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social
+    platforms, and translate tooling.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2024-10-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'SweetSpecter: China-linked cyber activity'
+  summary: >-
+    OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as
+    SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing
+    activity.
+  details: >-
+    OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as
+    SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing
+    activity.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2024-10-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'CyberAv3ngers: Iran-linked cyber research activity'
+  summary: >-
+    OpenAI banned accounts that appeared to belong to CyberAv3ngers using AI to research industrial
+    control systems, default credentials, and targets.
+  details: >-
+    OpenAI banned accounts that appeared to belong to CyberAv3ngers using AI to research industrial
+    control systems, default credentials, and targets.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2024-10-01T00:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Tort Report: Abusive reporting activity'
   summary: >-
     OpenAI banned accounts using AI to draft abusive reports and complaints targeting Vietnamese
@@ -16455,64 +16521,14 @@
   score: 0
   publishedAt: '2024-10-01T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'CyberAv3ngers: Iran-linked cyber research activity'
+  title: 'Corrupt Comment: Anti-corruption foundation criticism'
   summary: >-
-    OpenAI banned accounts that appeared to belong to CyberAv3ngers using AI to research industrial
-    control systems, default credentials, and targets.
+    OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption
+    foundation and related figures.
   details: >-
-    OpenAI banned accounts that appeared to belong to CyberAv3ngers using AI to research industrial
-    control systems, default credentials, and targets.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-cyberav3ngers
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2024-10-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “A2Z”: Multilingual influence activity'
-  summary: >-
-    OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about
-    elections, Ukraine, and politics across platforms.
-  details: >-
-    OpenAI banned “A2Z” accounts using AI to generate multilingual influence content about
-    elections, Ukraine, and politics across platforms.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-a2z
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2024-10-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Operation “Stop News”: Russia-origin influence activity'
-  summary: >-
-    OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and
-    posts targeting Ukraine and the West.
-  details: >-
-    OpenAI banned Russia-origin “Stop News” accounts using AI to generate multilingual articles and
-    posts targeting Ukraine and the West.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-stop-news-2024
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2024-10-01T00:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'SweetSpecter: China-linked cyber activity'
-  summary: >-
-    OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as
-    SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing
-    activity.
-  details: >-
-    OpenAI banned accounts likely belonging to a suspected China-based adversary tracked as
-    SweetSpecter, using AI to research vulnerabilities, write code, and support spear-phishing
-    activity.
-  url: https://openai.com/index/disrupting-malicious-uses-of-ai-sweetspecter
+    OpenAI banned accounts using AI to generate comments criticizing a Russian anti-corruption
+    foundation and related figures.
+  url: https://openai.com/index/disrupting-malicious-uses-of-ai-corrupt-comment
   source: rss
   tags:
     - genai
@@ -16673,14 +16689,10 @@
   score: 0
   publishedAt: '2024-09-12T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Decoding genetics with OpenAI o1
-  summary: >-
-    Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of
-    diagnosing rare medical challenges.
-  details: >-
-    Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of
-    diagnosing rare medical challenges.
-  url: https://openai.com/index/o1-genetics
+  title: Economics and reasoning with OpenAI o1
+  summary: Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.
+  details: Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.
+  url: https://openai.com/index/o1-economics
   source: rss
   tags:
     - genai
@@ -16689,14 +16701,14 @@
   score: 0
   publishedAt: '2024-09-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Coding with OpenAI o1
+  title: Decoding genetics with OpenAI o1
   summary: >-
-    Scott Wu, CEO and Co-Founder of Cognition, explains how OpenAI o1 makes coding decisions in a
-    more human-like way.
+    Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of
+    diagnosing rare medical challenges.
   details: >-
-    Scott Wu, CEO and Co-Founder of Cognition, explains how OpenAI o1 makes coding decisions in a
-    more human-like way.
-  url: https://openai.com/index/o1-coding
+    Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of
+    diagnosing rare medical challenges.
+  url: https://openai.com/index/o1-genetics
   source: rss
   tags:
     - genai
@@ -16717,10 +16729,14 @@
   score: 0
   publishedAt: '2024-09-12T00:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Economics and reasoning with OpenAI o1
-  summary: Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.
-  details: Economist Tyler Cowen explains how OpenAI o1 tackles complex economic questions.
-  url: https://openai.com/index/o1-economics
+  title: Coding with OpenAI o1
+  summary: >-
+    Scott Wu, CEO and Co-Founder of Cognition, explains how OpenAI o1 makes coding decisions in a
+    more human-like way.
+  details: >-
+    Scott Wu, CEO and Co-Founder of Cognition, explains how OpenAI o1 makes coding decisions in a
+    more human-like way.
+  url: https://openai.com/index/o1-coding
   source: rss
   tags:
     - genai
@@ -16793,10 +16809,10 @@
   score: 0
   publishedAt: '2024-08-20T11:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Fine-tuning now available for GPT-4o
-  summary: ''
-  details: ''
-  url: https://openai.com/index/gpt-4o-fine-tuning
+  title: Putting AI to work at Upwork
+  summary: Upwork puts AI to work, uniting team members, operations and product development
+  details: Upwork puts AI to work, uniting team members, operations and product development
+  url: https://openai.com/index/upwork
   source: rss
   tags:
     - genai
@@ -16805,10 +16821,10 @@
   score: 0
   publishedAt: '2024-08-20T10:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Putting AI to work at Upwork
-  summary: Upwork puts AI to work, uniting team members, operations and product development
-  details: Upwork puts AI to work, uniting team members, operations and product development
-  url: https://openai.com/index/upwork
+  title: Fine-tuning now available for GPT-4o
+  summary: ''
+  details: ''
+  url: https://openai.com/index/gpt-4o-fine-tuning
   source: rss
   tags:
     - genai
@@ -18010,18 +18026,6 @@
   score: 0
   publishedAt: '2024-03-18T07:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Saving lives with AI health coaching
-  summary: Healthify collaborates with OpenAI to improve millions of lives with sustainable weight loss.
-  details: Healthify collaborates with OpenAI to improve millions of lives with sustainable weight loss.
-  url: https://openai.com/index/healthify
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2024-03-13T07:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: 'Global news partnerships: Le Monde and Prisa Media'
   summary: >-
     We have partnered with international news organizations Le Monde and Prisa Media to bring French
@@ -18030,6 +18034,18 @@
     We have partnered with international news organizations Le Monde and Prisa Media to bring French
     and Spanish news content to ChatGPT.
   url: https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2024-03-13T07:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Saving lives with AI health coaching
+  summary: Healthify collaborates with OpenAI to improve millions of lives with sustainable weight loss.
+  details: Healthify collaborates with OpenAI to improve millions of lives with sustainable weight loss.
+  url: https://openai.com/index/healthify
   source: rss
   tags:
     - genai
@@ -18062,10 +18078,10 @@
   score: 0
   publishedAt: '2024-03-08T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Sparking a more productive company with ChatGPT Enterprise
-  summary: Match Group uses ChatGPT Enterprise to spark creativity and impact.
-  details: Match Group uses ChatGPT Enterprise to spark creativity and impact.
-  url: https://openai.com/index/match-group
+  title: Improving health literacy and patient well-being
+  summary: Lifespan uses GPT-4 to radically improve health literacy and patient outcomes.
+  details: Lifespan uses GPT-4 to radically improve health literacy and patient outcomes.
+  url: https://openai.com/index/lifespan
   source: rss
   tags:
     - genai
@@ -18074,10 +18090,10 @@
   score: 0
   publishedAt: '2024-03-06T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Improving health literacy and patient well-being
-  summary: Lifespan uses GPT-4 to radically improve health literacy and patient outcomes.
-  details: Lifespan uses GPT-4 to radically improve health literacy and patient outcomes.
-  url: https://openai.com/index/lifespan
+  title: Sparking a more productive company with ChatGPT Enterprise
+  summary: Match Group uses ChatGPT Enterprise to spark creativity and impact.
+  details: Match Group uses ChatGPT Enterprise to spark creativity and impact.
+  url: https://openai.com/index/match-group
   source: rss
   tags:
     - genai
@@ -19037,10 +19053,17 @@
   score: 0
   publishedAt: '2023-03-17T07:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Preserving languages for the future
-  summary: How Iceland is using GPT-4 to preserve its language.
-  details: How Iceland is using GPT-4 to preserve its language.
-  url: https://openai.com/index/government-of-iceland
+  title: GPT-4
+  summary: >-
+    We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4
+    is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while
+    less capable than humans in many real-world scenarios, exhibits human-level performance…
+  details: >-
+    We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4
+    is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while
+    less capable than humans in many real-world scenarios, exhibits human-level performance on
+    various professional and academic benchmarks.
+  url: https://openai.com/index/gpt-4-research
   source: rss
   tags:
     - genai
@@ -19073,17 +19096,10 @@
   score: 0
   publishedAt: '2023-03-14T07:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: GPT-4
-  summary: >-
-    We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4
-    is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while
-    less capable than humans in many real-world scenarios, exhibits human-level performance…
-  details: >-
-    We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4
-    is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while
-    less capable than humans in many real-world scenarios, exhibits human-level performance on
-    various professional and academic benchmarks.
-  url: https://openai.com/index/gpt-4-research
+  title: Preserving languages for the future
+  summary: How Iceland is using GPT-4 to preserve its language.
+  details: How Iceland is using GPT-4 to preserve its language.
+  url: https://openai.com/index/government-of-iceland
   source: rss
   tags:
     - genai
@@ -19658,10 +19674,10 @@
   score: 0
   publishedAt: '2022-03-03T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Economic impacts research at OpenAI
-  summary: "Call for expressions of interest to study the economic impacts of large language\_models."
-  details: "Call for expressions of interest to study the economic impacts of large language\_models."
-  url: https://openai.com/index/economic-impacts
+  title: Lessons learned on language model safety and misuse
+  summary: "We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed\_models."
+  details: "We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed\_models."
+  url: https://openai.com/index/language-model-safety-and-misuse
   source: rss
   tags:
     - genai
@@ -19670,10 +19686,10 @@
   score: 0
   publishedAt: '2022-03-03T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Lessons learned on language model safety and misuse
-  summary: "We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed\_models."
-  details: "We describe our latest thinking in the hope of helping other AI developers address safety and misuse of deployed\_models."
-  url: https://openai.com/index/language-model-safety-and-misuse
+  title: Economic impacts research at OpenAI
+  summary: "Call for expressions of interest to study the economic impacts of large language\_models."
+  details: "Call for expressions of interest to study the economic impacts of large language\_models."
+  url: https://openai.com/index/economic-impacts
   source: rss
   tags:
     - genai
@@ -19978,10 +19994,13 @@
   score: 0
   publishedAt: '2021-01-25T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'DALL·E: Creating images from text'
-  summary: "We’ve trained a neural network called DALL·E that creates images from text captions for a wide range of concepts expressible in natural\_language."
-  details: "We’ve trained a neural network called DALL·E that creates images from text captions for a wide range of concepts expressible in natural\_language."
-  url: https://openai.com/index/dall-e
+  title: 'CLIP: Connecting text and images'
+  summary: >-
+    We’re introducing a neural network called CLIP which efficiently learns visual concepts from
+    natural language supervision. CLIP can be applied to any visual classification benchmark by
+    simply providing the names of the visual categories to be recognized, similar to the “zero-shot…
+  details: "We’re introducing a neural network called CLIP which efficiently learns visual concepts from natural language supervision. CLIP can be applied to any visual classification benchmark by simply providing the names of the visual categories to be recognized, similar to the “zero-shot” capabilities of GPT-2 and\_GPT-3."
+  url: https://openai.com/index/clip
   source: rss
   tags:
     - genai
@@ -19990,13 +20009,10 @@
   score: 0
   publishedAt: '2021-01-05T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'CLIP: Connecting text and images'
-  summary: >-
-    We’re introducing a neural network called CLIP which efficiently learns visual concepts from
-    natural language supervision. CLIP can be applied to any visual classification benchmark by
-    simply providing the names of the visual categories to be recognized, similar to the “zero-shot…
-  details: "We’re introducing a neural network called CLIP which efficiently learns visual concepts from natural language supervision. CLIP can be applied to any visual classification benchmark by simply providing the names of the visual categories to be recognized, similar to the “zero-shot” capabilities of GPT-2 and\_GPT-3."
-  url: https://openai.com/index/clip
+  title: 'DALL·E: Creating images from text'
+  summary: "We’ve trained a neural network called DALL·E that creates images from text captions for a wide range of concepts expressible in natural\_language."
+  details: "We’ve trained a neural network called DALL·E that creates images from text captions for a wide range of concepts expressible in natural\_language."
+  url: https://openai.com/index/dall-e
   source: rss
   tags:
     - genai
@@ -20233,10 +20249,10 @@
   score: 0
   publishedAt: '2019-12-03T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Safety Gym
-  summary: "We’re releasing Safety Gym, a suite of environments and tools for measuring progress towards reinforcement learning agents that respect safety constraints while\_training."
-  details: "We’re releasing Safety Gym, a suite of environments and tools for measuring progress towards reinforcement learning agents that respect safety constraints while\_training."
-  url: https://openai.com/index/safety-gym
+  title: Benchmarking safe exploration in deep reinforcement learning
+  summary: ''
+  details: ''
+  url: https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning
   source: rss
   tags:
     - genai
@@ -20245,10 +20261,10 @@
   score: 0
   publishedAt: '2019-11-21T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Benchmarking safe exploration in deep reinforcement learning
-  summary: ''
-  details: ''
-  url: https://openai.com/index/benchmarking-safe-exploration-in-deep-reinforcement-learning
+  title: Safety Gym
+  summary: "We’re releasing Safety Gym, a suite of environments and tools for measuring progress towards reinforcement learning agents that respect safety constraints while\_training."
+  details: "We’re releasing Safety Gym, a suite of environments and tools for measuring progress towards reinforcement learning agents that respect safety constraints while\_training."
+  url: https://openai.com/index/safety-gym
   source: rss
   tags:
     - genai
@@ -21192,6 +21208,18 @@
   score: 0
   publishedAt: '2018-03-03T08:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: 'Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research'
+  summary: ''
+  details: ''
+  url: https://openai.com/index/multi-goal-reinforcement-learning
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2018-02-26T08:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Ingredients for robotics research
   summary: >-
     We’re releasing eight simulated robotics environments and a Baselines implementation of
@@ -21203,18 +21231,6 @@
     environments to train models which work on physical robots. We’re also releasing a set of
     requests for robotics research.
   url: https://openai.com/index/ingredients-for-robotics-research
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2018-02-26T08:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: 'Multi-Goal Reinforcement Learning: Challenging robotics environments and request for research'
-  summary: ''
-  details: ''
-  url: https://openai.com/index/multi-goal-reinforcement-learning
   source: rss
   tags:
     - genai
@@ -21452,6 +21468,24 @@
   score: 0
   publishedAt: '2017-10-17T07:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
+  title: Meta-learning for wrestling
+  summary: >-
+    We show that for the task of simulated robot wrestling, a meta-learning agent can learn to
+    quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent
+    can adapt to physical malfunction.
+  details: >-
+    We show that for the task of simulated robot wrestling, a meta-learning agent can learn to
+    quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent
+    can adapt to physical malfunction.
+  url: https://openai.com/index/meta-learning-for-wrestling
+  source: rss
+  tags:
+    - genai
+    - llm
+    - openai
+  score: 0
+  publishedAt: '2017-10-11T07:00:00.000Z'
+- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Competitive self-play
   summary: >-
     We’ve found that self-play allows simulated AIs to discover physical skills like tackling,
@@ -21465,24 +21499,6 @@
     right difficulty for an AI to improve. Taken alongside our Dota 2 self-play results, we have
     increasing confidence that self-play will be a core part of powerful AI systems in the future.
   url: https://openai.com/index/competitive-self-play
-  source: rss
-  tags:
-    - genai
-    - llm
-    - openai
-  score: 0
-  publishedAt: '2017-10-11T07:00:00.000Z'
-- id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Meta-learning for wrestling
-  summary: >-
-    We show that for the task of simulated robot wrestling, a meta-learning agent can learn to
-    quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent
-    can adapt to physical malfunction.
-  details: >-
-    We show that for the task of simulated robot wrestling, a meta-learning agent can learn to
-    quickly defeat a stronger non-meta-learning agent, and also show that the meta-learning agent
-    can adapt to physical malfunction.
-  url: https://openai.com/index/meta-learning-for-wrestling
   source: rss
   tags:
     - genai
@@ -22300,10 +22316,10 @@
   score: 0
   publishedAt: '2016-06-16T07:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Adversarial training methods for semi-supervised text classification
-  summary: ''
-  details: ''
-  url: https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification
+  title: Team update
+  summary: We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!)
+  details: We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!)
+  url: https://openai.com/index/team-update
   source: rss
   tags:
     - genai
@@ -22312,10 +22328,10 @@
   score: 0
   publishedAt: '2016-05-25T07:00:00.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
-  title: Team update
-  summary: We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!)
-  details: We’d like to welcome the latest set of team members to OpenAI (and we’re still hiring!)
-  url: https://openai.com/index/team-update
+  title: Adversarial training methods for semi-supervised text classification
+  summary: ''
+  details: ''
+  url: https://openai.com/index/adversarial-training-methods-for-semi-supervised-text-classification
   source: rss
   tags:
     - genai
