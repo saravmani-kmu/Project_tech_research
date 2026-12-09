@@ -1,277 +1,276 @@
-- id: arxiv-2612.12903v1
-  title: 'Cubic NLS on the circle with white-noise initial data: a strong solution'
+- id: arxiv-2612.13699v1
+  title: 'TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.12903v1
+  url: http://arxiv.org/abs/2612.13699v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-08T10:40:34.000Z'
-- id: arxiv-2612.12854v1
+  publishedAt: '2026-12-08T18:59:53.000Z'
+- id: arxiv-2612.13673v1
   title: >-
-    ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in
-    LLM Agents
+    Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic
+    Dialogue
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.12854v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T10:04:38.000Z'
-- id: arxiv-2612.12852v1
-  title: 'Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12852v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T10:02:27.000Z'
-- id: arxiv-2612.12846v1
-  title: 'TopoLearner: Topological Continual Learning for Large Language Models'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12846v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T09:59:33.000Z'
-- id: arxiv-2612.12838v1
-  title: 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12838v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T09:56:35.000Z'
-- id: arxiv-2612.12814v1
-  title: 'AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12814v1
-  source: arxiv
-  tags:
-    - arxiv
-    - agentic-ai
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T09:35:08.000Z'
-- id: arxiv-2612.12791v1
-  title: >-
-    NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for
-    Parkinson's Disease Literature
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12791v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T09:16:46.000Z'
-- id: arxiv-2612.12787v1
-  title: >-
-    Benchmarking the Maturity of Large Language Models for O-RAN: Knowledge, Network-State
-    Interpretation, and Intent-Driven Control with Simulator-Verified Scoring
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12787v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T09:16:10.000Z'
-- id: arxiv-2612.12749v1
-  title: 'EndoVLG: Region-to-Region Vision-Language Modeling for Endoscopy Report Generation'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12749v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T08:48:32.000Z'
-- id: arxiv-2612.12747v1
-  title: 'AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12747v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T08:45:24.000Z'
-- id: arxiv-2612.12740v1
-  title: >-
-    FineDent: Findings-Centric Dental Vision-Language Representations through Joint Understanding
-    and Generation
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12740v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T08:41:42.000Z'
-- id: arxiv-2612.12734v1
-  title: Zero-Shot Large Language Models Cannot Effectively Impute Missing Network Nodes
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12734v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T08:32:14.000Z'
-- id: arxiv-2612.12709v1
-  title: >-
-    LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space
-    In-Context Learning
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12709v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T08:17:02.000Z'
-- id: arxiv-2612.12704v1
-  title: Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12704v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T08:13:14.000Z'
-- id: arxiv-2612.12664v1
-  title: >-
-    Who Translated the Buddha's Word? TripitakaBench: Attributing, Dating, and Classifying a
-    Millennium of Chinese Sutras
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12664v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T07:51:16.000Z'
-- id: arxiv-2612.12651v1
-  title: 'Measuring the Mistakes: Evaluating Code Hallucinations in LLMs'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12651v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T07:41:10.000Z'
-- id: arxiv-2612.12649v1
-  title: >-
-    RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance
-    Detection
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12649v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T07:39:57.000Z'
-- id: arxiv-2612.12648v1
-  title: >-
-    From LLM Reasoning to Verified Behavior: Execution-Grounded Specification Induction for
-    Compatibility Auditing
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12648v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T07:39:47.000Z'
-- id: arxiv-2612.12639v1
-  title: 'Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12639v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T07:36:08.000Z'
-- id: arxiv-2612.12637v1
-  title: Mechanism-Aware Cognitive Recalibration for Cold-Start Cognitive Diagnosis
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12637v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T07:33:40.000Z'
-- id: arxiv-2612.12621v1
-  title: 'MADE: Pre-Generation Auditing of Directional Exposure in Agent Memory'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12621v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T07:26:22.000Z'
-- id: arxiv-2612.12570v1
-  title: E-CONAN for Textual Generative Models Evaluation, SAMER as a Case Study
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12570v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-08T06:47:40.000Z'
-- id: arxiv-2612.12564v1
-  title: 'LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12564v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-08T06:38:15.000Z'
-- id: arxiv-2612.12514v1
-  title: 'Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.12514v1
+  url: http://arxiv.org/abs/2612.13673v1
   source: arxiv
   tags:
     - arxiv
     - agentic-ai
   score: 0
-  publishedAt: '2026-12-08T05:41:07.000Z'
-- id: arxiv-2612.12509v1
-  title: 'VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces'
+  publishedAt: '2026-12-08T18:53:15.000Z'
+- id: arxiv-2612.13651v1
+  title: 'ARGOT: Detecting Zero-Day Vulnerabilities via Natural-Language Intermediate Representation'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.12509v1
+  url: http://arxiv.org/abs/2612.13651v1
   source: arxiv
   tags:
     - arxiv
-    - agentic-ai
   score: 0
-  publishedAt: '2026-12-08T05:37:24.000Z'
+  publishedAt: '2026-12-08T18:35:11.000Z'
+- id: arxiv-2612.13633v1
+  title: Safe Deployment-Time Learning from Untrusted Users
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13633v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T18:23:03.000Z'
+- id: arxiv-2612.13589v1
+  title: >-
+    Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language
+    Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13589v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T17:48:11.000Z'
+- id: arxiv-2612.13586v1
+  title: Interpreting adversarial evidence in risk-based assurance of complex models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13586v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T17:45:40.000Z'
+- id: arxiv-2612.13580v1
+  title: 'FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13580v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T17:41:43.000Z'
+- id: arxiv-2612.13578v1
+  title: Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13578v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T17:41:03.000Z'
+- id: arxiv-2612.13572v1
+  title: Geodesics with a common direction in the planar corner growth model
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13572v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T17:36:54.000Z'
+- id: arxiv-2612.13565v1
+  title: >-
+    WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of
+    Romanization
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13565v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T17:33:00.000Z'
+- id: arxiv-2612.13541v1
+  title: 'dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13541v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T17:19:50.000Z'
+- id: arxiv-2612.13486v1
+  title: Knowing or Deferring? Decomposing Subject-Level Sycophancy in LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13486v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T16:46:38.000Z'
+- id: arxiv-2612.13455v1
+  title: >-
+    ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding
+    in Urban Scenes
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13455v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T16:19:20.000Z'
+- id: arxiv-2612.13448v1
+  title: 'OfficeRL: Training Office-Editing Agents via Verified Task Synthesis'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13448v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T16:15:42.000Z'
+- id: arxiv-2612.13402v1
+  title: >-
+    What Do Extra LLM Calls Buy? A Break-Even Analysis of Voting, Discussion, and Cascades in
+    Financial Numerical QA
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13402v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T15:50:18.000Z'
+- id: arxiv-2612.13392v1
+  title: >-
+    Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation
+    Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13392v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T15:45:10.000Z'
+- id: arxiv-2612.13387v1
+  title: 'CLIC: Closed-Loop Iterative Communications for Split Inference'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13387v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T15:42:52.000Z'
+- id: arxiv-2612.13381v1
+  title: 'One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13381v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T15:39:38.000Z'
+- id: arxiv-2612.13310v1
+  title: >-
+    Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability
+    Prediction of Small Molecules
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13310v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T14:54:00.000Z'
+- id: arxiv-2612.13262v1
+  title: Evaluating Multilingual Sycophancy in Frontier Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13262v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T14:25:38.000Z'
+- id: arxiv-2612.13259v1
+  title: 'Weight Space Reasoning: Reading and Writing Weights of Computer Vision Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13259v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T14:21:19.000Z'
+- id: arxiv-2612.13247v1
+  title: Task-conditioned Generative Design of Robotic Hands with Simulation in the Loop
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13247v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T14:16:43.000Z'
+- id: arxiv-2612.13242v1
+  title: >-
+    Multimodal large language models can match human raters when comparing the quality of
+    photoacoustic images
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13242v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T14:14:17.000Z'
+- id: arxiv-2612.13239v1
+  title: 'PhysGuide: Steering Robotic Actions through Active Physical Perception'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13239v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-08T14:13:24.000Z'
+- id: arxiv-2612.13230v1
+  title: Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.13230v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-08T14:10:41.000Z'
