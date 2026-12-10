@@ -1,0 +1,288 @@
+- id: arxiv-2612.15449v1
+  title: >-
+    Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius
+    Selection
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15449v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T18:43:20.000Z'
+- id: arxiv-2612.15417v1
+  title: A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15417v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T18:19:53.000Z'
+- id: arxiv-2612.15411v1
+  title: >-
+    From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis
+    in Retail
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15411v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-09T18:15:47.000Z'
+- id: arxiv-2612.15402v1
+  title: 'MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15402v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T18:11:18.000Z'
+- id: arxiv-2612.15396v1
+  title: >-
+    SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning
+    Languages in LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15396v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T18:06:55.000Z'
+- id: arxiv-2612.15389v1
+  title: 'Learning to Compete: Intellectual~Property and Generative AI'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15389v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-09T17:57:47.000Z'
+- id: arxiv-2612.15388v1
+  title: 'cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15388v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-09T17:57:29.000Z'
+- id: arxiv-2612.15379v1
+  title: 'FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15379v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T17:52:40.000Z'
+- id: arxiv-2612.15369v1
+  title: >-
+    Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent
+    Groups
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15369v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T17:46:54.000Z'
+- id: arxiv-2612.15364v1
+  title: 'DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15364v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T17:44:29.000Z'
+- id: arxiv-2612.15352v1
+  title: 'Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15352v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T17:36:59.000Z'
+- id: arxiv-2612.15329v1
+  title: >-
+    Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and
+    Finite-Horizon Play
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15329v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T17:17:39.000Z'
+- id: arxiv-2612.15301v1
+  title: >-
+    Shared roots, national divides: Mapping the commercial data supply network for large language
+    models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15301v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T16:58:57.000Z'
+- id: arxiv-2612.15274v1
+  title: Authorizing Agent Tool Calls on Clean Model State
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15274v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T16:39:27.000Z'
+- id: arxiv-2612.15271v1
+  title: 'Cooperation Bench: Tools Are Easy, People Are Hard'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15271v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T16:37:57.000Z'
+- id: arxiv-2612.15265v1
+  title: >-
+    Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph
+    Operational Memory
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15265v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T16:35:22.000Z'
+- id: arxiv-2612.15254v1
+  title: A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15254v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T16:31:07.000Z'
+- id: arxiv-2612.15248v1
+  title: >-
+    Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time
+    Generative AI
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15248v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-09T16:26:15.000Z'
+- id: arxiv-2612.15221v1
+  title: >-
+    DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large
+    Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15221v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T16:09:29.000Z'
+- id: arxiv-2612.15198v1
+  title: >-
+    Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure
+    Distributions
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15198v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T15:54:32.000Z'
+- id: arxiv-2612.15196v1
+  title: LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15196v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T15:54:29.000Z'
+- id: arxiv-2612.15172v1
+  title: Adaptive Spatial Reasoning with Evolving Visual Expert Selection
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15172v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T15:40:40.000Z'
+- id: arxiv-2612.15167v1
+  title: >-
+    Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling
+    Medical Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15167v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T15:35:58.000Z'
+- id: arxiv-2612.15159v1
+  title: 'Fairness in Cooperative Coevolution: Ownership, Order, and Share'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15159v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-09T15:33:03.000Z'
+- id: arxiv-2612.15133v1
+  title: 'Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.15133v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-09T15:19:43.000Z'
