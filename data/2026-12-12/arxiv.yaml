@@ -1,0 +1,280 @@
+- id: arxiv-2612.17347v1
+  title: 'MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17347v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-10T18:59:59.000Z'
+- id: arxiv-2612.17326v1
+  title: 'Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17326v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T18:58:48.000Z'
+- id: arxiv-2612.17277v1
+  title: 'DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17277v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T18:44:12.000Z'
+- id: arxiv-2612.17275v1
+  title: >-
+    Characterising localised discreteness of disease progression in multiple sclerosis through
+    guided perturbation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17275v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T18:42:50.000Z'
+- id: arxiv-2612.17223v1
+  title: 'The Vase Test: When Honest Work Fails the Check in Robot-Use Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17223v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T18:05:50.000Z'
+- id: arxiv-2612.17197v1
+  title: >-
+    Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through
+    Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17197v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:52:21.000Z'
+- id: arxiv-2612.17189v1
+  title: Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17189v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:47:18.000Z'
+- id: arxiv-2612.17184v1
+  title: Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17184v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:44:19.000Z'
+- id: arxiv-2612.17180v1
+  title: 'SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17180v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T17:41:55.000Z'
+- id: arxiv-2612.17157v1
+  title: Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17157v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:29:08.000Z'
+- id: arxiv-2612.17152v1
+  title: Do LLMs Notice Implausible Tabular Values During Prediction?
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17152v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:27:17.000Z'
+- id: arxiv-2612.17139v1
+  title: Validating the Decision Basis of LLM Resume Screeners
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17139v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:17:55.000Z'
+- id: arxiv-2612.17137v1
+  title: >-
+    Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a
+    Single GPU
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17137v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T17:15:23.000Z'
+- id: arxiv-2612.17119v1
+  title: 'CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17119v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-10T17:08:50.000Z'
+- id: arxiv-2612.17109v1
+  title: >-
+    Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented
+    Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17109v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T17:02:58.000Z'
+- id: arxiv-2612.17087v1
+  title: Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17087v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-10T16:54:38.000Z'
+- id: arxiv-2612.17066v1
+  title: >-
+    Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture
+    Attention
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17066v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T16:43:37.000Z'
+- id: arxiv-2612.17051v1
+  title: Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17051v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T16:32:12.000Z'
+- id: arxiv-2612.17039v1
+  title: A Ray-Tracing GPU Simulator Calibrated Through LLM Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17039v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T16:22:19.000Z'
+- id: arxiv-2612.17037v1
+  title: Uniformly Lipschitzian mappings on CAT($κ$) spaces via the Euclidean cone
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17037v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T16:22:07.000Z'
+- id: arxiv-2612.17029v1
+  title: 'LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17029v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T16:18:07.000Z'
+- id: arxiv-2612.17007v1
+  title: Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.17007v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-10T16:09:42.000Z'
+- id: arxiv-2612.16988v1
+  title: 'AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.16988v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-10T16:01:29.000Z'
+- id: arxiv-2612.16976v1
+  title: >-
+    OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and
+    Clinical Tasks
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.16976v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-10T15:53:53.000Z'
+- id: arxiv-2612.16954v1
+  title: >-
+    WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme
+    Weather
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.16954v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-10T15:41:02.000Z'
