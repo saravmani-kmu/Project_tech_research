@@ -1,0 +1,281 @@
+- id: arxiv-2612.22954v1
+  title: >-
+    Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial
+    Generalization of Frozen VLAs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22954v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T18:59:19.000Z'
+- id: arxiv-2612.22936v1
+  title: >-
+    PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot
+    Manipulation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22936v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T18:57:45.000Z'
+- id: arxiv-2612.22854v1
+  title: >-
+    Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier
+    Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22854v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T18:26:56.000Z'
+- id: arxiv-2612.22806v1
+  title: 'Operator Language Model: a world model of PDEs with the precision of numerical solvers'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22806v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T17:57:26.000Z'
+- id: arxiv-2612.22787v1
+  title: 'LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22787v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T17:50:21.000Z'
+- id: arxiv-2612.22768v1
+  title: >-
+    Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after
+    Generative AI
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22768v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-14T17:41:25.000Z'
+- id: arxiv-2612.22758v1
+  title: Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22758v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T17:32:56.000Z'
+- id: arxiv-2612.22741v1
+  title: 'Fading Fingerprints: The Weakening Authorship Signal in Scientific Writing'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22741v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T17:26:26.000Z'
+- id: arxiv-2612.22722v1
+  title: LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22722v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T17:18:21.000Z'
+- id: arxiv-2612.22691v1
+  title: >-
+    FoldGI: Folding Iterative Optimization into Feedforward Prediction and Learned Refinement for
+    Fast 2D Gaussian Image Representation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22691v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T17:00:31.000Z'
+- id: arxiv-2612.22670v1
+  title: 'RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22670v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T16:49:03.000Z'
+- id: arxiv-2612.22620v1
+  title: Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22620v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T16:25:15.000Z'
+- id: arxiv-2612.22550v1
+  title: Agentic Controller Design from Quantitative and Natural-Language Feedback
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22550v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-14T15:50:53.000Z'
+- id: arxiv-2612.22549v1
+  title: 'Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22549v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T15:49:54.000Z'
+- id: arxiv-2612.22527v1
+  title: >-
+    Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned
+    Multimodal LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22527v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T15:42:08.000Z'
+- id: arxiv-2612.22469v1
+  title: 'QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22469v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T15:20:49.000Z'
+- id: arxiv-2612.22457v1
+  title: 'Cross-Lingual Equity in LLM Phonological Competence: G2P and IPA Comprehension'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22457v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T15:16:30.000Z'
+- id: arxiv-2612.22447v1
+  title: 'BOLT-KV: Rethinking KV Movement in Confidential LLM Serving'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22447v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T15:13:59.000Z'
+- id: arxiv-2612.22426v1
+  title: 'Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22426v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-14T15:05:59.000Z'
+- id: arxiv-2612.22423v1
+  title: Gradient-Guided Smoothing for LLM Safety Defense
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22423v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T15:04:34.000Z'
+- id: arxiv-2612.22383v1
+  title: 'MOCHA: Modeling and Optimization of Carbon for Hybrid-Bonded LLM Accelerators'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22383v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T14:48:11.000Z'
+- id: arxiv-2612.22364v1
+  title: >-
+    Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource
+    Languages
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22364v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T14:37:32.000Z'
+- id: arxiv-2612.22339v1
+  title: Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22339v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-14T14:25:18.000Z'
+- id: arxiv-2612.22330v1
+  title: Efficient Multi-modal Verification of Distributed Protocols
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22330v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T14:22:53.000Z'
+- id: arxiv-2612.22303v1
+  title: >-
+    MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal
+    Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.22303v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-14T14:04:52.000Z'

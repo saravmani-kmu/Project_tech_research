@@ -1,0 +1,92 @@
+- id: hackernews-50892330
+  title: 'Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)'
+  summary: >-
+    rsim is built to help you test changes to AI agents by isolating the effect of a particular
+    change in the context window of your LLM calls and then verifying + regression testing it
+    against replayed t
+  details: >-
+    rsim is built to help you test changes to AI agents by isolating the effect of a particular
+    change in the context window of your LLM calls and then verifying + regression testing it
+    against replayed traces from production. It can also sit between your agent and the LLM provider
+    as a MITM proxy to grab traces from your dev server. It&#x27;s framework-agnostic and open
+    source.<p>It helps you balance statistical significance vs cost, and has lots of little
+    optimizations to avoid doing expensive LLM work when possible, while maximizing KV cache hit
+    rate when you do hit the real model, and making it easy to replay 1000s of scenarios very
+    rapidly (the only bottleneck should be the model provider).<p>It&#x27;s the core of our
+    simulation engine at [Runtype](<a href="https:&#x2F;&#x2F;www.runtype.com&#x2F;"
+    rel="nofollow">https:&#x2F;&#x2F;www.runtype.com&#x2F;</a>), and we&#x27;ve found it incredibly
+    helpful for common scenarios that teams who have agents in production often face:<p>- Changing
+    models
+
+    - Adding new constraints or conditions to system prompts (including new features&#x2F;new
+    responsibilities for an agent)
+
+    - Decomposing prompts into skills
+
+    - Re-designing tool schemas (w&#x2F; mock or real tools) or changing tool descriptions to
+    improve the performance of agents<p>rsim is generally a lot faster and cheaper than a
+    traditional eval suite, and it&#x27;s meant to provide a tight development loop for the change
+    you&#x27;re trying to make <i>right now</i>. It&#x27;s a good primitive for composing into a
+    larger eval or simulatione engine, and also useful for hillclimbing together with coding
+    agents.<p>Under the hood it&#x27;s Rust + sqlite + OTLP gen_ai spec + statistics. When we trace
+    agents at Runtype we extend the gen_ai spec to be even richer so we can faithfully re-create
+    context windows even many turns deep.<p>Lots of examples here: <a
+    href="https:&#x2F;&#x2F;github.com&#x2F;runtypelabs&#x2F;rsim&#x2F;tree&#x2F;main&#x2F;examples"
+    rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;runtypelabs&#x2F;rsim&#x2F;tree&#x2F;main&#x2F;examples</a><p>Interested
+    in feedback from people facing these problems!
+  url: https://github.com/runtypelabs/rsim
+  source: hackernews
+  tags:
+    - author_bookernath
+    - story_50892330
+    - show_hn
+    - agentic-ai
+    - llm
+  score: 5
+  publishedAt: '2026-12-14T16:26:53Z'
+- id: hackernews-43782869
+  title: 'Show HN: High-performance GenAI engine now open source'
+  summary: >-
+    Hey HN<p>After one too many customer firedrills regarding hallucinating or insecure AI models,
+    we built a system to catch these issues before they reached production. The Arthur Engine has
+    been runnin
+  details: >-
+    Hey HN<p>After one too many customer firedrills regarding hallucinating or insecure AI models,
+    we built a system to catch these issues before they reached production. The Arthur Engine has
+    been running in Fortune 100 to AI Native Start-Ups over the past two years, putting security
+    controls around more than 10 billion tokens in production every month. We&#x27;re now opening up
+    this service to developers, enabling you to leverage enterprise-grade solutions to provide
+    guardrails and evals as a service, all for free.<p>Get it on Github (<a
+    href="https:&#x2F;&#x2F;github.com&#x2F;arthur-ai&#x2F;arthur-engine">https:&#x2F;&#x2F;github.com&#x2F;arthur-ai&#x2F;arthur-engine</a>)
+    to start evaluating your models today<p>Highlights of Arthur&#x27;s Engine include:<p>* Built
+    for speed and scale: It performs well with p90 latencies of sub-second well over 100+ RPS<p>*
+    Made for full lifecycle support: Ideal for pre-production validation, real-time guardrails, and
+    post-production monitoring.<p>* Ease of use: It is designed to be easy for anyone to run and
+    deploy whether you&#x27;re working on it locally during development, or you&#x27;re deploying it
+    within a horizontally-scaling architecture for large-scale workloads.<p>* Unification of
+    generative and traditional AI: The Arthur AI Engine can be used to evaluate a diverse range of
+    models from LLMs and Agentic AI systems to binary classifiers, regression models, recommender
+    systems, forecasting models, and more.<p>* Content-specific guardrail and detection features:
+    Ranging from toxicity and hallucination detection to sensitive data (like PII,
+    keyword&#x2F;regex and custom rules) and prompt injection.<p>* Customizability: Plug in your own
+    models or integrate with other model or guardrail providers with ease, and tailor the system to
+    match your specific needs.<p>Having been first-hand witnesses to the lack of adequate AI
+    monitoring tools and the general under delivery of Gen AI systems in production, we believe that
+    such a capability shouldn&#x27;t be exclusive to big-budget organizations. Our mission is to
+    make AI better, for everyone, and we believe by opening up this tool we can help more people get
+    to that goal.<p>Check out our GitHub repo for examples and directions on how to use the Arthur
+    AI Engine for various purposes such as validation during development, real-time guardrails or
+    performance troubleshooting using enriched logging data. (<a
+    href="https:&#x2F;&#x2F;github.com&#x2F;arthur-ai&#x2F;engine-examples">https:&#x2F;&#x2F;github.com&#x2F;arthur-ai&#x2F;engine-examples</a>)<p>We
+    can’t wait to see what you build<p>— Zach and Team Arthur
+  url: https://github.com/arthur-ai/arthur-engine
+  source: hackernews
+  tags:
+    - author_fryz
+    - story_43782869
+    - show_hn
+    - agentic-ai
+    - llm
+    - genai
+  score: 22
+  publishedAt: '2025-04-24T13:55:19Z'
