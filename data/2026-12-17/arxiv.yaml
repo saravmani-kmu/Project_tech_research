@@ -1,0 +1,277 @@
+- id: arxiv-2612.27167v1
+  title: >-
+    Object-side Representation Engineering: Social Representations and their Function in Large
+    Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27167v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T18:43:22.000Z'
+- id: arxiv-2612.27116v1
+  title: 'PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27116v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T18:20:58.000Z'
+- id: arxiv-2612.27110v1
+  title: 'NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27110v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T18:16:10.000Z'
+- id: arxiv-2612.27098v1
+  title: >-
+    Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM
+    Multimodality and Full-Duplex Speech
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27098v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T18:10:35.000Z'
+- id: arxiv-2612.27088v1
+  title: Exploring Natural Language Interfaces for Storage Systems
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27088v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T18:05:59.000Z'
+- id: arxiv-2612.27083v1
+  title: 'SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27083v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T18:03:42.000Z'
+- id: arxiv-2612.27075v1
+  title: Are we aligned yet?
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27075v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T18:00:29.000Z'
+- id: arxiv-2612.27064v1
+  title: 'TrialCopilot: An agentic AI system for target trial emulation using real-world data'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27064v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-16T17:53:18.000Z'
+- id: arxiv-2612.27016v1
+  title: >-
+    Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical
+    Triage
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27016v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T17:30:59.000Z'
+- id: arxiv-2612.27012v1
+  title: 'Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.27012v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T17:29:03.000Z'
+- id: arxiv-2612.26993v1
+  title: Semantics over structure - on the importance of Grounding Concept Embeddings
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26993v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T17:18:43.000Z'
+- id: arxiv-2612.26985v1
+  title: 'VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26985v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T17:15:41.000Z'
+- id: arxiv-2612.26952v1
+  title: >-
+    Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture
+    LLM Inference Gaps
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26952v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T16:54:08.000Z'
+- id: arxiv-2612.26944v1
+  title: Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26944v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-16T16:50:31.000Z'
+- id: arxiv-2612.26929v1
+  title: Human brain maps shape psychological response profiles in LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26929v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T16:44:32.000Z'
+- id: arxiv-2612.26888v1
+  title: A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26888v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T16:23:04.000Z'
+- id: arxiv-2612.26870v1
+  title: >-
+    ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves
+    Multi-Agent Reasoning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26870v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-16T16:12:01.000Z'
+- id: arxiv-2612.26840v1
+  title: 'Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26840v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T15:50:49.000Z'
+- id: arxiv-2612.26796v1
+  title: >-
+    Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in
+    Healthcare Environments
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26796v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T15:31:48.000Z'
+- id: arxiv-2612.26774v1
+  title: >-
+    SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological
+    Techniques
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26774v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T15:22:24.000Z'
+- id: arxiv-2612.26727v1
+  title: An Email-Based Marine Data-Science Agent
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26727v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-16T15:00:10.000Z'
+- id: arxiv-2612.26706v1
+  title: 'Filtered Gumbel Sampling: Accelerating Reproducible Token Selection in Large Language Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26706v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T14:50:16.000Z'
+- id: arxiv-2612.26703v1
+  title: Building Better WebAssembly Decompilers with Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26703v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T14:49:15.000Z'
+- id: arxiv-2612.26650v1
+  title: 'Hopper++: LLM-driven Hybrid Library Fuzzing'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26650v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T14:27:24.000Z'
+- id: arxiv-2612.26647v1
+  title: Performance Evaluation of VibeCodeHPC with a Supervisor LLM
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.26647v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-16T14:26:17.000Z'
