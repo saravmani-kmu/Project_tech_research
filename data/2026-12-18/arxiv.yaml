@@ -1,0 +1,275 @@
+- id: arxiv-2612.29448v1
+  title: 'RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29448v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T18:59:58.000Z'
+- id: arxiv-2612.29395v1
+  title: 'Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29395v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-17T18:51:12.000Z'
+- id: arxiv-2612.29391v1
+  title: Training Thermodynamic Language Models for Code by Semantic Mutational Learning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29391v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T18:50:48.000Z'
+- id: arxiv-2612.29327v1
+  title: Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29327v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T18:27:25.000Z'
+- id: arxiv-2612.29308v1
+  title: >-
+    Comparing approaches to screening for cognitive impairment during sleep studies in the George B.
+    Moody PhysioNet Challenge 2026
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29308v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T18:15:51.000Z'
+- id: arxiv-2612.29262v1
+  title: Human-in-the-Loop Is Dead A Vision for the Human Role in Software Development
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29262v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T17:55:20.000Z'
+- id: arxiv-2612.29217v1
+  title: Large language models tailor political information to users' stated and inferred beliefs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29217v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T17:33:11.000Z'
+- id: arxiv-2612.29211v1
+  title: Distribution-Based Synthetic Responses Support Psychometric Item Pretesting
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29211v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T17:28:59.000Z'
+- id: arxiv-2612.29210v1
+  title: >-
+    TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification
+    and Discovery
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29210v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T17:28:45.000Z'
+- id: arxiv-2612.29203v1
+  title: 'Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29203v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T17:26:53.000Z'
+- id: arxiv-2612.29183v1
+  title: 'EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29183v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T17:18:16.000Z'
+- id: arxiv-2612.29148v1
+  title: 'ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29148v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T17:04:41.000Z'
+- id: arxiv-2612.29127v1
+  title: >-
+    Artificial intelligence assistant versus manual search of national and local clinical guidelines
+    by doctors (Clinical Arena): randomised crossover study
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29127v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T16:51:58.000Z'
+- id: arxiv-2612.29125v1
+  title: 'CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29125v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-17T16:51:08.000Z'
+- id: arxiv-2612.29121v1
+  title: 'Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29121v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T16:48:43.000Z'
+- id: arxiv-2612.29100v1
+  title: Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29100v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T16:39:46.000Z'
+- id: arxiv-2612.29082v1
+  title: Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29082v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T16:33:14.000Z'
+- id: arxiv-2612.29081v1
+  title: >-
+    From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and
+    Selection for LLM Agents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29081v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T16:29:48.000Z'
+- id: arxiv-2612.29076v1
+  title: >-
+    Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection
+    Detection
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29076v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T16:27:36.000Z'
+- id: arxiv-2612.29021v1
+  title: 'When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.29021v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T16:03:49.000Z'
+- id: arxiv-2612.28960v1
+  title: >-
+    Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity News Articles
+    with LLM-Extracted Named Entities
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.28960v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T15:44:08.000Z'
+- id: arxiv-2612.28958v1
+  title: 'When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.28958v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-17T15:43:42.000Z'
+- id: arxiv-2612.28948v1
+  title: >-
+    Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over
+    Multi-Session Counseling
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.28948v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T15:38:24.000Z'
+- id: arxiv-2612.28946v1
+  title: Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.28946v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T15:36:47.000Z'
+- id: arxiv-2612.28895v1
+  title: 'Plan Globally, Act Locally: Adaptive Segment Forecasting for Long-Horizon Human Mobility'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.28895v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-17T15:15:40.000Z'
