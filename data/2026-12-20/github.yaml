@@ -1,0 +1,69 @@
+- id: github-1496709530
+  title: sanjoykumarmalik/enterprise-gen-ai-pattern-catalog-for-fdes
+  summary: >-
+    A practical architecture and engineering handbook featuring 84 enterprise GenAI patterns, 15
+    reference architectures, and an end-to-end delivery playbook for Forward Deployed Engineers
+    (FDEs) building secure, scalable, reliable, and cost-effective production-grade AI solutions.
+  details: >-
+    A practical architecture and engineering handbook featuring 84 enterprise GenAI patterns, 15
+    reference architectures, and an end-to-end delivery playbook for Forward Deployed Engineers
+    (FDEs) building secure, scalable, reliable, and cost-effective production-grade AI solutions.
+  url: https://github.com/sanjoykumarmalik/enterprise-gen-ai-pattern-catalog-for-fdes
+  source: github
+  tags:
+    - agentic-ai
+    - ai-agents
+    - ai-architecture
+    - ai-engineering
+    - ai-finops
+    - ai-governance
+    - ai-observability
+    - architecture-patterns
+    - context-engineering
+    - design-patterns
+    - enterprise-ai
+    - forward-deployed-engineer
+    - forward-deployed-engineering
+    - genai
+    - llm
+    - llmops
+    - multi-agent-systems
+    - rag
+    - reference-architecture
+  score: 2
+  publishedAt: '2026-12-17T12:04:01Z'
+- id: github-1466678553
+  title: ProNoob-Dev/Axiom-self-evident-truth
+  summary: >-
+    Axiom — Enterprise agentic copilot: conversational analytics (NL-to-SQL) + disputes intelligence
+    + dev assistant on one LangGraph core. Confidence routing, SQL guardrails, HITL, evals. Every
+    answer ships with its proof.
+  details: >-
+    Axiom — Enterprise agentic copilot: conversational analytics (NL-to-SQL) + disputes intelligence
+    + dev assistant on one LangGraph core. Confidence routing, SQL guardrails, HITL, evals. Every
+    answer ships with its proof.
+  url: https://github.com/ProNoob-Dev/Axiom-self-evident-truth
+  source: github
+  tags:
+    - agentic-ai
+    - ai-agents
+    - conversational-analytics
+    - developer-tools
+    - disputes
+    - evaluation
+    - fastapi
+    - genai
+    - generative-ai
+    - guardrails
+    - hallucination-detection
+    - langgraph
+    - llm
+    - mcp
+    - multi-agent-systems
+    - nl-to-sql
+    - open-source
+    - python
+    - rag
+    - text-to-sql
+  score: 0
+  publishedAt: '2026-11-22T01:54:17Z'
