@@ -160,6 +160,1366 @@
     - reference-architecture
   score: 2
   publishedAt: '2026-12-17T12:04:01Z'
+- id: huggingface-model-Qwen/Qwen3.8-27B
+  title: Qwen/Qwen3.8-27B
+  summary: image-text-to-text
+  details: >-
+    Model · transformers, safetensors, qwen3_5, image-text-to-text, conversational,
+    license:apache-2.0, eval-results, endpoints_compatible, deploy:azure, deploy:sagemaker,
+    region:us
+  url: https://huggingface.co/Qwen/Qwen3.8-27B
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - qwen3_5
+    - image-text-to-text
+    - conversational
+    - license:apache-2.0
+    - eval-results
+    - endpoints_compatible
+    - deploy:azure
+    - deploy:sagemaker
+    - region:us
+    - azure
+  score: 21610
+- id: huggingface-model-Lightricks/LTX-2.5
+  title: Lightricks/LTX-2.5
+  summary: image-to-video
+  details: >-
+    Model · diffusion-single-file, image-to-video, text-to-video, video-to-video,
+    image-text-to-video, audio-to-video, text-to-audio, video-to-audio, audio-to-audio,
+    text-to-audio-video, image-to-audio-video, image-text-to-audio-video, ltx-video, lightricks,
+    comfyui, ltx-2.5, ltx, en, de, es, fr, ja, ko, zh, it, pt, arxiv:2601.03233, license:other,
+    region:us
+  url: https://huggingface.co/Lightricks/LTX-2.5
+  source: huggingface
+  tags:
+    - diffusion-single-file
+    - image-to-video
+    - text-to-video
+    - video-to-video
+    - image-text-to-video
+    - audio-to-video
+    - text-to-audio
+    - video-to-audio
+    - audio-to-audio
+    - text-to-audio-video
+    - image-to-audio-video
+    - image-text-to-audio-video
+    - ltx-video
+    - lightricks
+    - comfyui
+    - ltx-2.5
+    - ltx
+    - en
+    - de
+    - es
+    - fr
+    - ja
+    - ko
+    - zh
+    - it
+    - pt
+    - arxiv:2601.03233
+    - license:other
+    - region:us
+  score: 16548
+- id: huggingface-model-black-forest-labs/FLUX.1-dev
+  title: black-forest-labs/FLUX.1-dev
+  summary: text-to-image
+  details: >-
+    Model · diffusers, safetensors, text-to-image, image-generation, flux, en, license:other,
+    endpoints_compatible, diffusers:FluxPipeline, region:us
+  url: https://huggingface.co/black-forest-labs/FLUX.1-dev
+  source: huggingface
+  tags:
+    - diffusers
+    - safetensors
+    - text-to-image
+    - image-generation
+    - flux
+    - en
+    - license:other
+    - endpoints_compatible
+    - diffusers:FluxPipeline
+    - region:us
+  score: 16323
+- id: huggingface-model-deepseek-ai/DeepSeek-R1
+  title: deepseek-ai/DeepSeek-R1
+  summary: text-generation
+  details: >-
+    Model · transformers, safetensors, deepseek_v3, text-generation, conversational, custom_code,
+    arxiv:2501.12948, license:mit, eval-results, text-generation-inference, endpoints_compatible,
+    fp8, deploy:sagemaker, region:us
+  url: https://huggingface.co/deepseek-ai/DeepSeek-R1
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - deepseek_v3
+    - text-generation
+    - conversational
+    - custom_code
+    - arxiv:2501.12948
+    - license:mit
+    - eval-results
+    - text-generation-inference
+    - endpoints_compatible
+    - fp8
+    - deploy:sagemaker
+    - region:us
+  score: 13738
+- id: huggingface-model-moonshotai/Kimi-K3
+  title: moonshotai/Kimi-K3
+  summary: image-text-to-text
+  details: >-
+    Model · transformers, safetensors, kimi_k3, feature-extraction, compressed-tensors,
+    conversational, image-text-to-text, custom_code, license:other, eval-results, 8-bit,
+    deploy:sagemaker, region:us
+  url: https://huggingface.co/moonshotai/Kimi-K3
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - kimi_k3
+    - feature-extraction
+    - compressed-tensors
+    - conversational
+    - image-text-to-text
+    - custom_code
+    - license:other
+    - eval-results
+    - 8-bit
+    - deploy:sagemaker
+    - region:us
+  score: 11911
+- id: huggingface-model-Qwen/Qwen4-35B-A3B
+  title: Qwen/Qwen4-35B-A3B
+  summary: image-text-to-text
+  details: >-
+    Model · transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0,
+    eval-results, endpoints_compatible, deploy:azure, region:us
+  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - qwen4_moe
+    - image-text-to-text
+    - license:apache-2.0
+    - eval-results
+    - endpoints_compatible
+    - deploy:azure
+    - region:us
+    - azure
+  score: 10948
+- id: huggingface-model-facebook/sam3
+  title: facebook/sam3
+  summary: mask-generation
+  details: >-
+    Model · transformers, safetensors, sam3_video, feature-extraction, sam3, mask-generation, en,
+    license:other, eval-results, endpoints_compatible, deploy:azure, region:us
+  url: https://huggingface.co/facebook/sam3
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - sam3_video
+    - feature-extraction
+    - sam3
+    - mask-generation
+    - en
+    - license:other
+    - eval-results
+    - endpoints_compatible
+    - deploy:azure
+    - region:us
+    - azure
+  score: 9165
+- id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
+  title: stabilityai/stable-diffusion-xl-base-1.0
+  summary: text-to-image
+  details: >-
+    Model · diffusers, onnx, safetensors, text-to-image, stable-diffusion, arxiv:2307.01952,
+    arxiv:2211.01324, arxiv:2108.01073, arxiv:2112.10752, license:openrail++, endpoints_compatible,
+    diffusers:StableDiffusionXLPipeline, deploy:sagemaker, deploy:azure, region:us
+  url: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+  source: huggingface
+  tags:
+    - diffusers
+    - onnx
+    - safetensors
+    - text-to-image
+    - stable-diffusion
+    - arxiv:2307.01952
+    - arxiv:2211.01324
+    - arxiv:2108.01073
+    - arxiv:2112.10752
+    - license:openrail++
+    - endpoints_compatible
+    - diffusers:StableDiffusionXLPipeline
+    - deploy:sagemaker
+    - deploy:azure
+    - region:us
+    - azure
+  score: 8481
+- id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
+  title: meta-llama/Llama-3.1-8B-Instruct
+  summary: text-generation
+  details: >-
+    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3,
+    conversational, en, de, fr, it, pt, hi, es, th, arxiv:2204.05149,
+    base_model:meta-llama/Llama-3.1-8B, base_model:finetune:meta-llama/Llama-3.1-8B,
+    license:llama3.1, eval-results, text-generation-inference, endpoints_compatible,
+    deploy:sagemaker, region:us
+  url: https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - llama
+    - text-generation
+    - facebook
+    - meta
+    - pytorch
+    - llama-3
+    - conversational
+    - en
+    - de
+    - fr
+    - it
+    - pt
+    - hi
+    - es
+    - th
+    - arxiv:2204.05149
+    - base_model:meta-llama/Llama-3.1-8B
+    - base_model:finetune:meta-llama/Llama-3.1-8B
+    - license:llama3.1
+    - eval-results
+    - text-generation-inference
+    - endpoints_compatible
+    - deploy:sagemaker
+    - region:us
+  score: 8473
+- id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
+  title: meta-llama/Meta-Llama-3-8B-Instruct
+  summary: text-generation
+  details: >-
+    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3,
+    conversational, en, license:llama3, eval-results, text-generation-inference,
+    endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
+  url: https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - llama
+    - text-generation
+    - facebook
+    - meta
+    - pytorch
+    - llama-3
+    - conversational
+    - en
+    - license:llama3
+    - eval-results
+    - text-generation-inference
+    - endpoints_compatible
+    - deploy:sagemaker
+    - deploy:azure
+    - region:us
+    - azure
+  score: 7754
+- id: huggingface-model-hexgrad/Kokoro-82M
+  title: hexgrad/Kokoro-82M
+  summary: text-to-speech
+  details: >-
+    Model · text-to-speech, en, arxiv:2306.07691, arxiv:2203.02395,
+    base_model:yl4579/StyleTTS2-LJSpeech, base_model:finetune:yl4579/StyleTTS2-LJSpeech,
+    doi:10.57967/hf/4329, license:apache-2.0, region:us
+  url: https://huggingface.co/hexgrad/Kokoro-82M
+  source: huggingface
+  tags:
+    - text-to-speech
+    - en
+    - arxiv:2306.07691
+    - arxiv:2203.02395
+    - base_model:yl4579/StyleTTS2-LJSpeech
+    - base_model:finetune:yl4579/StyleTTS2-LJSpeech
+    - doi:10.57967/hf/4329
+    - license:apache-2.0
+    - region:us
+  score: 7563
+- id: huggingface-model-MiniMaxAI/MiniMax-H3
+  title: MiniMaxAI/MiniMax-H3
+  summary: image-text-to-video
+  details: >-
+    Model · minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video,
+    video-to-video, text-to-audio-video, image-to-audio-video, image-text-to-audio-video,
+    video-to-audio-video, audio-to-audio-video, audio-video-generation, multimodal,
+    synchronized-audio-video, reference-to-audio-video, sv, en, fr, de, es, nl, license:other,
+    region:us
+  url: https://huggingface.co/MiniMaxAI/MiniMax-H3
+  source: huggingface
+  tags:
+    - minimax-h3
+    - diffusers
+    - safetensors
+    - text-to-video
+    - image-to-video
+    - image-text-to-video
+    - video-to-video
+    - text-to-audio-video
+    - image-to-audio-video
+    - image-text-to-audio-video
+    - video-to-audio-video
+    - audio-to-audio-video
+    - audio-video-generation
+    - multimodal
+    - synchronized-audio-video
+    - reference-to-audio-video
+    - sv
+    - en
+    - fr
+    - de
+    - es
+    - nl
+    - license:other
+    - region:us
+  score: 7551
+- id: huggingface-model-Qwen/Qwen3.8-Flash-Next
+  title: Qwen/Qwen3.8-Flash-Next
+  summary: image-text-to-text
+  details: >-
+    Model · transformers, safetensors, qwen4_exp, image-text-to-text, conversational, license:other,
+    eval-results, endpoints_compatible, region:us
+  url: https://huggingface.co/Qwen/Qwen3.8-Flash-Next
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - qwen4_exp
+    - image-text-to-text
+    - conversational
+    - license:other
+    - eval-results
+    - endpoints_compatible
+    - region:us
+  score: 7536
+- id: huggingface-model-black-forest-labs/FLUX.1-schnell
+  title: black-forest-labs/FLUX.1-schnell
+  summary: text-to-image
+  details: >-
+    Model · diffusers, safetensors, text-to-image, image-generation, flux, en, license:apache-2.0,
+    endpoints_compatible, diffusers:FluxPipeline, deploy:sagemaker, deploy:azure, region:us
+  url: https://huggingface.co/black-forest-labs/FLUX.1-schnell
+  source: huggingface
+  tags:
+    - diffusers
+    - safetensors
+    - text-to-image
+    - image-generation
+    - flux
+    - en
+    - license:apache-2.0
+    - endpoints_compatible
+    - diffusers:FluxPipeline
+    - deploy:sagemaker
+    - deploy:azure
+    - region:us
+    - azure
+  score: 7177
+- id: huggingface-model-CompVis/stable-diffusion-v1-4
+  title: CompVis/stable-diffusion-v1-4
+  summary: text-to-image
+  details: >-
+    Model · diffusers, safetensors, stable-diffusion, stable-diffusion-diffusers, text-to-image,
+    arxiv:2207.12598, arxiv:2112.10752, arxiv:2103.00020, arxiv:2205.11487, arxiv:1910.09700,
+    license:creativeml-openrail-m, endpoints_compatible, diffusers:StableDiffusionPipeline,
+    region:us
+  url: https://huggingface.co/CompVis/stable-diffusion-v1-4
+  source: huggingface
+  tags:
+    - diffusers
+    - safetensors
+    - stable-diffusion
+    - stable-diffusion-diffusers
+    - text-to-image
+    - arxiv:2207.12598
+    - arxiv:2112.10752
+    - arxiv:2103.00020
+    - arxiv:2205.11487
+    - arxiv:1910.09700
+    - license:creativeml-openrail-m
+    - endpoints_compatible
+    - diffusers:StableDiffusionPipeline
+    - region:us
+  score: 7067
+- id: huggingface-model-meta-llama/Meta-Llama-3-8B
+  title: meta-llama/Meta-Llama-3-8B
+  summary: text-generation
+  details: >-
+    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, en,
+    license:llama3, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker,
+    region:us
+  url: https://huggingface.co/meta-llama/Meta-Llama-3-8B
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - llama
+    - text-generation
+    - facebook
+    - meta
+    - pytorch
+    - llama-3
+    - en
+    - license:llama3
+    - eval-results
+    - text-generation-inference
+    - endpoints_compatible
+    - deploy:sagemaker
+    - region:us
+  score: 6771
+- id: huggingface-model-openai/whisper-large-v3
+  title: openai/whisper-large-v3
+  summary: automatic-speech-recognition
+  details: >-
+    Model · transformers, pytorch, jax, safetensors, whisper, automatic-speech-recognition, audio,
+    hf-asr-leaderboard, en, zh, de, es, ru, ko, fr, ja, pt, tr, pl, ca, nl, ar, sv, it, id, hi, fi,
+    vi, he, uk, el, ms, cs, ro, da, hu, ta, no, th, ur, hr, bg, lt, la, mi, ml, cy, sk, te, fa, lv,
+    bn, sr, az, sl, kn, et, mk, br, eu, is, hy, ne, mn, bs, kk, sq, sw, gl, mr, pa, si, km, sn, yo,
+    so, af, oc, ka, be, tg, sd, gu, am, yi, lo, uz, fo, ht, ps, tk, nn, mt, sa, lb, my, bo, tl, mg,
+    as, tt, haw, ln, ha, ba, jw, su, arxiv:2212.04356, license:apache-2.0, eval-results,
+    endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
+  url: https://huggingface.co/openai/whisper-large-v3
+  source: huggingface
+  tags:
+    - transformers
+    - pytorch
+    - jax
+    - safetensors
+    - whisper
+    - automatic-speech-recognition
+    - audio
+    - hf-asr-leaderboard
+    - en
+    - zh
+    - de
+    - es
+    - ru
+    - ko
+    - fr
+    - ja
+    - pt
+    - tr
+    - pl
+    - ca
+    - nl
+    - ar
+    - sv
+    - it
+    - id
+    - hi
+    - fi
+    - vi
+    - he
+    - uk
+    - el
+    - ms
+    - cs
+    - ro
+    - da
+    - hu
+    - ta
+    - 'no'
+    - th
+    - ur
+    - hr
+    - bg
+    - lt
+    - la
+    - mi
+    - ml
+    - cy
+    - sk
+    - te
+    - fa
+    - lv
+    - bn
+    - sr
+    - az
+    - sl
+    - kn
+    - et
+    - mk
+    - br
+    - eu
+    - is
+    - hy
+    - ne
+    - mn
+    - bs
+    - kk
+    - sq
+    - sw
+    - gl
+    - mr
+    - pa
+    - si
+    - km
+    - sn
+    - yo
+    - so
+    - af
+    - oc
+    - ka
+    - be
+    - tg
+    - sd
+    - gu
+    - am
+    - yi
+    - lo
+    - uz
+    - fo
+    - ht
+    - ps
+    - tk
+    - nn
+    - mt
+    - sa
+    - lb
+    - my
+    - bo
+    - tl
+    - mg
+    - as
+    - tt
+    - haw
+    - ln
+    - ha
+    - ba
+    - jw
+    - su
+    - arxiv:2212.04356
+    - license:apache-2.0
+    - eval-results
+    - endpoints_compatible
+    - deploy:sagemaker
+    - deploy:azure
+    - region:us
+    - azure
+  score: 6576
+- id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
+  title: unsloth/Qwen3.8-27B-GGUF
+  summary: gguf, qwen3_5, unsloth
+  details: >-
+    Model · gguf, qwen3_5, unsloth, qwen, base_model:Qwen/Qwen3.8-27B,
+    base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us,
+    imatrix, conversational
+  url: https://huggingface.co/unsloth/Qwen3.8-27B-GGUF
+  source: huggingface
+  tags:
+    - gguf
+    - qwen3_5
+    - unsloth
+    - qwen
+    - base_model:Qwen/Qwen3.8-27B
+    - base_model:quantized:Qwen/Qwen3.8-27B
+    - license:apache-2.0
+    - endpoints_compatible
+    - region:us
+    - imatrix
+    - conversational
+  score: 6245
+- id: huggingface-model-pyannote/speaker-diarization-3.1
+  title: pyannote/speaker-diarization-3.1
+  summary: automatic-speech-recognition
+  details: >-
+    Model · pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker,
+    speaker-diarization, speaker-change-detection, voice-activity-detection,
+    overlapped-speech-detection, automatic-speech-recognition, arxiv:2111.14448, arxiv:2012.01477,
+    license:mit, endpoints_compatible, region:us
+  url: https://huggingface.co/pyannote/speaker-diarization-3.1
+  source: huggingface
+  tags:
+    - pyannote-audio
+    - pyannote
+    - pyannote-audio-pipeline
+    - audio
+    - voice
+    - speech
+    - speaker
+    - speaker-diarization
+    - speaker-change-detection
+    - voice-activity-detection
+    - overlapped-speech-detection
+    - automatic-speech-recognition
+    - arxiv:2111.14448
+    - arxiv:2012.01477
+    - license:mit
+    - endpoints_compatible
+    - region:us
+  score: 6217
+- id: huggingface-model-pyannote/speaker-diarization-community-1
+  title: pyannote/speaker-diarization-community-1
+  summary: automatic-speech-recognition
+  details: >-
+    Model · pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker,
+    speaker-diarization, speaker-change-detection, voice-activity-detection,
+    overlapped-speech-detection, automatic-speech-recognition, arxiv:2104.03603, arxiv:2111.14448,
+    arxiv:2012.01477, arxiv:2110.07058, license:cc-by-4.0, region:us
+  url: https://huggingface.co/pyannote/speaker-diarization-community-1
+  source: huggingface
+  tags:
+    - pyannote-audio
+    - pyannote
+    - pyannote-audio-pipeline
+    - audio
+    - voice
+    - speech
+    - speaker
+    - speaker-diarization
+    - speaker-change-detection
+    - voice-activity-detection
+    - overlapped-speech-detection
+    - automatic-speech-recognition
+    - arxiv:2104.03603
+    - arxiv:2111.14448
+    - arxiv:2012.01477
+    - arxiv:2110.07058
+    - license:cc-by-4.0
+    - region:us
+  score: 6195
+- id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
+  title: deepseek-ai/DeepSeek-V4.1-Flash-1017
+  summary: image-text-to-text
+  details: >-
+    Model · transformers, safetensors, deepseek_v41, text-generation, image-text-to-text,
+    conversational, license:mit, eval-results, endpoints_compatible, 8-bit, fp8, deploy:azure,
+    deploy:sagemaker, region:us
+  url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - deepseek_v41
+    - text-generation
+    - image-text-to-text
+    - conversational
+    - license:mit
+    - eval-results
+    - endpoints_compatible
+    - 8-bit
+    - fp8
+    - deploy:azure
+    - deploy:sagemaker
+    - region:us
+    - azure
+  score: 6108
+- id: huggingface-model-sentence-transformers/all-MiniLM-L6-v2
+  title: sentence-transformers/all-MiniLM-L6-v2
+  summary: sentence-similarity
+  details: >-
+    Model · sentence-transformers, pytorch, tf, rust, onnx, safetensors, openvino, bert,
+    feature-extraction, sentence-similarity, transformers, en, dataset:s2orc,
+    dataset:flax-sentence-embeddings/stackexchange_xml, dataset:ms_marco, dataset:gooaq,
+    dataset:yahoo_answers_topics, dataset:code_search_net, dataset:search_qa, dataset:eli5,
+    dataset:snli, dataset:multi_nli, dataset:wikihow, dataset:natural_questions, dataset:trivia_qa,
+    dataset:embedding-data/sentence-compression, dataset:embedding-data/flickr30k-captions,
+    dataset:embedding-data/altlex, dataset:embedding-data/simple-wiki, dataset:embedding-data/QQP,
+    dataset:embedding-data/SPECTER, dataset:embedding-data/PAQ_pairs,
+    dataset:embedding-data/WikiAnswers, arxiv:1904.06472, arxiv:2102.07033, arxiv:2104.08727,
+    arxiv:1704.05179, arxiv:1810.09305, base_model:nreimers/MiniLM-L6-H384-uncased,
+    base_model:quantized:nreimers/MiniLM-L6-H384-uncased, license:apache-2.0, eval-results,
+    text-embeddings-inference, endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
+  url: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+  source: huggingface
+  tags:
+    - sentence-transformers
+    - pytorch
+    - tf
+    - rust
+    - onnx
+    - safetensors
+    - openvino
+    - bert
+    - feature-extraction
+    - sentence-similarity
+    - transformers
+    - en
+    - dataset:s2orc
+    - dataset:flax-sentence-embeddings/stackexchange_xml
+    - dataset:ms_marco
+    - dataset:gooaq
+    - dataset:yahoo_answers_topics
+    - dataset:code_search_net
+    - dataset:search_qa
+    - dataset:eli5
+    - dataset:snli
+    - dataset:multi_nli
+    - dataset:wikihow
+    - dataset:natural_questions
+    - dataset:trivia_qa
+    - dataset:embedding-data/sentence-compression
+    - dataset:embedding-data/flickr30k-captions
+    - dataset:embedding-data/altlex
+    - dataset:embedding-data/simple-wiki
+    - dataset:embedding-data/QQP
+    - dataset:embedding-data/SPECTER
+    - dataset:embedding-data/PAQ_pairs
+    - dataset:embedding-data/WikiAnswers
+    - arxiv:1904.06472
+    - arxiv:2102.07033
+    - arxiv:2104.08727
+    - arxiv:1704.05179
+    - arxiv:1810.09305
+    - base_model:nreimers/MiniLM-L6-H384-uncased
+    - base_model:quantized:nreimers/MiniLM-L6-H384-uncased
+    - license:apache-2.0
+    - eval-results
+    - text-embeddings-inference
+    - endpoints_compatible
+    - deploy:sagemaker
+    - deploy:azure
+    - region:us
+    - azure
+  score: 5951
+- id: huggingface-model-convaiinnovations/laya
+  title: convaiinnovations/laya
+  summary: text-classification
+  details: >-
+    Model · transformers, safetensors, laya, system-one, calibrated-decisions, rlcd, classification,
+    routing, scoring, guardrails, moderation, reinforcement-learning, commercial-use,
+    text-classification, license:apache-2.0, endpoints_compatible, deploy:azure, region:us
+  url: https://huggingface.co/convaiinnovations/laya
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - laya
+    - system-one
+    - calibrated-decisions
+    - rlcd
+    - classification
+    - routing
+    - scoring
+    - guardrails
+    - moderation
+    - reinforcement-learning
+    - commercial-use
+    - text-classification
+    - license:apache-2.0
+    - endpoints_compatible
+    - deploy:azure
+    - region:us
+    - azure
+  score: 5928
+- id: huggingface-model-abenzerps/Qwen-Image-2.1-Turbo-Quantized
+  title: abenzerps/Qwen-Image-2.1-Turbo-Quantized
+  summary: text-to-image
+  details: >-
+    Model · gguf, qwen, image-generation, comfyui, comfyui-gguf, mlx, fp8, nvfp4, text-to-image,
+    base_model:Qwen/Qwen-Image-2.1-Turbo, base_model:quantized:Qwen/Qwen-Image-2.1-Turbo,
+    license:other, region:us
+  url: https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized
+  source: huggingface
+  tags:
+    - gguf
+    - qwen
+    - image-generation
+    - comfyui
+    - comfyui-gguf
+    - mlx
+    - fp8
+    - nvfp4
+    - text-to-image
+    - base_model:Qwen/Qwen-Image-2.1-Turbo
+    - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
+    - license:other
+    - region:us
+  score: 5730
+- id: huggingface-model-deepseek-ai/DeepSeek-V4-Pro
+  title: deepseek-ai/DeepSeek-V4-Pro
+  summary: text-generation
+  details: >-
+    Model · transformers, safetensors, deepseek_v4, text-generation, arxiv:2606.19348, license:mit,
+    eval-results, endpoints_compatible, 8-bit, fp8, deploy:sagemaker, region:us
+  url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
+  source: huggingface
+  tags:
+    - transformers
+    - safetensors
+    - deepseek_v4
+    - text-generation
+    - arxiv:2606.19348
+    - license:mit
+    - eval-results
+    - endpoints_compatible
+    - 8-bit
+    - fp8
+    - deploy:sagemaker
+    - region:us
+  score: 5675
+- id: huggingface-space-enzostvs/deepsite
+  title: enzostvs/deepsite
+  summary: docker, region:us
+  details: Space · docker, region:us
+  url: https://huggingface.co/spaces/enzostvs/deepsite
+  source: huggingface
+  tags:
+    - docker
+    - region:us
+  score: 16550
+- id: huggingface-space-open-llm-leaderboard/open_llm_leaderboard
+  title: open-llm-leaderboard/open_llm_leaderboard
+  summary: docker, leaderboard, modality:text
+  details: >-
+    Space · docker, leaderboard, modality:text, submission:automatic, test:public, language:english,
+    eval:code, eval:math, region:us
+  url: https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard
+  source: huggingface
+  tags:
+    - docker
+    - leaderboard
+    - modality:text
+    - submission:automatic
+    - test:public
+    - language:english
+    - eval:code
+    - eval:math
+    - region:us
+    - llm
+  score: 14178
+- id: huggingface-space-jbilcke-hf/ai-comic-factory
+  title: jbilcke-hf/ai-comic-factory
+  summary: docker, region:us
+  details: Space · docker, region:us
+  url: https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory
+  source: huggingface
+  tags:
+    - docker
+    - region:us
+  score: 11363
+- id: huggingface-space-Kwai-Kolors/Kolors-Virtual-Try-On
+  title: Kwai-Kolors/Kolors-Virtual-Try-On
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 10243
+- id: huggingface-space-black-forest-labs/FLUX.1-dev
+  title: black-forest-labs/FLUX.1-dev
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 9595
+- id: huggingface-space-mteb/leaderboard
+  title: mteb/leaderboard
+  summary: docker, leaderboard, region:us
+  details: Space · docker, leaderboard, region:us
+  url: https://huggingface.co/spaces/mteb/leaderboard
+  source: huggingface
+  tags:
+    - docker
+    - leaderboard
+    - region:us
+  score: 7830
+- id: huggingface-space-dalle-mini/dalle-mini
+  title: dalle-mini/dalle-mini
+  summary: static, region:us
+  details: Space · static, region:us
+  url: https://huggingface.co/spaces/dalle-mini/dalle-mini
+  source: huggingface
+  tags:
+    - static
+    - region:us
+  score: 5761
+- id: huggingface-space-AP123/IllusionDiffusion
+  title: AP123/IllusionDiffusion
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/AP123/IllusionDiffusion
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 5461
+- id: huggingface-space-black-forest-labs/FLUX.1-schnell
+  title: black-forest-labs/FLUX.1-schnell
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/black-forest-labs/FLUX.1-schnell
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 5186
+- id: huggingface-space-facebook/MusicGen
+  title: facebook/MusicGen
+  summary: gradio, music generation, language models
+  details: Space · gradio, music generation, language models, LLMs, region:us
+  url: https://huggingface.co/spaces/facebook/MusicGen
+  source: huggingface
+  tags:
+    - gradio
+    - music generation
+    - language models
+    - LLMs
+    - region:us
+    - llm
+  score: 5128
+- id: huggingface-space-lmarena-ai/arena-leaderboard
+  title: lmarena-ai/arena-leaderboard
+  summary: static, leaderboard, region:us
+  details: Space · static, leaderboard, region:us
+  url: https://huggingface.co/spaces/lmarena-ai/arena-leaderboard
+  source: huggingface
+  tags:
+    - static
+    - leaderboard
+    - region:us
+  score: 5061
+- id: huggingface-space-microsoft/TRELLIS
+  title: microsoft/TRELLIS
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/microsoft/TRELLIS
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 4771
+- id: huggingface-space-KingNish/OpenGPT-4o
+  title: KingNish/OpenGPT-4o
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/KingNish/OpenGPT-4o
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 4302
+- id: huggingface-space-nanotron/ultrascale-playbook
+  title: nanotron/ultrascale-playbook
+  summary: static, region:us
+  details: Space · static, region:us
+  url: https://huggingface.co/spaces/nanotron/ultrascale-playbook
+  source: huggingface
+  tags:
+    - static
+    - region:us
+  score: 4198
+- id: huggingface-space-zerogpu-aoti/wan2-2-fp8da-aoti-faster
+  title: zerogpu-aoti/wan2-2-fp8da-aoti-faster
+  summary: gradio, mcp-server, region:us
+  details: Space · gradio, mcp-server, region:us
+  url: https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster
+  source: huggingface
+  tags:
+    - gradio
+    - mcp-server
+    - region:us
+  score: 4038
+- id: huggingface-space-mrfakename/Z-Image-Turbo
+  title: mrfakename/Z-Image-Turbo
+  summary: gradio, mcp-server, region:us
+  details: Space · gradio, mcp-server, region:us
+  url: https://huggingface.co/spaces/mrfakename/Z-Image-Turbo
+  source: huggingface
+  tags:
+    - gradio
+    - mcp-server
+    - region:us
+  score: 3920
+- id: huggingface-space-KlingTeam/LivePortrait
+  title: KlingTeam/LivePortrait
+  summary: gradio, Multimodal, Motion control
+  details: >-
+    Space · gradio, Multimodal, Motion control, Image-to-Video, Video-to-Video, language models,
+    LLMs, region:us
+  url: https://huggingface.co/spaces/KlingTeam/LivePortrait
+  source: huggingface
+  tags:
+    - gradio
+    - Multimodal
+    - Motion control
+    - Image-to-Video
+    - Video-to-Video
+    - language models
+    - LLMs
+    - region:us
+    - llm
+  score: 3827
+- id: huggingface-space-InstantX/InstantID
+  title: InstantX/InstantID
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/InstantX/InstantID
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 3668
+- id: huggingface-space-hexgrad/Kokoro-TTS
+  title: hexgrad/Kokoro-TTS
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/hexgrad/Kokoro-TTS
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 3609
+- id: huggingface-space-HuggingFaceTB/smol-training-playbook
+  title: HuggingFaceTB/smol-training-playbook
+  summary: docker, research-article-template, research paper
+  details: >-
+    Space · docker, research-article-template, research paper, scientific paper, data visualization,
+    region:us
+  url: https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
+  source: huggingface
+  tags:
+    - docker
+    - research-article-template
+    - research paper
+    - scientific paper
+    - data visualization
+    - region:us
+  score: 3486
+- id: huggingface-space-tencent/Hunyuan3D-2
+  title: tencent/Hunyuan3D-2
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/tencent/Hunyuan3D-2
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 3480
+- id: huggingface-space-r3gm/wan2-2-fp8da-aoti-preview
+  title: r3gm/wan2-2-fp8da-aoti-preview
+  summary: gradio, mcp-server, region:us
+  details: Space · gradio, mcp-server, region:us
+  url: https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview
+  source: huggingface
+  tags:
+    - gradio
+    - mcp-server
+    - region:us
+  score: 3369
+- id: huggingface-space-akhaliq/anycoder
+  title: akhaliq/anycoder
+  summary: docker, region:us
+  details: Space · docker, region:us
+  url: https://huggingface.co/spaces/akhaliq/anycoder
+  source: huggingface
+  tags:
+    - docker
+    - region:us
+  score: 3329
+- id: huggingface-space-selfit-camera/Omni-Image-Editor
+  title: selfit-camera/Omni-Image-Editor
+  summary: gradio, region:us
+  details: Space · gradio, region:us
+  url: https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor
+  source: huggingface
+  tags:
+    - gradio
+    - region:us
+  score: 3052
+- id: huggingface-space-not-lain/background-removal
+  title: not-lain/background-removal
+  summary: gradio, mcp-server, region:us
+  details: Space · gradio, mcp-server, region:us
+  url: https://huggingface.co/spaces/not-lain/background-removal
+  source: huggingface
+  tags:
+    - gradio
+    - mcp-server
+    - region:us
+  score: 3020
+- id: arxiv-2612.31170v1
+  title: Easy Scaling with Batched Transformers
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31170v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T17:12:45.000Z'
+- id: arxiv-2612.31168v1
+  title: 'AI Negotiators on eBay: Market Data versus General Intelligence'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31168v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T17:11:48.000Z'
+- id: arxiv-2612.31152v1
+  title: 'Villanova-2B: European Open Multilingual and Multimodal Language Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31152v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T17:01:01.000Z'
+- id: arxiv-2612.31139v1
+  title: 'PolyClone: Probe-Anchored Multi-Domain Model Extraction'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31139v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T16:48:57.000Z'
+- id: arxiv-2612.31127v1
+  title: 'CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31127v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T16:44:57.000Z'
+- id: arxiv-2612.31105v1
+  title: Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31105v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T16:31:53.000Z'
+- id: arxiv-2612.31103v1
+  title: Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31103v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T16:31:32.000Z'
+- id: arxiv-2612.31102v1
+  title: 'Pore-scale agent: an agentic framework for autonomous digital-rock simulation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31102v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-18T16:31:32.000Z'
+- id: arxiv-2612.31094v1
+  title: Small fine-tuned language models can be used to infer hidden personal information from people
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31094v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T16:26:37.000Z'
+- id: arxiv-2612.31081v1
+  title: >-
+    Governed Generation Compared Against High-Quality Instructional Materials: An Expert Test of
+    Grade 6 Mathematics Lessons
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31081v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T16:21:08.000Z'
+- id: arxiv-2612.31031v1
+  title: Language Model Adaptation for the French Defense Domain
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31031v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T15:57:44.000Z'
+- id: arxiv-2612.31030v1
+  title: >-
+    Syxplain: A language-model agent system for interpretable equation discovery with symbolic
+    regression
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31030v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T15:57:22.000Z'
+- id: arxiv-2612.31018v1
+  title: 'Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.31018v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T15:52:48.000Z'
+- id: arxiv-2612.30995v1
+  title: 'Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30995v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T15:41:49.000Z'
+- id: arxiv-2612.30989v1
+  title: 'MedCOBE: Diagnosing LLMs'' Collaboration Failures before Clinical Deployment'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30989v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T15:38:25.000Z'
+- id: arxiv-2612.30988v1
+  title: >-
+    LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial
+    Information
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30988v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T15:37:46.000Z'
+- id: arxiv-2612.30986v1
+  title: Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30986v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T15:36:38.000Z'
+- id: arxiv-2612.30924v1
+  title: >-
+    Language Differences in Large Language Model Responses to Personality Assessment using
+    Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a
+    Situational Judgement Test (SJT) to measure personality
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30924v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T15:04:12.000Z'
+- id: arxiv-2612.30917v1
+  title: 'Beyond AI for Software Engineering: When Agent Skills Leave the Codebase'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30917v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T15:01:37.000Z'
+- id: arxiv-2612.30909v1
+  title: 'SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30909v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T14:58:05.000Z'
+- id: arxiv-2612.30902v1
+  title: >-
+    Can large language models assess how well behaviour change techniques are delivered?
+    Proof-of-concept study of exercise coaching transcripts
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30902v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-18T14:53:38.000Z'
+- id: arxiv-2612.30897v1
+  title: 'SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30897v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-18T14:51:34.000Z'
+- id: arxiv-2612.30879v1
+  title: 'Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30879v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T14:42:44.000Z'
+- id: arxiv-2612.30868v1
+  title: 'The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30868v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T14:37:20.000Z'
+- id: arxiv-2612.30830v1
+  title: Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.30830v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-18T14:15:41.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: PerfectTed is making AI everyone’s advantage
   summary: >-
@@ -976,1451 +2336,6 @@
     - openai
   score: 0
   publishedAt: '2026-11-23T08:00:00.000Z'
-- id: github-1466678553
-  title: ProNoob-Dev/Axiom-self-evident-truth
-  summary: >-
-    Axiom — Enterprise agentic copilot: conversational analytics (NL-to-SQL) + disputes intelligence
-    + dev assistant on one LangGraph core. Confidence routing, SQL guardrails, HITL, evals. Every
-    answer ships with its proof.
-  details: >-
-    Axiom — Enterprise agentic copilot: conversational analytics (NL-to-SQL) + disputes intelligence
-    + dev assistant on one LangGraph core. Confidence routing, SQL guardrails, HITL, evals. Every
-    answer ships with its proof.
-  url: https://github.com/ProNoob-Dev/Axiom-self-evident-truth
-  source: github
-  tags:
-    - agentic-ai
-    - ai-agents
-    - conversational-analytics
-    - developer-tools
-    - disputes
-    - evaluation
-    - fastapi
-    - genai
-    - generative-ai
-    - guardrails
-    - hallucination-detection
-    - langgraph
-    - llm
-    - mcp
-    - multi-agent-systems
-    - nl-to-sql
-    - open-source
-    - python
-    - rag
-    - text-to-sql
-  score: 0
-  publishedAt: '2026-11-22T01:54:17Z'
-- id: huggingface-model-Qwen/Qwen3.8-27B
-  title: Qwen/Qwen3.8-27B
-  summary: image-text-to-text
-  details: >-
-    Model · transformers, safetensors, qwen3_5, image-text-to-text, conversational,
-    license:apache-2.0, eval-results, endpoints_compatible, deploy:azure, deploy:sagemaker,
-    region:us
-  url: https://huggingface.co/Qwen/Qwen3.8-27B
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - qwen3_5
-    - image-text-to-text
-    - conversational
-    - license:apache-2.0
-    - eval-results
-    - endpoints_compatible
-    - deploy:azure
-    - deploy:sagemaker
-    - region:us
-    - azure
-  score: 21604
-- id: huggingface-model-Lightricks/LTX-2.5
-  title: Lightricks/LTX-2.5
-  summary: image-to-video
-  details: >-
-    Model · diffusion-single-file, image-to-video, text-to-video, video-to-video,
-    image-text-to-video, audio-to-video, text-to-audio, video-to-audio, audio-to-audio,
-    text-to-audio-video, image-to-audio-video, image-text-to-audio-video, ltx-video, lightricks,
-    comfyui, ltx-2.5, ltx, en, de, es, fr, ja, ko, zh, it, pt, arxiv:2601.03233, license:other,
-    region:us
-  url: https://huggingface.co/Lightricks/LTX-2.5
-  source: huggingface
-  tags:
-    - diffusion-single-file
-    - image-to-video
-    - text-to-video
-    - video-to-video
-    - image-text-to-video
-    - audio-to-video
-    - text-to-audio
-    - video-to-audio
-    - audio-to-audio
-    - text-to-audio-video
-    - image-to-audio-video
-    - image-text-to-audio-video
-    - ltx-video
-    - lightricks
-    - comfyui
-    - ltx-2.5
-    - ltx
-    - en
-    - de
-    - es
-    - fr
-    - ja
-    - ko
-    - zh
-    - it
-    - pt
-    - arxiv:2601.03233
-    - license:other
-    - region:us
-  score: 16492
-- id: huggingface-model-black-forest-labs/FLUX.1-dev
-  title: black-forest-labs/FLUX.1-dev
-  summary: text-to-image
-  details: >-
-    Model · diffusers, safetensors, text-to-image, image-generation, flux, en, license:other,
-    endpoints_compatible, diffusers:FluxPipeline, region:us
-  url: https://huggingface.co/black-forest-labs/FLUX.1-dev
-  source: huggingface
-  tags:
-    - diffusers
-    - safetensors
-    - text-to-image
-    - image-generation
-    - flux
-    - en
-    - license:other
-    - endpoints_compatible
-    - diffusers:FluxPipeline
-    - region:us
-  score: 16315
-- id: huggingface-model-deepseek-ai/DeepSeek-R1
-  title: deepseek-ai/DeepSeek-R1
-  summary: text-generation
-  details: >-
-    Model · transformers, safetensors, deepseek_v3, text-generation, conversational, custom_code,
-    arxiv:2501.12948, license:mit, eval-results, text-generation-inference, endpoints_compatible,
-    fp8, deploy:sagemaker, region:us
-  url: https://huggingface.co/deepseek-ai/DeepSeek-R1
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - deepseek_v3
-    - text-generation
-    - conversational
-    - custom_code
-    - arxiv:2501.12948
-    - license:mit
-    - eval-results
-    - text-generation-inference
-    - endpoints_compatible
-    - fp8
-    - deploy:sagemaker
-    - region:us
-  score: 13737
-- id: huggingface-model-moonshotai/Kimi-K3
-  title: moonshotai/Kimi-K3
-  summary: image-text-to-text
-  details: >-
-    Model · transformers, safetensors, kimi_k3, feature-extraction, compressed-tensors,
-    conversational, image-text-to-text, custom_code, license:other, eval-results, 8-bit,
-    deploy:sagemaker, region:us
-  url: https://huggingface.co/moonshotai/Kimi-K3
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - kimi_k3
-    - feature-extraction
-    - compressed-tensors
-    - conversational
-    - image-text-to-text
-    - custom_code
-    - license:other
-    - eval-results
-    - 8-bit
-    - deploy:sagemaker
-    - region:us
-  score: 11910
-- id: huggingface-model-Qwen/Qwen4-35B-A3B
-  title: Qwen/Qwen4-35B-A3B
-  summary: image-text-to-text
-  details: >-
-    Model · transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0,
-    eval-results, endpoints_compatible, deploy:azure, region:us
-  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - qwen4_moe
-    - image-text-to-text
-    - license:apache-2.0
-    - eval-results
-    - endpoints_compatible
-    - deploy:azure
-    - region:us
-    - azure
-  score: 10897
-- id: huggingface-model-facebook/sam3
-  title: facebook/sam3
-  summary: mask-generation
-  details: >-
-    Model · transformers, safetensors, sam3_video, feature-extraction, sam3, mask-generation, en,
-    license:other, eval-results, endpoints_compatible, deploy:azure, region:us
-  url: https://huggingface.co/facebook/sam3
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - sam3_video
-    - feature-extraction
-    - sam3
-    - mask-generation
-    - en
-    - license:other
-    - eval-results
-    - endpoints_compatible
-    - deploy:azure
-    - region:us
-    - azure
-  score: 9135
-- id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
-  title: stabilityai/stable-diffusion-xl-base-1.0
-  summary: text-to-image
-  details: >-
-    Model · diffusers, onnx, safetensors, text-to-image, stable-diffusion, arxiv:2307.01952,
-    arxiv:2211.01324, arxiv:2108.01073, arxiv:2112.10752, license:openrail++, endpoints_compatible,
-    diffusers:StableDiffusionXLPipeline, deploy:sagemaker, deploy:azure, region:us
-  url: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
-  source: huggingface
-  tags:
-    - diffusers
-    - onnx
-    - safetensors
-    - text-to-image
-    - stable-diffusion
-    - arxiv:2307.01952
-    - arxiv:2211.01324
-    - arxiv:2108.01073
-    - arxiv:2112.10752
-    - license:openrail++
-    - endpoints_compatible
-    - diffusers:StableDiffusionXLPipeline
-    - deploy:sagemaker
-    - deploy:azure
-    - region:us
-    - azure
-  score: 8480
-- id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
-  title: meta-llama/Llama-3.1-8B-Instruct
-  summary: text-generation
-  details: >-
-    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3,
-    conversational, en, de, fr, it, pt, hi, es, th, arxiv:2204.05149,
-    base_model:meta-llama/Llama-3.1-8B, base_model:finetune:meta-llama/Llama-3.1-8B,
-    license:llama3.1, eval-results, text-generation-inference, endpoints_compatible,
-    deploy:sagemaker, region:us
-  url: https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - llama
-    - text-generation
-    - facebook
-    - meta
-    - pytorch
-    - llama-3
-    - conversational
-    - en
-    - de
-    - fr
-    - it
-    - pt
-    - hi
-    - es
-    - th
-    - arxiv:2204.05149
-    - base_model:meta-llama/Llama-3.1-8B
-    - base_model:finetune:meta-llama/Llama-3.1-8B
-    - license:llama3.1
-    - eval-results
-    - text-generation-inference
-    - endpoints_compatible
-    - deploy:sagemaker
-    - region:us
-  score: 8468
-- id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
-  title: meta-llama/Meta-Llama-3-8B-Instruct
-  summary: text-generation
-  details: >-
-    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3,
-    conversational, en, license:llama3, eval-results, text-generation-inference,
-    endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
-  url: https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - llama
-    - text-generation
-    - facebook
-    - meta
-    - pytorch
-    - llama-3
-    - conversational
-    - en
-    - license:llama3
-    - eval-results
-    - text-generation-inference
-    - endpoints_compatible
-    - deploy:sagemaker
-    - deploy:azure
-    - region:us
-    - azure
-  score: 7721
-- id: huggingface-model-hexgrad/Kokoro-82M
-  title: hexgrad/Kokoro-82M
-  summary: text-to-speech
-  details: >-
-    Model · text-to-speech, en, arxiv:2306.07691, arxiv:2203.02395,
-    base_model:yl4579/StyleTTS2-LJSpeech, base_model:finetune:yl4579/StyleTTS2-LJSpeech,
-    doi:10.57967/hf/4329, license:apache-2.0, region:us
-  url: https://huggingface.co/hexgrad/Kokoro-82M
-  source: huggingface
-  tags:
-    - text-to-speech
-    - en
-    - arxiv:2306.07691
-    - arxiv:2203.02395
-    - base_model:yl4579/StyleTTS2-LJSpeech
-    - base_model:finetune:yl4579/StyleTTS2-LJSpeech
-    - doi:10.57967/hf/4329
-    - license:apache-2.0
-    - region:us
-  score: 7561
-- id: huggingface-model-Qwen/Qwen3.8-Flash-Next
-  title: Qwen/Qwen3.8-Flash-Next
-  summary: image-text-to-text
-  details: >-
-    Model · transformers, safetensors, qwen4_exp, image-text-to-text, conversational, license:other,
-    eval-results, endpoints_compatible, region:us
-  url: https://huggingface.co/Qwen/Qwen3.8-Flash-Next
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - qwen4_exp
-    - image-text-to-text
-    - conversational
-    - license:other
-    - eval-results
-    - endpoints_compatible
-    - region:us
-  score: 7534
-- id: huggingface-model-MiniMaxAI/MiniMax-H3
-  title: MiniMaxAI/MiniMax-H3
-  summary: image-text-to-video
-  details: >-
-    Model · minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video,
-    video-to-video, text-to-audio-video, image-to-audio-video, image-text-to-audio-video,
-    video-to-audio-video, audio-to-audio-video, audio-video-generation, multimodal,
-    synchronized-audio-video, reference-to-audio-video, sv, en, fr, de, es, nl, license:other,
-    region:us
-  url: https://huggingface.co/MiniMaxAI/MiniMax-H3
-  source: huggingface
-  tags:
-    - minimax-h3
-    - diffusers
-    - safetensors
-    - text-to-video
-    - image-to-video
-    - image-text-to-video
-    - video-to-video
-    - text-to-audio-video
-    - image-to-audio-video
-    - image-text-to-audio-video
-    - video-to-audio-video
-    - audio-to-audio-video
-    - audio-video-generation
-    - multimodal
-    - synchronized-audio-video
-    - reference-to-audio-video
-    - sv
-    - en
-    - fr
-    - de
-    - es
-    - nl
-    - license:other
-    - region:us
-  score: 7520
-- id: huggingface-model-black-forest-labs/FLUX.1-schnell
-  title: black-forest-labs/FLUX.1-schnell
-  summary: text-to-image
-  details: >-
-    Model · diffusers, safetensors, text-to-image, image-generation, flux, en, license:apache-2.0,
-    endpoints_compatible, diffusers:FluxPipeline, deploy:sagemaker, deploy:azure, region:us
-  url: https://huggingface.co/black-forest-labs/FLUX.1-schnell
-  source: huggingface
-  tags:
-    - diffusers
-    - safetensors
-    - text-to-image
-    - image-generation
-    - flux
-    - en
-    - license:apache-2.0
-    - endpoints_compatible
-    - diffusers:FluxPipeline
-    - deploy:sagemaker
-    - deploy:azure
-    - region:us
-    - azure
-  score: 7176
-- id: huggingface-model-CompVis/stable-diffusion-v1-4
-  title: CompVis/stable-diffusion-v1-4
-  summary: text-to-image
-  details: >-
-    Model · diffusers, safetensors, stable-diffusion, stable-diffusion-diffusers, text-to-image,
-    arxiv:2207.12598, arxiv:2112.10752, arxiv:2103.00020, arxiv:2205.11487, arxiv:1910.09700,
-    license:creativeml-openrail-m, endpoints_compatible, diffusers:StableDiffusionPipeline,
-    region:us
-  url: https://huggingface.co/CompVis/stable-diffusion-v1-4
-  source: huggingface
-  tags:
-    - diffusers
-    - safetensors
-    - stable-diffusion
-    - stable-diffusion-diffusers
-    - text-to-image
-    - arxiv:2207.12598
-    - arxiv:2112.10752
-    - arxiv:2103.00020
-    - arxiv:2205.11487
-    - arxiv:1910.09700
-    - license:creativeml-openrail-m
-    - endpoints_compatible
-    - diffusers:StableDiffusionPipeline
-    - region:us
-  score: 7067
-- id: huggingface-model-meta-llama/Meta-Llama-3-8B
-  title: meta-llama/Meta-Llama-3-8B
-  summary: text-generation
-  details: >-
-    Model · transformers, safetensors, llama, text-generation, facebook, meta, pytorch, llama-3, en,
-    license:llama3, eval-results, text-generation-inference, endpoints_compatible, deploy:sagemaker,
-    region:us
-  url: https://huggingface.co/meta-llama/Meta-Llama-3-8B
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - llama
-    - text-generation
-    - facebook
-    - meta
-    - pytorch
-    - llama-3
-    - en
-    - license:llama3
-    - eval-results
-    - text-generation-inference
-    - endpoints_compatible
-    - deploy:sagemaker
-    - region:us
-  score: 6770
-- id: huggingface-model-openai/whisper-large-v3
-  title: openai/whisper-large-v3
-  summary: automatic-speech-recognition
-  details: >-
-    Model · transformers, pytorch, jax, safetensors, whisper, automatic-speech-recognition, audio,
-    hf-asr-leaderboard, en, zh, de, es, ru, ko, fr, ja, pt, tr, pl, ca, nl, ar, sv, it, id, hi, fi,
-    vi, he, uk, el, ms, cs, ro, da, hu, ta, no, th, ur, hr, bg, lt, la, mi, ml, cy, sk, te, fa, lv,
-    bn, sr, az, sl, kn, et, mk, br, eu, is, hy, ne, mn, bs, kk, sq, sw, gl, mr, pa, si, km, sn, yo,
-    so, af, oc, ka, be, tg, sd, gu, am, yi, lo, uz, fo, ht, ps, tk, nn, mt, sa, lb, my, bo, tl, mg,
-    as, tt, haw, ln, ha, ba, jw, su, arxiv:2212.04356, license:apache-2.0, eval-results,
-    endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
-  url: https://huggingface.co/openai/whisper-large-v3
-  source: huggingface
-  tags:
-    - transformers
-    - pytorch
-    - jax
-    - safetensors
-    - whisper
-    - automatic-speech-recognition
-    - audio
-    - hf-asr-leaderboard
-    - en
-    - zh
-    - de
-    - es
-    - ru
-    - ko
-    - fr
-    - ja
-    - pt
-    - tr
-    - pl
-    - ca
-    - nl
-    - ar
-    - sv
-    - it
-    - id
-    - hi
-    - fi
-    - vi
-    - he
-    - uk
-    - el
-    - ms
-    - cs
-    - ro
-    - da
-    - hu
-    - ta
-    - 'no'
-    - th
-    - ur
-    - hr
-    - bg
-    - lt
-    - la
-    - mi
-    - ml
-    - cy
-    - sk
-    - te
-    - fa
-    - lv
-    - bn
-    - sr
-    - az
-    - sl
-    - kn
-    - et
-    - mk
-    - br
-    - eu
-    - is
-    - hy
-    - ne
-    - mn
-    - bs
-    - kk
-    - sq
-    - sw
-    - gl
-    - mr
-    - pa
-    - si
-    - km
-    - sn
-    - yo
-    - so
-    - af
-    - oc
-    - ka
-    - be
-    - tg
-    - sd
-    - gu
-    - am
-    - yi
-    - lo
-    - uz
-    - fo
-    - ht
-    - ps
-    - tk
-    - nn
-    - mt
-    - sa
-    - lb
-    - my
-    - bo
-    - tl
-    - mg
-    - as
-    - tt
-    - haw
-    - ln
-    - ha
-    - ba
-    - jw
-    - su
-    - arxiv:2212.04356
-    - license:apache-2.0
-    - eval-results
-    - endpoints_compatible
-    - deploy:sagemaker
-    - deploy:azure
-    - region:us
-    - azure
-  score: 6575
-- id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
-  title: unsloth/Qwen3.8-27B-GGUF
-  summary: gguf, qwen3_5, unsloth
-  details: >-
-    Model · gguf, qwen3_5, unsloth, qwen, base_model:Qwen/Qwen3.8-27B,
-    base_model:quantized:Qwen/Qwen3.8-27B, license:apache-2.0, endpoints_compatible, region:us,
-    imatrix, conversational
-  url: https://huggingface.co/unsloth/Qwen3.8-27B-GGUF
-  source: huggingface
-  tags:
-    - gguf
-    - qwen3_5
-    - unsloth
-    - qwen
-    - base_model:Qwen/Qwen3.8-27B
-    - base_model:quantized:Qwen/Qwen3.8-27B
-    - license:apache-2.0
-    - endpoints_compatible
-    - region:us
-    - imatrix
-    - conversational
-  score: 6242
-- id: huggingface-model-pyannote/speaker-diarization-3.1
-  title: pyannote/speaker-diarization-3.1
-  summary: automatic-speech-recognition
-  details: >-
-    Model · pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker,
-    speaker-diarization, speaker-change-detection, voice-activity-detection,
-    overlapped-speech-detection, automatic-speech-recognition, arxiv:2111.14448, arxiv:2012.01477,
-    license:mit, endpoints_compatible, region:us
-  url: https://huggingface.co/pyannote/speaker-diarization-3.1
-  source: huggingface
-  tags:
-    - pyannote-audio
-    - pyannote
-    - pyannote-audio-pipeline
-    - audio
-    - voice
-    - speech
-    - speaker
-    - speaker-diarization
-    - speaker-change-detection
-    - voice-activity-detection
-    - overlapped-speech-detection
-    - automatic-speech-recognition
-    - arxiv:2111.14448
-    - arxiv:2012.01477
-    - license:mit
-    - endpoints_compatible
-    - region:us
-  score: 6214
-- id: huggingface-model-pyannote/speaker-diarization-community-1
-  title: pyannote/speaker-diarization-community-1
-  summary: automatic-speech-recognition
-  details: >-
-    Model · pyannote-audio, pyannote, pyannote-audio-pipeline, audio, voice, speech, speaker,
-    speaker-diarization, speaker-change-detection, voice-activity-detection,
-    overlapped-speech-detection, automatic-speech-recognition, arxiv:2104.03603, arxiv:2111.14448,
-    arxiv:2012.01477, arxiv:2110.07058, license:cc-by-4.0, region:us
-  url: https://huggingface.co/pyannote/speaker-diarization-community-1
-  source: huggingface
-  tags:
-    - pyannote-audio
-    - pyannote
-    - pyannote-audio-pipeline
-    - audio
-    - voice
-    - speech
-    - speaker
-    - speaker-diarization
-    - speaker-change-detection
-    - voice-activity-detection
-    - overlapped-speech-detection
-    - automatic-speech-recognition
-    - arxiv:2104.03603
-    - arxiv:2111.14448
-    - arxiv:2012.01477
-    - arxiv:2110.07058
-    - license:cc-by-4.0
-    - region:us
-  score: 6166
-- id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
-  title: deepseek-ai/DeepSeek-V4.1-Flash-1017
-  summary: image-text-to-text
-  details: >-
-    Model · transformers, safetensors, deepseek_v41, text-generation, image-text-to-text,
-    conversational, license:mit, eval-results, endpoints_compatible, 8-bit, fp8, deploy:azure,
-    deploy:sagemaker, region:us
-  url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - deepseek_v41
-    - text-generation
-    - image-text-to-text
-    - conversational
-    - license:mit
-    - eval-results
-    - endpoints_compatible
-    - 8-bit
-    - fp8
-    - deploy:azure
-    - deploy:sagemaker
-    - region:us
-    - azure
-  score: 6106
-- id: huggingface-model-sentence-transformers/all-MiniLM-L6-v2
-  title: sentence-transformers/all-MiniLM-L6-v2
-  summary: sentence-similarity
-  details: >-
-    Model · sentence-transformers, pytorch, tf, rust, onnx, safetensors, openvino, bert,
-    feature-extraction, sentence-similarity, transformers, en, dataset:s2orc,
-    dataset:flax-sentence-embeddings/stackexchange_xml, dataset:ms_marco, dataset:gooaq,
-    dataset:yahoo_answers_topics, dataset:code_search_net, dataset:search_qa, dataset:eli5,
-    dataset:snli, dataset:multi_nli, dataset:wikihow, dataset:natural_questions, dataset:trivia_qa,
-    dataset:embedding-data/sentence-compression, dataset:embedding-data/flickr30k-captions,
-    dataset:embedding-data/altlex, dataset:embedding-data/simple-wiki, dataset:embedding-data/QQP,
-    dataset:embedding-data/SPECTER, dataset:embedding-data/PAQ_pairs,
-    dataset:embedding-data/WikiAnswers, arxiv:1904.06472, arxiv:2102.07033, arxiv:2104.08727,
-    arxiv:1704.05179, arxiv:1810.09305, base_model:nreimers/MiniLM-L6-H384-uncased,
-    base_model:quantized:nreimers/MiniLM-L6-H384-uncased, license:apache-2.0, eval-results,
-    text-embeddings-inference, endpoints_compatible, deploy:sagemaker, deploy:azure, region:us
-  url: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
-  source: huggingface
-  tags:
-    - sentence-transformers
-    - pytorch
-    - tf
-    - rust
-    - onnx
-    - safetensors
-    - openvino
-    - bert
-    - feature-extraction
-    - sentence-similarity
-    - transformers
-    - en
-    - dataset:s2orc
-    - dataset:flax-sentence-embeddings/stackexchange_xml
-    - dataset:ms_marco
-    - dataset:gooaq
-    - dataset:yahoo_answers_topics
-    - dataset:code_search_net
-    - dataset:search_qa
-    - dataset:eli5
-    - dataset:snli
-    - dataset:multi_nli
-    - dataset:wikihow
-    - dataset:natural_questions
-    - dataset:trivia_qa
-    - dataset:embedding-data/sentence-compression
-    - dataset:embedding-data/flickr30k-captions
-    - dataset:embedding-data/altlex
-    - dataset:embedding-data/simple-wiki
-    - dataset:embedding-data/QQP
-    - dataset:embedding-data/SPECTER
-    - dataset:embedding-data/PAQ_pairs
-    - dataset:embedding-data/WikiAnswers
-    - arxiv:1904.06472
-    - arxiv:2102.07033
-    - arxiv:2104.08727
-    - arxiv:1704.05179
-    - arxiv:1810.09305
-    - base_model:nreimers/MiniLM-L6-H384-uncased
-    - base_model:quantized:nreimers/MiniLM-L6-H384-uncased
-    - license:apache-2.0
-    - eval-results
-    - text-embeddings-inference
-    - endpoints_compatible
-    - deploy:sagemaker
-    - deploy:azure
-    - region:us
-    - azure
-  score: 5947
-- id: huggingface-model-convaiinnovations/laya
-  title: convaiinnovations/laya
-  summary: text-classification
-  details: >-
-    Model · transformers, safetensors, laya, system-one, calibrated-decisions, rlcd, classification,
-    routing, scoring, guardrails, moderation, reinforcement-learning, commercial-use,
-    text-classification, license:apache-2.0, endpoints_compatible, deploy:azure, region:us
-  url: https://huggingface.co/convaiinnovations/laya
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - laya
-    - system-one
-    - calibrated-decisions
-    - rlcd
-    - classification
-    - routing
-    - scoring
-    - guardrails
-    - moderation
-    - reinforcement-learning
-    - commercial-use
-    - text-classification
-    - license:apache-2.0
-    - endpoints_compatible
-    - deploy:azure
-    - region:us
-    - azure
-  score: 5928
-- id: huggingface-model-abenzerps/Qwen-Image-2.1-Turbo-Quantized
-  title: abenzerps/Qwen-Image-2.1-Turbo-Quantized
-  summary: text-to-image
-  details: >-
-    Model · gguf, qwen, image-generation, comfyui, comfyui-gguf, mlx, fp8, nvfp4, text-to-image,
-    base_model:Qwen/Qwen-Image-2.1-Turbo, base_model:quantized:Qwen/Qwen-Image-2.1-Turbo,
-    license:other, region:us
-  url: https://huggingface.co/abenzerps/Qwen-Image-2.1-Turbo-Quantized
-  source: huggingface
-  tags:
-    - gguf
-    - qwen
-    - image-generation
-    - comfyui
-    - comfyui-gguf
-    - mlx
-    - fp8
-    - nvfp4
-    - text-to-image
-    - base_model:Qwen/Qwen-Image-2.1-Turbo
-    - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
-    - license:other
-    - region:us
-  score: 5731
-- id: huggingface-model-deepseek-ai/DeepSeek-V4-Pro
-  title: deepseek-ai/DeepSeek-V4-Pro
-  summary: text-generation
-  details: >-
-    Model · transformers, safetensors, deepseek_v4, text-generation, arxiv:2606.19348, license:mit,
-    eval-results, endpoints_compatible, 8-bit, fp8, deploy:sagemaker, region:us
-  url: https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro
-  source: huggingface
-  tags:
-    - transformers
-    - safetensors
-    - deepseek_v4
-    - text-generation
-    - arxiv:2606.19348
-    - license:mit
-    - eval-results
-    - endpoints_compatible
-    - 8-bit
-    - fp8
-    - deploy:sagemaker
-    - region:us
-  score: 5672
-- id: huggingface-space-enzostvs/deepsite
-  title: enzostvs/deepsite
-  summary: docker, region:us
-  details: Space · docker, region:us
-  url: https://huggingface.co/spaces/enzostvs/deepsite
-  source: huggingface
-  tags:
-    - docker
-    - region:us
-  score: 16550
-- id: huggingface-space-open-llm-leaderboard/open_llm_leaderboard
-  title: open-llm-leaderboard/open_llm_leaderboard
-  summary: docker, leaderboard, modality:text
-  details: >-
-    Space · docker, leaderboard, modality:text, submission:automatic, test:public, language:english,
-    eval:code, eval:math, region:us
-  url: https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard
-  source: huggingface
-  tags:
-    - docker
-    - leaderboard
-    - modality:text
-    - submission:automatic
-    - test:public
-    - language:english
-    - eval:code
-    - eval:math
-    - region:us
-    - llm
-  score: 14179
-- id: huggingface-space-jbilcke-hf/ai-comic-factory
-  title: jbilcke-hf/ai-comic-factory
-  summary: docker, region:us
-  details: Space · docker, region:us
-  url: https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory
-  source: huggingface
-  tags:
-    - docker
-    - region:us
-  score: 11363
-- id: huggingface-space-Kwai-Kolors/Kolors-Virtual-Try-On
-  title: Kwai-Kolors/Kolors-Virtual-Try-On
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/Kwai-Kolors/Kolors-Virtual-Try-On
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 10242
-- id: huggingface-space-black-forest-labs/FLUX.1-dev
-  title: black-forest-labs/FLUX.1-dev
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/black-forest-labs/FLUX.1-dev
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 9595
-- id: huggingface-space-mteb/leaderboard
-  title: mteb/leaderboard
-  summary: docker, leaderboard, region:us
-  details: Space · docker, leaderboard, region:us
-  url: https://huggingface.co/spaces/mteb/leaderboard
-  source: huggingface
-  tags:
-    - docker
-    - leaderboard
-    - region:us
-  score: 7830
-- id: huggingface-space-dalle-mini/dalle-mini
-  title: dalle-mini/dalle-mini
-  summary: static, region:us
-  details: Space · static, region:us
-  url: https://huggingface.co/spaces/dalle-mini/dalle-mini
-  source: huggingface
-  tags:
-    - static
-    - region:us
-  score: 5761
-- id: huggingface-space-AP123/IllusionDiffusion
-  title: AP123/IllusionDiffusion
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/AP123/IllusionDiffusion
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 5461
-- id: huggingface-space-black-forest-labs/FLUX.1-schnell
-  title: black-forest-labs/FLUX.1-schnell
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/black-forest-labs/FLUX.1-schnell
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 5186
-- id: huggingface-space-facebook/MusicGen
-  title: facebook/MusicGen
-  summary: gradio, music generation, language models
-  details: Space · gradio, music generation, language models, LLMs, region:us
-  url: https://huggingface.co/spaces/facebook/MusicGen
-  source: huggingface
-  tags:
-    - gradio
-    - music generation
-    - language models
-    - LLMs
-    - region:us
-    - llm
-  score: 5128
-- id: huggingface-space-lmarena-ai/arena-leaderboard
-  title: lmarena-ai/arena-leaderboard
-  summary: static, leaderboard, region:us
-  details: Space · static, leaderboard, region:us
-  url: https://huggingface.co/spaces/lmarena-ai/arena-leaderboard
-  source: huggingface
-  tags:
-    - static
-    - leaderboard
-    - region:us
-  score: 5061
-- id: huggingface-space-microsoft/TRELLIS
-  title: microsoft/TRELLIS
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/microsoft/TRELLIS
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 4771
-- id: huggingface-space-KingNish/OpenGPT-4o
-  title: KingNish/OpenGPT-4o
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/KingNish/OpenGPT-4o
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 4302
-- id: huggingface-space-nanotron/ultrascale-playbook
-  title: nanotron/ultrascale-playbook
-  summary: static, region:us
-  details: Space · static, region:us
-  url: https://huggingface.co/spaces/nanotron/ultrascale-playbook
-  source: huggingface
-  tags:
-    - static
-    - region:us
-  score: 4198
-- id: huggingface-space-zerogpu-aoti/wan2-2-fp8da-aoti-faster
-  title: zerogpu-aoti/wan2-2-fp8da-aoti-faster
-  summary: gradio, mcp-server, region:us
-  details: Space · gradio, mcp-server, region:us
-  url: https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster
-  source: huggingface
-  tags:
-    - gradio
-    - mcp-server
-    - region:us
-  score: 4037
-- id: huggingface-space-mrfakename/Z-Image-Turbo
-  title: mrfakename/Z-Image-Turbo
-  summary: gradio, mcp-server, region:us
-  details: Space · gradio, mcp-server, region:us
-  url: https://huggingface.co/spaces/mrfakename/Z-Image-Turbo
-  source: huggingface
-  tags:
-    - gradio
-    - mcp-server
-    - region:us
-  score: 3920
-- id: huggingface-space-KlingTeam/LivePortrait
-  title: KlingTeam/LivePortrait
-  summary: gradio, Multimodal, Motion control
-  details: >-
-    Space · gradio, Multimodal, Motion control, Image-to-Video, Video-to-Video, language models,
-    LLMs, region:us
-  url: https://huggingface.co/spaces/KlingTeam/LivePortrait
-  source: huggingface
-  tags:
-    - gradio
-    - Multimodal
-    - Motion control
-    - Image-to-Video
-    - Video-to-Video
-    - language models
-    - LLMs
-    - region:us
-    - llm
-  score: 3827
-- id: huggingface-space-InstantX/InstantID
-  title: InstantX/InstantID
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/InstantX/InstantID
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 3668
-- id: huggingface-space-hexgrad/Kokoro-TTS
-  title: hexgrad/Kokoro-TTS
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/hexgrad/Kokoro-TTS
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 3609
-- id: huggingface-space-HuggingFaceTB/smol-training-playbook
-  title: HuggingFaceTB/smol-training-playbook
-  summary: docker, research-article-template, research paper
-  details: >-
-    Space · docker, research-article-template, research paper, scientific paper, data visualization,
-    region:us
-  url: https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
-  source: huggingface
-  tags:
-    - docker
-    - research-article-template
-    - research paper
-    - scientific paper
-    - data visualization
-    - region:us
-  score: 3486
-- id: huggingface-space-tencent/Hunyuan3D-2
-  title: tencent/Hunyuan3D-2
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/tencent/Hunyuan3D-2
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 3478
-- id: huggingface-space-r3gm/wan2-2-fp8da-aoti-preview
-  title: r3gm/wan2-2-fp8da-aoti-preview
-  summary: gradio, mcp-server, region:us
-  details: Space · gradio, mcp-server, region:us
-  url: https://huggingface.co/spaces/r3gm/wan2-2-fp8da-aoti-preview
-  source: huggingface
-  tags:
-    - gradio
-    - mcp-server
-    - region:us
-  score: 3368
-- id: huggingface-space-akhaliq/anycoder
-  title: akhaliq/anycoder
-  summary: docker, region:us
-  details: Space · docker, region:us
-  url: https://huggingface.co/spaces/akhaliq/anycoder
-  source: huggingface
-  tags:
-    - docker
-    - region:us
-  score: 3329
-- id: huggingface-space-selfit-camera/Omni-Image-Editor
-  title: selfit-camera/Omni-Image-Editor
-  summary: gradio, region:us
-  details: Space · gradio, region:us
-  url: https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor
-  source: huggingface
-  tags:
-    - gradio
-    - region:us
-  score: 3051
-- id: huggingface-space-not-lain/background-removal
-  title: not-lain/background-removal
-  summary: gradio, mcp-server, region:us
-  details: Space · gradio, mcp-server, region:us
-  url: https://huggingface.co/spaces/not-lain/background-removal
-  source: huggingface
-  tags:
-    - gradio
-    - mcp-server
-    - region:us
-  score: 3020
-- id: arxiv-2612.29448v1
-  title: 'RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29448v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T18:59:58.000Z'
-- id: arxiv-2612.29395v1
-  title: 'Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29395v1
-  source: arxiv
-  tags:
-    - arxiv
-    - agentic-ai
-  score: 0
-  publishedAt: '2026-12-17T18:51:12.000Z'
-- id: arxiv-2612.29391v1
-  title: Training Thermodynamic Language Models for Code by Semantic Mutational Learning
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29391v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T18:50:48.000Z'
-- id: arxiv-2612.29327v1
-  title: Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29327v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T18:27:25.000Z'
-- id: arxiv-2612.29308v1
-  title: >-
-    Comparing approaches to screening for cognitive impairment during sleep studies in the George B.
-    Moody PhysioNet Challenge 2026
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29308v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T18:15:51.000Z'
-- id: arxiv-2612.29262v1
-  title: Human-in-the-Loop Is Dead A Vision for the Human Role in Software Development
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29262v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T17:55:20.000Z'
-- id: arxiv-2612.29217v1
-  title: Large language models tailor political information to users' stated and inferred beliefs
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29217v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T17:33:11.000Z'
-- id: arxiv-2612.29211v1
-  title: Distribution-Based Synthetic Responses Support Psychometric Item Pretesting
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29211v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T17:28:59.000Z'
-- id: arxiv-2612.29210v1
-  title: >-
-    TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification
-    and Discovery
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29210v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T17:28:45.000Z'
-- id: arxiv-2612.29203v1
-  title: 'Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29203v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T17:26:53.000Z'
-- id: arxiv-2612.29183v1
-  title: 'EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29183v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T17:18:16.000Z'
-- id: arxiv-2612.29148v1
-  title: 'ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29148v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T17:04:41.000Z'
-- id: arxiv-2612.29127v1
-  title: >-
-    Artificial intelligence assistant versus manual search of national and local clinical guidelines
-    by doctors (Clinical Arena): randomised crossover study
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29127v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T16:51:58.000Z'
-- id: arxiv-2612.29125v1
-  title: 'CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29125v1
-  source: arxiv
-  tags:
-    - arxiv
-    - agentic-ai
-  score: 0
-  publishedAt: '2026-12-17T16:51:08.000Z'
-- id: arxiv-2612.29121v1
-  title: 'Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29121v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T16:48:43.000Z'
-- id: arxiv-2612.29100v1
-  title: Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29100v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T16:39:46.000Z'
-- id: arxiv-2612.29082v1
-  title: Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29082v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T16:33:14.000Z'
-- id: arxiv-2612.29081v1
-  title: >-
-    From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and
-    Selection for LLM Agents
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29081v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T16:29:48.000Z'
-- id: arxiv-2612.29076v1
-  title: >-
-    Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection
-    Detection
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29076v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T16:27:36.000Z'
-- id: arxiv-2612.29021v1
-  title: 'When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.29021v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T16:03:49.000Z'
-- id: arxiv-2612.28960v1
-  title: >-
-    Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity News Articles
-    with LLM-Extracted Named Entities
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.28960v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T15:44:08.000Z'
-- id: arxiv-2612.28958v1
-  title: 'When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.28958v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-17T15:43:42.000Z'
-- id: arxiv-2612.28948v1
-  title: >-
-    Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over
-    Multi-Session Counseling
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.28948v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T15:38:24.000Z'
-- id: arxiv-2612.28946v1
-  title: Hallucination Detection in Diffusion Language Models via Sparse Token Informativeness
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.28946v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T15:36:47.000Z'
-- id: arxiv-2612.28895v1
-  title: 'Plan Globally, Act Locally: Adaptive Segment Forecasting for Long-Horizon Human Mobility'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.28895v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-17T15:15:40.000Z'
-- id: hackernews-50892330
-  title: 'Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)'
-  summary: >-
-    rsim is built to help you test changes to AI agents by isolating the effect of a particular
-    change in the context window of your LLM calls and then verifying + regression testing it
-    against replayed t
-  details: >-
-    rsim is built to help you test changes to AI agents by isolating the effect of a particular
-    change in the context window of your LLM calls and then verifying + regression testing it
-    against replayed traces from production. It can also sit between your agent and the LLM provider
-    as a MITM proxy to grab traces from your dev server. It&#x27;s framework-agnostic and open
-    source.<p>It helps you balance statistical significance vs cost, and has lots of little
-    optimizations to avoid doing expensive LLM work when possible, while maximizing KV cache hit
-    rate when you do hit the real model, and making it easy to replay 1000s of scenarios very
-    rapidly (the only bottleneck should be the model provider).<p>It&#x27;s the core of our
-    simulation engine at [Runtype](<a href="https:&#x2F;&#x2F;www.runtype.com&#x2F;"
-    rel="nofollow">https:&#x2F;&#x2F;www.runtype.com&#x2F;</a>), and we&#x27;ve found it incredibly
-    helpful for common scenarios that teams who have agents in production often face:<p>- Changing
-    models
-
-    - Adding new constraints or conditions to system prompts (including new features&#x2F;new
-    responsibilities for an agent)
-
-    - Decomposing prompts into skills
-
-    - Re-designing tool schemas (w&#x2F; mock or real tools) or changing tool descriptions to
-    improve the performance of agents<p>rsim is generally a lot faster and cheaper than a
-    traditional eval suite, and it&#x27;s meant to provide a tight development loop for the change
-    you&#x27;re trying to make <i>right now</i>. It&#x27;s a good primitive for composing into a
-    larger eval or simulatione engine, and also useful for hillclimbing together with coding
-    agents.<p>Under the hood it&#x27;s Rust + sqlite + OTLP gen_ai spec + statistics. When we trace
-    agents at Runtype we extend the gen_ai spec to be even richer so we can faithfully re-create
-    context windows even many turns deep.<p>Lots of examples here: <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;runtypelabs&#x2F;rsim&#x2F;tree&#x2F;main&#x2F;examples"
-    rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;runtypelabs&#x2F;rsim&#x2F;tree&#x2F;main&#x2F;examples</a><p>Interested
-    in feedback from people facing these problems!
-  url: https://github.com/runtypelabs/rsim
-  source: hackernews
-  tags:
-    - author_bookernath
-    - story_50892330
-    - show_hn
-    - agentic-ai
-    - llm
-  score: 6
-  publishedAt: '2026-12-14T16:26:53Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Perplexity and Intelligence
   summary: >-
@@ -7153,40 +7068,6 @@
     - openai
   score: 0
   publishedAt: '2026-07-23T00:00:00.000Z'
-- id: hackernews-49011806
-  title: 'Show HN: Millwright – Rust-based, self-hosted LLM router'
-  summary: >-
-    Hey HN,<p>With the news of OpenRouter possibly being acquired and proliferation of hosted LLM
-    routers (i.e. Ramp Router, Vercel’s AI Gateway), I saw the need for a self hosted solution
-    focused on cost
-  details: >-
-    Hey HN,<p>With the news of OpenRouter possibly being acquired and proliferation of hosted LLM
-    routers (i.e. Ramp Router, Vercel’s AI Gateway), I saw the need for a self hosted solution
-    focused on cost savings, transparency, and performance. So, I built an open sourced router with
-    a simple CLI interface that can easily sit between coding agents and GenAI workloads.<p>For the
-    curious and lazy, at the moment, Millwright has the tools for,<p>- Providers: OpenAI-compatible
-    APIs, Anthropic, Amazon Bedrock<p>- Routing: policy-controlled model roles (cheap, mid,
-    frontier), cheapest healthy route selection<p>- Protocols: OpenAI Chat Completions, Anthropic
-    Messages, text and tool translation<p>- Cache Affinity: role-scoped session lanes without
-    serializing concurrent agent traffic<p>- Spend Tracking: per-team costs, cache usage,
-    model&#x2F;provider mix, request traces<p>- Cost Analysis: measured usage and modeled candidate
-    economics (HTML, Markdown, JSON)<p>- Reliability: bounded failover, circuit breakers, timeouts,
-    concurrency limits<p>- Setup: interactive provider, model, and pricing configuration without
-    storing provider secrets<p>- Deployment: one Rust binary, Docker, SQLite or PostgreSQL<p>Full
-    disclosure: parts of the codebase were built with AI coding agents. All feedback is welcome, I’d
-    especially value feedback on the routing policy, provider coverage, and anything that would
-    block you from self-hosting it. Feel free to open feature&#x2F;request and&#x2F;or contribute as
-    well.
-  url: https://github.com/Northwood-Systems/millwright
-  source: hackernews
-  tags:
-    - author_AndrewLiu96
-    - story_49011806
-    - show_hn
-    - llm
-    - genai
-  score: 10
-  publishedAt: '2026-07-22T19:03:50Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Building AI infrastructure with the Effingham County community
   summary: >-
@@ -16736,81 +16617,6 @@
     - openai
   score: 0
   publishedAt: '2025-04-29T18:00:00.000Z'
-- id: hackernews-43812336
-  title: 'Show HN: Mirror AI – LLM agent that takes action, not just chat'
-  summary: >-
-    Hi HN,<p>TL;DR  Mirror AI is a cross-platform desktop <i>action oriented LLM</i>.  
-
-    Instead of just replying with text, it can run terminal commands, move files, hit APIs, send
-    email&#x2F;messages, sc
-  details: >-
-    Hi HN,<p>TL;DR  Mirror AI is a cross-platform desktop <i>action oriented LLM</i>.  
-
-    Instead of just replying with text, it can run terminal commands, move files, hit APIs, send
-    email&#x2F;messages, schedule calendar events, query databases etc. - and chain those steps in
-    one request.<p>Why I built it  
-
-    Chatbots are great for answers but stop at the “OK, now go do it” moment.  
-
-    I was copy-pasting between ChatGPT and my shell&#x2F;IDE&#x2F;Gmail far too often, so on red-eye
-    flights I hacked a bridge that lets an LLM execute tasks under a permission layer. Friends asked
-    for it, feature-creep happened, and here we are.<p>What it can do today  
-
-    - Files &amp; Shell – read&#x2F;write&#x2F;rename&#x2F;compress&#x2F;execute files, run shell
-    commands  
-
-    - Productivity – draft + send Gmail, create Google Calendar events, read&#x2F;write Notion, post
-    to Slack&#x2F;Discord&#x2F;WhatsApp (via Beeper)  
-
-    - Dev&#x2F;Ops – query Postgres&#x2F;Mongo, interact with GitHub, call AWS, curl any REST
-    endpoint  
-
-    - Search&#x2F;GenAI – web search (Perplexity), summarise PDFs, generate images&#x2F;video, keep
-    long-term memory
-
-    - Extensible via MCP (Modular Command Protocol) to add your own skills
-
-    - And a lot more<p>Example prompt after you have added a few integrations
-    (copy-paste):<p><pre><code>  Search Reddit for discussion on LangChain streaming, summarise it,
-    email me the summary, and block 30 min in Calendar tomorrow.
-      
-      OR
-
-      Investigate my AWS account and tell me how to easily save money. Also check my MongoDB and make some proposition to optimize it.
-
-    </code></pre>
-
-    How it works  
-
-    - Desktop app (macOS, Windows, Linux) written in TS  
-
-    - No SaaS backend: everything runs locally; outbound calls only hit the model provider you
-    configure (OpenAI, Claude, local Ollama, etc.)  
-
-    - Safety: every risky actions require approval from the user<p>Status &amp; roadmap  
-
-    - Free alpha download: <a href="https:&#x2F;&#x2F;themirrorai.com"
-    rel="nofollow">https:&#x2F;&#x2F;themirrorai.com</a>  (bring your own API keys)  
-
-    - Planning to open-source core in the coming months after tidying up if there is enough interest
-
-    - Up next: improved working memory, event-driven triggers for autonomous responses, and expanded
-    integrations.<p>Ask  
-
-    Kick the tires, try weird edge-cases, look for security holes, and tell me what hurts or what
-    you wish it did. I will be in the thread checking the comments.<p>Thanks!  
-
-    Sat
-  url: https://themirrorai.com
-  source: hackernews
-  tags:
-    - author_sat13
-    - story_43812336
-    - show_hn
-    - llm
-    - genai
-  score: 5
-  publishedAt: '2025-04-27T14:47:49Z'
 - id: hackernews-43782869
   title: 'Show HN: High-performance GenAI engine now open source'
   summary: >-
@@ -18497,118 +18303,6 @@
     - openai
   score: 0
   publishedAt: '2024-11-19T07:00:00.000Z'
-- id: hackernews-42174829
-  title: 'Show HN: FastGraphRAG – Better RAG using good old PageRank'
-  summary: >-
-    Hey there HN! We’re Antonio, Luca, and Yuhang, and we’re excited to introduce Fast GraphRAG, an
-    open-source RAG approach that leverages knowledge graphs and the 25 years old PageRank for
-    better inform
-  details: >-
-    Hey there HN! We’re Antonio, Luca, and Yuhang, and we’re excited to introduce Fast GraphRAG, an
-    open-source RAG approach that leverages knowledge graphs and the 25 years old PageRank for
-    better information retrieval and reasoning.<p>Building a good RAG pipeline these days takes a
-    lot of manual optimizations. Most engineers intuitively start from naive RAG: throw everything
-    in a vector database and hope that semantic search is powerful enough. This can work for use
-    cases where accuracy isn’t too important and hallucinations are tolerable, but it doesn’t work
-    for more difficult queries that involve multi-hop reasoning or more advanced domain
-    understanding. Also, it’s impossible to debug it.<p>To address these limitations, many engineers
-    find themselves adding extra layers like agent-based preprocessing, custom embeddings, reranking
-    mechanisms, and hybrid search strategies. Much like the early days of machine learning when we
-    manually crafted feature vectors to squeeze out marginal gains, building an effective RAG system
-    often becomes an exercise in crafting engineering “hacks.”<p>Earlier this year, Microsoft seeded
-    the idea of using Knowledge Graphs for RAG and published GraphRAG - i.e. RAG with Knowledge
-    Graphs. We believe that there is an incredible potential in this idea, but existing
-    implementations are naive in the way they create and explore the graph. That’s why we developed
-    Fast GraphRAG with a new algorithmic approach using good old PageRank.<p>There are two main
-    challenges when building a reliable RAG system:<p>(1) Data Noise: Real-world data is often
-    messy. Customer support tickets, chat logs, and other conversational data can include a lot of
-    irrelevant information. If you push noisy data into a vector database, you’re likely to get
-    noisy results.<p>(2) Domain Specialization: For complex use cases, a RAG system must understand
-    the domain-specific context. This requires creating representations that capture not just the
-    words but the deeper relationships and structures within the data.<p>Our solution builds on
-    these insights by incorporating knowledge graphs into the RAG pipeline. Knowledge graphs store
-    entities and their relationships, and can help structure data in a way that enables more
-    accurate and context-aware information retrieval. 12 years ago Google announced the knowledge
-    graph we all know about [1]. It was a pioneering move. Now we have LLMs, meaning that people can
-    finally do RAG on their own data with tools that can be as powerful as Google’s original
-    idea.<p>Before we built this, Antonio was at Amazon, while Luca and Yuhang were finishing their
-    PhDs at Oxford. We had been thinking about this problem for years and we always loved the
-    parallel between pagerank and the human memory [2]. We believe that searching for memories is
-    incredibly similar to searching the web.<p>Here’s how it works:<p>- Entity and Relationship
-    Extraction: Fast GraphRAG uses LLMs to extract entities and their relationships from your data
-    and stores them in a graph format [3].<p>- Query Processing: When you make a query, Fast
-    GraphRAG starts by finding the most relevant entities using vector search, then runs a
-    personalized PageRank algorithm to determine the most important “memories” or pieces of
-    information related to the query [4].<p>- Incremental Updates: Unlike other graph-based RAG
-    systems, Fast GraphRAG natively supports incremental data insertions. This means you can
-    continuously add new data without reprocessing the entire graph.<p>- Faster: These design
-    choices make our algorithm faster and more affordable to run than other graph-based RAG systems
-    because we eliminate the need for communities and clustering.<p>Suppose you’re analyzing a book
-    and want to focus on character interactions, locations, and significant events:<p><pre><code> 
-    from fast_graphrag import GraphRAG
-      
-      DOMAIN = &quot;Analyze this story and identify the characters. Focus on how they interact with each other, the locations they explore, and their relationships.&quot;
-      
-      EXAMPLE_QUERIES = [
-          &quot;What is the significance of Christmas Eve in A Christmas Carol?&quot;,
-          &quot;How does the setting of Victorian London contribute to the story&#x27;s themes?&quot;,
-          &quot;Describe the chain of events that leads to Scrooge&#x27;s transformation.&quot;,
-          &quot;How does Dickens use the different spirits (Past, Present, and Future) to guide Scrooge?&quot;,
-          &quot;Why does Dickens choose to divide the story into \&quot;staves\&quot; rather than chapters?&quot;
-      ]
-      
-      ENTITY_TYPES = [&quot;Character&quot;, &quot;Animal&quot;, &quot;Place&quot;, &quot;Object&quot;, &quot;Activity&quot;, &quot;Event&quot;]
-      
-      grag = GraphRAG(
-          working_dir=&quot;.&#x2F;book_example&quot;,
-          domain=DOMAIN,
-          example_queries=&quot;\n&quot;.join(EXAMPLE_QUERIES),
-          entity_types=ENTITY_TYPES
-      )
-      
-      with open(&quot;.&#x2F;book.txt&quot;) as f:
-          grag.insert(f.read())
-      
-      print(grag.query(&quot;Who is Scrooge?&quot;).response)
-    </code></pre>
-
-    This code creates a domain-specific knowledge graph based on your data, example queries, and
-    specified entity types. Then you can query it in plain English while it automatically handles
-    all the data fetching, entity extractions, co-reference resolutions, memory elections, etc. When
-    you add new data, locking and checkpointing is handled for you as well.<p>This is the kind of
-    infrastructure that GenAI apps need to handle large-scale real-world data. Our goal is to give
-    you this infrastructure so that you can focus on what’s important: building great apps for your
-    users without having to care about manually engineering a retrieval pipeline. In the managed
-    service, we also have a suite of UI tools for you to explore and debug your knowledge
-    graph.<p>We have a free hosted solution with up to 100 monthly requests. When you’re ready to
-    grow, we have paid plans that scale with you. And of course you can self host our open-source
-    engine.<p>Give us a spin today at <a
-    href="https:&#x2F;&#x2F;circlemind.co">https:&#x2F;&#x2F;circlemind.co</a> and see our code at
-    <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;circlemind-ai&#x2F;fast-graphrag">https:&#x2F;&#x2F;github.com&#x2F;circlemind-ai&#x2F;fast-graphrag</a><p>We’d
-    love feedback :)<p>[1] <a
-    href="https:&#x2F;&#x2F;blog.google&#x2F;products&#x2F;search&#x2F;introducing-knowledge-graph-things-not&#x2F;"
-    rel="nofollow">https:&#x2F;&#x2F;blog.google&#x2F;products&#x2F;search&#x2F;introducing-knowledge-gr...</a><p>[2]
-    Griffiths, T. L., Steyvers, M., &amp; Firl, A. (2007). Google and the Mind: Predicting Fluency
-    with PageRank. Psychological Science, 18(12), 1069–1076. <a
-    href="http:&#x2F;&#x2F;www.jstor.org&#x2F;stable&#x2F;40064705"
-    rel="nofollow">http:&#x2F;&#x2F;www.jstor.org&#x2F;stable&#x2F;40064705</a><p>[3] Similarly to
-    Microsoft’s GraphRAG: <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;microsoft&#x2F;graphrag">https:&#x2F;&#x2F;github.com&#x2F;microsoft&#x2F;graphrag</a><p>[4]
-    Similarly to OSU’s HippoRAG: <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;OSU-NLP-Group&#x2F;HippoRAG">https:&#x2F;&#x2F;github.com&#x2F;OSU-NLP-Group&#x2F;HippoRAG</a><p><a
-    href="https:&#x2F;&#x2F;vhs.charm.sh&#x2F;vhs-4fCicgsbsc7UX0pemOcsMp.gif"
-    rel="nofollow">https:&#x2F;&#x2F;vhs.charm.sh&#x2F;vhs-4fCicgsbsc7UX0pemOcsMp.gif</a>
-  url: https://github.com/circlemind-ai/fast-graphrag
-  source: hackernews
-  tags:
-    - author_liukidar
-    - story_42174829
-    - show_hn
-    - llm
-    - genai
-  score: 457
-  publishedAt: '2024-11-18T17:43:13Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI en France
   summary: Our first office in continental Europe
@@ -19636,57 +19330,6 @@
     - openai
   score: 0
   publishedAt: '2024-07-18T00:00:00.000Z'
-- id: hackernews-40985609
-  title: 'Launch HN: Traceloop (YC W23) – Detecting LLM Hallucinations with OpenTelemetry'
-  summary: >-
-    Hey everyone, we are Nir and Gal from Traceloop (<a
-    href="https:&#x2F;&#x2F;www.traceloop.com">https:&#x2F;&#x2F;www.traceloop.com</a>). We help
-    teams understand when their LLM apps are failing or hal
-  details: >-
-    Hey everyone, we are Nir and Gal from Traceloop (<a
-    href="https:&#x2F;&#x2F;www.traceloop.com">https:&#x2F;&#x2F;www.traceloop.com</a>). We help
-    teams understand when their LLM apps are failing or hallucinating at scale. See a demo: <a
-    href="https:&#x2F;&#x2F;www.traceloop.com&#x2F;video">https:&#x2F;&#x2F;www.traceloop.com&#x2F;video</a>
-    or try it yourself at <a
-    href="https:&#x2F;&#x2F;www.traceloop.com&#x2F;docs&#x2F;demo">https:&#x2F;&#x2F;www.traceloop.com&#x2F;docs&#x2F;demo</a>.<p>When
-    moving your LLM app to production, significant scale makes it harder for engineers and data
-    scientists alike to understand when their LLM is hallucinating or returning malformed responses.
-    When you get to millions of calls to OpenAI a month, methods like “LLM as a judge” can’t work at
-    a reasonable cost or latency. So, what most people we talked to usually do is sample some
-    generations by hand, maybe for some specific important customers, and manually look for errors
-    or hallucinations.<p>Traceloop is a monitoring platform that detects when your LLM app fails.
-    Under the hood, we built real-time versions of known metrics like faithfulness, relevancy,
-    redundancy, and many others. These are loosely based on some well-known NLP metrics that work
-    well for LLM-generated texts. We correlate them with changes we detect in your system - like
-    updates to prompts or to the model you’re using - to detect regressions automatically.<p>Here
-    are some cool examples we’ve seen with our customers -<p>1. Applying our QA relevancy metric to
-    an entity extraction task, we managed to discover issues where the model was not extracting the
-    right entities (like an address instead of a person’s name); or returning random answers like
-    “I’m here! What can I help you with today?”.<p>2. Our soft-faithfulness metric was able to
-    detect cases in summarization tasks where a model was completely making up stuff that never
-    appeared in the original text.<p>One of the challenges we faced was figuring out how to collect
-    the data that we need from our customers&#x27; LLM apps. That’s where OpenTelemetry came in
-    handy. We built OpenLLMetry (<a
-    href="https:&#x2F;&#x2F;github.com&#x2F;traceloop&#x2F;openllmetry">https:&#x2F;&#x2F;github.com&#x2F;traceloop&#x2F;openllmetry</a>),
-    and announced it here almost a year ago. It standardized the use of OpenTelemetry to observe LLM
-    apps. We realized that the concepts of traces, spans, metrics, and logs that were standardized
-    with OpenTelemetry can easily extend to gen AI. We partnered with 20+ observability platforms to
-    make sure that OpenLLMetry becomes the standard for GenAI observability and that the data that
-    we collect can be sent to other platforms as well.<p>We plan to extend the metrics we provide to
-    support agents that use tools, vision models, and other amazing developments in our fast-paced
-    industry.<p>We invite you to give Traceloop a spin and are eager for your feedback! How do you
-    track and debug hallucinations? How much has that been an issue for you? What types of
-    hallucinations have you encountered?
-  url: https://news.ycombinator.com/item?id=40985609
-  source: hackernews
-  tags:
-    - author_GalKlm
-    - story_40985609
-    - launch_hn
-    - llm
-    - genai
-  score: 101
-  publishedAt: '2024-07-17T13:19:03Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Prover-Verifier Games improve legibility of language model outputs
   summary: >-
