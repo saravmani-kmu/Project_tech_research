@@ -1,272 +1,277 @@
-- id: arxiv-2612.31328v1
-  title: 'SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions'
+- id: arxiv-2612.35519v1
+  title: 'OmegaLoop: Towards Scalable Deep Looping in Language Models'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.31328v1
+  url: http://arxiv.org/abs/2612.35519v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-18T18:47:47.000Z'
-- id: arxiv-2612.31244v1
-  title: 'LARVAE: Lightweight Aligned Residual Variational Autoencoders'
+  publishedAt: '2026-12-21T18:59:27.000Z'
+- id: arxiv-2612.35516v1
+  title: Agentic Nanoindentation
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.31244v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T18:05:12.000Z'
-- id: arxiv-2612.31206v1
-  title: 'LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31206v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-18T17:39:25.000Z'
-- id: arxiv-2612.31170v1
-  title: Easy Scaling with Batched Transformers
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31170v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T17:12:45.000Z'
-- id: arxiv-2612.31168v1
-  title: 'AI Negotiators on eBay: Market Data versus General Intelligence'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31168v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T17:11:48.000Z'
-- id: arxiv-2612.31152v1
-  title: 'Villanova-2B: European Open Multilingual and Multimodal Language Models'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31152v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T17:01:01.000Z'
-- id: arxiv-2612.31139v1
-  title: 'PolyClone: Probe-Anchored Multi-Domain Model Extraction'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31139v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T16:48:57.000Z'
-- id: arxiv-2612.31127v1
-  title: 'CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31127v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T16:44:57.000Z'
-- id: arxiv-2612.31105v1
-  title: Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31105v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-18T16:31:53.000Z'
-- id: arxiv-2612.31103v1
-  title: Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31103v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T16:31:32.000Z'
-- id: arxiv-2612.31102v1
-  title: 'Pore-scale agent: an agentic framework for autonomous digital-rock simulation'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31102v1
+  url: http://arxiv.org/abs/2612.35516v1
   source: arxiv
   tags:
     - arxiv
     - agentic-ai
   score: 0
-  publishedAt: '2026-12-18T16:31:32.000Z'
-- id: arxiv-2612.31094v1
-  title: Small fine-tuned language models can be used to infer hidden personal information from people
+  publishedAt: '2026-12-21T18:59:20.000Z'
+- id: arxiv-2612.35509v1
+  title: Signals and Limits of Black-Box Text Watermark Detection
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.31094v1
+  url: http://arxiv.org/abs/2612.35509v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-18T16:26:37.000Z'
-- id: arxiv-2612.31081v1
-  title: >-
-    Governed Generation Compared Against High-Quality Instructional Materials: An Expert Test of
-    Grade 6 Mathematics Lessons
+  publishedAt: '2026-12-21T18:58:36.000Z'
+- id: arxiv-2612.35501v1
+  title: 'Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.31081v1
+  url: http://arxiv.org/abs/2612.35501v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-18T16:21:08.000Z'
-- id: arxiv-2612.31031v1
-  title: Language Model Adaptation for the French Defense Domain
+  publishedAt: '2026-12-21T18:56:08.000Z'
+- id: arxiv-2612.35488v1
+  title: LLM Agents Can Beat Commercial EDA Tool from Scratch
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.31031v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T15:57:44.000Z'
-- id: arxiv-2612.31030v1
-  title: >-
-    Syxplain: A language-model agent system for interpretable equation discovery with symbolic
-    regression
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31030v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T15:57:22.000Z'
-- id: arxiv-2612.31018v1
-  title: 'Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.31018v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-18T15:52:48.000Z'
-- id: arxiv-2612.30995v1
-  title: 'Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.30995v1
+  url: http://arxiv.org/abs/2612.35488v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-18T15:41:49.000Z'
-- id: arxiv-2612.30989v1
-  title: 'MedCOBE: Diagnosing LLMs'' Collaboration Failures before Clinical Deployment'
+  publishedAt: '2026-12-21T18:53:11.000Z'
+- id: arxiv-2612.35473v1
+  title: 'Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.30989v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-18T15:38:25.000Z'
-- id: arxiv-2612.30988v1
-  title: >-
-    LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial
-    Information
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.30988v1
+  url: http://arxiv.org/abs/2612.35473v1
   source: arxiv
   tags:
     - arxiv
     - agentic-ai
     - llm
   score: 0
-  publishedAt: '2026-12-18T15:37:46.000Z'
-- id: arxiv-2612.30986v1
-  title: Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents
+  publishedAt: '2026-12-21T18:49:04.000Z'
+- id: arxiv-2612.35459v1
+  title: 'The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.30986v1
+  url: http://arxiv.org/abs/2612.35459v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-18T15:36:38.000Z'
-- id: arxiv-2612.30924v1
-  title: >-
-    Language Differences in Large Language Model Responses to Personality Assessment using
-    Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a
-    Situational Judgement Test (SJT) to measure personality
+  publishedAt: '2026-12-21T18:45:44.000Z'
+- id: arxiv-2612.35425v1
+  title: Local heights on non-split Cartan modular curves
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.30924v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-18T15:04:12.000Z'
-- id: arxiv-2612.30917v1
-  title: 'Beyond AI for Software Engineering: When Agent Skills Leave the Codebase'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.30917v1
+  url: http://arxiv.org/abs/2612.35425v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-18T15:01:37.000Z'
-- id: arxiv-2612.30909v1
-  title: 'SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation'
+  publishedAt: '2026-12-21T18:30:50.000Z'
+- id: arxiv-2612.35346v1
+  title: 'Agentic AI in System Identification: An Extensive Benchmark Study'
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.30909v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-18T14:58:05.000Z'
-- id: arxiv-2612.30902v1
-  title: >-
-    Can large language models assess how well behaviour change techniques are delivered?
-    Proof-of-concept study of exercise coaching transcripts
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.30902v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-18T14:53:38.000Z'
-- id: arxiv-2612.30897v1
-  title: 'SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.30897v1
+  url: http://arxiv.org/abs/2612.35346v1
   source: arxiv
   tags:
     - arxiv
     - agentic-ai
   score: 0
-  publishedAt: '2026-12-18T14:51:34.000Z'
+  publishedAt: '2026-12-21T17:55:06.000Z'
+- id: arxiv-2612.35336v1
+  title: 'Meaning Changes: Creating French Corpora of Discourse Connectives and Relations across Genres'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35336v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T17:50:14.000Z'
+- id: arxiv-2612.35333v1
+  title: >-
+    Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a
+    Thunderstorm-Nowcasting Experiment
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35333v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T17:48:29.000Z'
+- id: arxiv-2612.35319v1
+  title: Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35319v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T17:42:47.000Z'
+- id: arxiv-2612.35294v1
+  title: 'Many Model Thinkers: Evaluating LLM Decision-Making using Multiple Points of View'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35294v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T17:29:58.000Z'
+- id: arxiv-2612.35288v1
+  title: >-
+    Rationalizing Large Language Model Bargaining Behavior via the Geometry of
+    Equilibrium-Compatible Preferences
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35288v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T17:27:35.000Z'
+- id: arxiv-2612.35283v1
+  title: 'xAct_bench: Testing AI for theoretical cosmology and gravitational wave physics'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35283v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T17:24:46.000Z'
+- id: arxiv-2612.35267v1
+  title: 'Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35267v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T17:20:44.000Z'
+- id: arxiv-2612.35246v1
+  title: 'NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35246v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T17:15:12.000Z'
+- id: arxiv-2612.35204v1
+  title: HoloAgent-1 Technical Report
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35204v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T16:55:55.000Z'
+- id: arxiv-2612.35202v1
+  title: >-
+    Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental
+    Health Screening
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35202v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T16:54:33.000Z'
+- id: arxiv-2612.35199v1
+  title: >-
+    When Accuracy Misleads: Distribution Sensitivity and Metric Reliability in Training-Free Fact
+    Verification
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35199v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T16:53:43.000Z'
+- id: arxiv-2612.35160v1
+  title: 'SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35160v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T16:35:26.000Z'
+- id: arxiv-2612.35158v1
+  title: >-
+    A Compound Framework Combining Rule-Based Scoring, Machine Learning, and Large Language Models
+    for Privilege Document Detection in E-Discovery
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35158v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T16:34:58.000Z'
+- id: arxiv-2612.35151v1
+  title: Contrastive Self-Distillation from User Feedback
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35151v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-21T16:33:39.000Z'
+- id: arxiv-2612.35142v1
+  title: >-
+    When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and
+    Evaluative Reporting in Multi-Agent Incident Forensics
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35142v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-21T16:29:59.000Z'
+- id: arxiv-2612.35133v1
+  title: >-
+    Comparing Prompting Strategies for User-Defined Multi-Issue Classification of Legal Documents
+    with Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.35133v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-21T16:26:11.000Z'
