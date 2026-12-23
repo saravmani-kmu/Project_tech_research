@@ -1,0 +1,281 @@
+- id: arxiv-2612.37656v1
+  title: Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37656v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T18:24:47.000Z'
+- id: arxiv-2612.37651v1
+  title: 'PurpAgent: Integrating Security Reasoning into Coding Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37651v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T18:21:19.000Z'
+- id: arxiv-2612.37647v1
+  title: 'About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37647v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T18:20:12.000Z'
+- id: arxiv-2612.37607v1
+  title: 'AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37607v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-22T18:01:23.000Z'
+- id: arxiv-2612.37605v1
+  title: >-
+    Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with
+    Statistical Guarantees
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37605v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T18:00:21.000Z'
+- id: arxiv-2612.37604v1
+  title: 'Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37604v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-22T18:00:12.000Z'
+- id: arxiv-2612.37570v1
+  title: Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37570v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-22T17:42:52.000Z'
+- id: arxiv-2612.37520v1
+  title: A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37520v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-22T17:20:34.000Z'
+- id: arxiv-2612.37492v1
+  title: >-
+    HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial
+    Knowledge Question Answering
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37492v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-22T17:08:36.000Z'
+- id: arxiv-2612.37485v1
+  title: Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37485v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T17:01:57.000Z'
+- id: arxiv-2612.37445v1
+  title: Learning Bundle Auctions for KV-Cache Trading Across Handovers in Vehicular Edge LLM Services
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37445v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T16:43:14.000Z'
+- id: arxiv-2612.37424v1
+  title: 'Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37424v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T16:31:21.000Z'
+- id: arxiv-2612.37414v1
+  title: >-
+    From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power
+    Side-Channel Leakage
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37414v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-22T16:25:46.000Z'
+- id: arxiv-2612.37392v1
+  title: Correlation structures in English through the lens of large language models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37392v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T16:18:14.000Z'
+- id: arxiv-2612.37377v1
+  title: Experience-Guided Behavior Adaptation for Large Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37377v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T16:13:41.000Z'
+- id: arxiv-2612.37338v1
+  title: 'LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37338v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T15:49:19.000Z'
+- id: arxiv-2612.37335v1
+  title: >-
+    Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic
+    Design
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37335v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T15:48:24.000Z'
+- id: arxiv-2612.37322v1
+  title: Recursive Label-Driven Retrieval for Multi-Hop Question Answering
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37322v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T15:40:14.000Z'
+- id: arxiv-2612.37295v1
+  title: 'LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37295v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T15:31:12.000Z'
+- id: arxiv-2612.37236v1
+  title: Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37236v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T15:05:02.000Z'
+- id: arxiv-2612.37232v1
+  title: 'StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37232v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T15:01:18.000Z'
+- id: arxiv-2612.37225v1
+  title: Agentic Robotic Ultrasound with an LLM Coding Agent
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37225v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T14:58:20.000Z'
+- id: arxiv-2612.37218v1
+  title: >-
+    Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary
+    Grounding Mechanism
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37218v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-22T14:54:35.000Z'
+- id: arxiv-2612.37194v1
+  title: 'HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37194v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T14:41:12.000Z'
+- id: arxiv-2612.37185v1
+  title: >-
+    Guardrails against herding and oscillation of large language model home energy agents in IoT
+    demand response
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.37185v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-22T14:38:35.000Z'
