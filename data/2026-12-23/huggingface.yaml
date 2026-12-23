@@ -20,7 +20,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 21635
+  score: 21619
 - id: huggingface-model-Lightricks/LTX-2.5
   title: Lightricks/LTX-2.5
   summary: image-to-video
@@ -62,7 +62,7 @@
     - arxiv:2601.03233
     - license:other
     - region:us
-  score: 16924
+  score: 16969
 - id: huggingface-model-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: text-to-image
@@ -82,7 +82,7 @@
     - endpoints_compatible
     - diffusers:FluxPipeline
     - region:us
-  score: 16358
+  score: 16356
 - id: huggingface-model-deepseek-ai/DeepSeek-R1
   title: deepseek-ai/DeepSeek-R1
   summary: text-generation
@@ -107,7 +107,7 @@
     - fp8
     - deploy:sagemaker
     - region:us
-  score: 13744
+  score: 13741
 - id: huggingface-model-moonshotai/Kimi-K3
   title: moonshotai/Kimi-K3
   summary: image-text-to-text
@@ -131,7 +131,7 @@
     - 8-bit
     - deploy:sagemaker
     - region:us
-  score: 11915
+  score: 11908
 - id: huggingface-model-Qwen/Qwen4-35B-A3B
   title: Qwen/Qwen4-35B-A3B
   summary: image-text-to-text
@@ -151,7 +151,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 11392
+  score: 11458
 - id: huggingface-model-facebook/sam3
   title: facebook/sam3
   summary: mask-generation
@@ -172,7 +172,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 9348
+  score: 9372
 - id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
   title: meta-llama/Llama-3.1-8B-Instruct
   summary: text-generation
@@ -211,7 +211,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 8503
+  score: 8504
 - id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
   title: stabilityai/stable-diffusion-xl-base-1.0
   summary: text-to-image
@@ -236,7 +236,7 @@
     - diffusers:StableDiffusionXLPipeline
     - deploy:sagemaker
     - region:us
-  score: 8490
+  score: 8489
 - id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
   title: meta-llama/Meta-Llama-3-8B-Instruct
   summary: text-generation
@@ -263,7 +263,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 7930
+  score: 7959
 - id: huggingface-model-MiniMaxAI/MiniMax-H3
   title: MiniMaxAI/MiniMax-H3
   summary: image-text-to-video
@@ -300,7 +300,7 @@
     - nl
     - license:other
     - region:us
-  score: 7660
+  score: 7636
 - id: huggingface-model-hexgrad/Kokoro-82M
   title: hexgrad/Kokoro-82M
   summary: text-to-speech
@@ -320,7 +320,7 @@
     - doi:10.57967/hf/4329
     - license:apache-2.0
     - region:us
-  score: 7587
+  score: 7586
 - id: huggingface-model-Qwen/Qwen3.8-Flash-Next
   title: Qwen/Qwen3.8-Flash-Next
   summary: image-text-to-text
@@ -339,7 +339,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 7550
+  score: 7544
 - id: huggingface-model-black-forest-labs/FLUX.1-schnell
   title: black-forest-labs/FLUX.1-schnell
   summary: text-to-image
@@ -360,7 +360,7 @@
     - diffusers:FluxPipeline
     - deploy:sagemaker
     - region:us
-  score: 7198
+  score: 7196
 - id: huggingface-model-CompVis/stable-diffusion-v1-4
   title: CompVis/stable-diffusion-v1-4
   summary: text-to-image
@@ -412,7 +412,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6776
+  score: 6775
 - id: huggingface-model-openai/whisper-large-v3
   title: openai/whisper-large-v3
   summary: automatic-speech-recognition
@@ -540,7 +540,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6583
+  score: 6582
 - id: huggingface-model-pyannote/speaker-diarization-community-1
   title: pyannote/speaker-diarization-community-1
   summary: automatic-speech-recognition
@@ -570,7 +570,7 @@
     - arxiv:2110.07058
     - license:cc-by-4.0
     - region:us
-  score: 6329
+  score: 6357
 - id: huggingface-model-pyannote/speaker-diarization-3.1
   title: pyannote/speaker-diarization-3.1
   summary: automatic-speech-recognition
@@ -599,7 +599,7 @@
     - license:mit
     - endpoints_compatible
     - region:us
-  score: 6264
+  score: 6267
 - id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
   title: unsloth/Qwen3.8-27B-GGUF
   summary: gguf, qwen3_5, unsloth
@@ -621,7 +621,7 @@
     - region:us
     - imatrix
     - conversational
-  score: 6256
+  score: 6251
 - id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
   title: deepseek-ai/DeepSeek-V4.1-Flash-1017
   summary: image-text-to-text
@@ -647,7 +647,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 6113
+  score: 6106
 - id: huggingface-model-sentence-transformers/all-MiniLM-L6-v2
   title: sentence-transformers/all-MiniLM-L6-v2
   summary: sentence-similarity
@@ -715,7 +715,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 5973
+  score: 5969
 - id: huggingface-model-convaiinnovations/laya
   title: convaiinnovations/laya
   summary: text-classification
@@ -745,7 +745,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 5929
+  score: 5926
 - id: huggingface-model-abenzerps/Qwen-Image-2.1-Turbo-Quantized
   title: abenzerps/Qwen-Image-2.1-Turbo-Quantized
   summary: text-to-image
@@ -769,7 +769,7 @@
     - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
     - license:other
     - region:us
-  score: 5740
+  score: 5733
 - id: huggingface-model-deepseek-ai/DeepSeek-V4-Pro
   title: deepseek-ai/DeepSeek-V4-Pro
   summary: text-generation
@@ -791,7 +791,7 @@
     - fp8
     - deploy:sagemaker
     - region:us
-  score: 5680
+  score: 5672
 - id: huggingface-space-enzostvs/deepsite
   title: enzostvs/deepsite
   summary: docker, region:us
@@ -801,7 +801,7 @@
   tags:
     - docker
     - region:us
-  score: 16551
+  score: 16549
 - id: huggingface-space-open-llm-leaderboard/open_llm_leaderboard
   title: open-llm-leaderboard/open_llm_leaderboard
   summary: docker, leaderboard, modality:text
@@ -821,7 +821,7 @@
     - eval:math
     - region:us
     - llm
-  score: 14181
+  score: 14178
 - id: huggingface-space-jbilcke-hf/ai-comic-factory
   title: jbilcke-hf/ai-comic-factory
   summary: docker, region:us
@@ -831,7 +831,7 @@
   tags:
     - docker
     - region:us
-  score: 11366
+  score: 11364
 - id: huggingface-space-Kwai-Kolors/Kolors-Virtual-Try-On
   title: Kwai-Kolors/Kolors-Virtual-Try-On
   summary: gradio, region:us
@@ -841,7 +841,7 @@
   tags:
     - gradio
     - region:us
-  score: 10243
+  score: 10241
 - id: huggingface-space-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: gradio, region:us
@@ -851,7 +851,7 @@
   tags:
     - gradio
     - region:us
-  score: 9595
+  score: 9594
 - id: huggingface-space-mteb/leaderboard
   title: mteb/leaderboard
   summary: docker, leaderboard, region:us
@@ -862,7 +862,7 @@
     - docker
     - leaderboard
     - region:us
-  score: 7831
+  score: 7825
 - id: huggingface-space-dalle-mini/dalle-mini
   title: dalle-mini/dalle-mini
   summary: static, region:us
@@ -892,7 +892,7 @@
   tags:
     - gradio
     - region:us
-  score: 5187
+  score: 5186
 - id: huggingface-space-facebook/MusicGen
   title: facebook/MusicGen
   summary: gradio, music generation, language models
@@ -906,7 +906,7 @@
     - LLMs
     - region:us
     - llm
-  score: 5128
+  score: 5126
 - id: huggingface-space-lmarena-ai/arena-leaderboard
   title: lmarena-ai/arena-leaderboard
   summary: static, leaderboard, region:us
@@ -917,7 +917,7 @@
     - static
     - leaderboard
     - region:us
-  score: 5063
+  score: 5062
 - id: huggingface-space-microsoft/TRELLIS
   title: microsoft/TRELLIS
   summary: gradio, region:us
@@ -927,7 +927,7 @@
   tags:
     - gradio
     - region:us
-  score: 4771
+  score: 4770
 - id: huggingface-space-KingNish/OpenGPT-4o
   title: KingNish/OpenGPT-4o
   summary: gradio, region:us
@@ -958,7 +958,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 4065
+  score: 4058
 - id: huggingface-space-mrfakename/Z-Image-Turbo
   title: mrfakename/Z-Image-Turbo
   summary: gradio, mcp-server, region:us
@@ -969,7 +969,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3925
+  score: 3921
 - id: huggingface-space-KlingTeam/LivePortrait
   title: KlingTeam/LivePortrait
   summary: gradio, Multimodal, Motion control
@@ -988,7 +988,7 @@
     - LLMs
     - region:us
     - llm
-  score: 3825
+  score: 3824
 - id: huggingface-space-InstantX/InstantID
   title: InstantX/InstantID
   summary: gradio, region:us
@@ -998,7 +998,7 @@
   tags:
     - gradio
     - region:us
-  score: 3668
+  score: 3667
 - id: huggingface-space-hexgrad/Kokoro-TTS
   title: hexgrad/Kokoro-TTS
   summary: gradio, region:us
@@ -1024,7 +1024,7 @@
     - scientific paper
     - data visualization
     - region:us
-  score: 3556
+  score: 3557
 - id: huggingface-space-tencent/Hunyuan3D-2
   title: tencent/Hunyuan3D-2
   summary: gradio, region:us
@@ -1034,7 +1034,7 @@
   tags:
     - gradio
     - region:us
-  score: 3482
+  score: 3481
 - id: huggingface-space-r3gm/wan2-2-fp8da-aoti-preview
   title: r3gm/wan2-2-fp8da-aoti-preview
   summary: gradio, mcp-server, region:us
@@ -1045,7 +1045,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3369
+  score: 3364
 - id: huggingface-space-akhaliq/anycoder
   title: akhaliq/anycoder
   summary: docker, region:us
@@ -1055,7 +1055,7 @@
   tags:
     - docker
     - region:us
-  score: 3329
+  score: 3325
 - id: huggingface-space-selfit-camera/Omni-Image-Editor
   title: selfit-camera/Omni-Image-Editor
   summary: gradio, region:us
@@ -1065,7 +1065,7 @@
   tags:
     - gradio
     - region:us
-  score: 3063
+  score: 3055
 - id: huggingface-space-not-lain/background-removal
   title: not-lain/background-removal
   summary: gradio, mcp-server, region:us
