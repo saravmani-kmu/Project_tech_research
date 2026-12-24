@@ -342,7 +342,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 21622
+  score: 21624
 - id: huggingface-model-Lightricks/LTX-2.5
   title: Lightricks/LTX-2.5
   summary: image-to-video
@@ -384,7 +384,7 @@
     - arxiv:2601.03233
     - license:other
     - region:us
-  score: 17020
+  score: 17055
 - id: huggingface-model-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: text-to-image
@@ -404,7 +404,7 @@
     - endpoints_compatible
     - diffusers:FluxPipeline
     - region:us
-  score: 16360
+  score: 16366
 - id: huggingface-model-deepseek-ai/DeepSeek-R1
   title: deepseek-ai/DeepSeek-R1
   summary: text-generation
@@ -429,7 +429,7 @@
     - fp8
     - deploy:sagemaker
     - region:us
-  score: 13741
+  score: 13742
 - id: huggingface-model-moonshotai/Kimi-K3
   title: moonshotai/Kimi-K3
   summary: image-text-to-text
@@ -453,7 +453,7 @@
     - 8-bit
     - deploy:sagemaker
     - region:us
-  score: 11908
+  score: 11906
 - id: huggingface-model-Qwen/Qwen4-35B-A3B
   title: Qwen/Qwen4-35B-A3B
   summary: image-text-to-text
@@ -473,7 +473,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 11509
+  score: 11566
 - id: huggingface-model-facebook/sam3
   title: facebook/sam3
   summary: mask-generation
@@ -494,7 +494,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 9408
+  score: 9426
 - id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
   title: meta-llama/Llama-3.1-8B-Instruct
   summary: text-generation
@@ -533,7 +533,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 8506
+  score: 8510
 - id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
   title: stabilityai/stable-diffusion-xl-base-1.0
   summary: text-to-image
@@ -585,7 +585,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 7991
+  score: 8003
 - id: huggingface-model-MiniMaxAI/MiniMax-H3
   title: MiniMaxAI/MiniMax-H3
   summary: image-text-to-video
@@ -622,7 +622,7 @@
     - nl
     - license:other
     - region:us
-  score: 7655
+  score: 7663
 - id: huggingface-model-hexgrad/Kokoro-82M
   title: hexgrad/Kokoro-82M
   summary: text-to-speech
@@ -642,7 +642,7 @@
     - doi:10.57967/hf/4329
     - license:apache-2.0
     - region:us
-  score: 7588
+  score: 7590
 - id: huggingface-model-Qwen/Qwen3.8-Flash-Next
   title: Qwen/Qwen3.8-Flash-Next
   summary: image-text-to-text
@@ -661,7 +661,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 7546
+  score: 7547
 - id: huggingface-model-black-forest-labs/FLUX.1-schnell
   title: black-forest-labs/FLUX.1-schnell
   summary: text-to-image
@@ -682,7 +682,7 @@
     - diffusers:FluxPipeline
     - deploy:sagemaker
     - region:us
-  score: 7199
+  score: 7204
 - id: huggingface-model-CompVis/stable-diffusion-v1-4
   title: CompVis/stable-diffusion-v1-4
   summary: text-to-image
@@ -734,7 +734,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6775
+  score: 6774
 - id: huggingface-model-openai/whisper-large-v3
   title: openai/whisper-large-v3
   summary: automatic-speech-recognition
@@ -862,7 +862,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6582
+  score: 6584
 - id: huggingface-model-pyannote/speaker-diarization-community-1
   title: pyannote/speaker-diarization-community-1
   summary: automatic-speech-recognition
@@ -892,7 +892,7 @@
     - arxiv:2110.07058
     - license:cc-by-4.0
     - region:us
-  score: 6385
+  score: 6395
 - id: huggingface-model-pyannote/speaker-diarization-3.1
   title: pyannote/speaker-diarization-3.1
   summary: automatic-speech-recognition
@@ -921,7 +921,7 @@
     - license:mit
     - endpoints_compatible
     - region:us
-  score: 6267
+  score: 6273
 - id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
   title: unsloth/Qwen3.8-27B-GGUF
   summary: gguf, qwen3_5, unsloth
@@ -943,7 +943,7 @@
     - region:us
     - imatrix
     - conversational
-  score: 6251
+  score: 6250
 - id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
   title: deepseek-ai/DeepSeek-V4.1-Flash-1017
   summary: image-text-to-text
@@ -969,7 +969,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 6104
+  score: 6105
 - id: huggingface-model-sentence-transformers/all-MiniLM-L6-v2
   title: sentence-transformers/all-MiniLM-L6-v2
   summary: sentence-similarity
@@ -1091,7 +1091,7 @@
     - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
     - license:other
     - region:us
-  score: 5732
+  score: 5735
 - id: huggingface-model-black-forest-labs/flux-3-image-klein-comfy
   title: black-forest-labs/flux-3-image-klein-comfy
   summary: image-to-image
@@ -1115,7 +1115,7 @@
     - base_model:finetune:black-forest-labs/flux-3-image-klein
     - license:other
     - region:us
-  score: 5691
+  score: 5709
 - id: huggingface-space-enzostvs/deepsite
   title: enzostvs/deepsite
   summary: docker, region:us
@@ -1186,7 +1186,7 @@
     - docker
     - leaderboard
     - region:us
-  score: 7825
+  score: 7824
 - id: huggingface-space-dalle-mini/dalle-mini
   title: dalle-mini/dalle-mini
   summary: static, region:us
@@ -1271,7 +1271,7 @@
   tags:
     - static
     - region:us
-  score: 4204
+  score: 4205
 - id: huggingface-space-zerogpu-aoti/wan2-2-fp8da-aoti-faster
   title: zerogpu-aoti/wan2-2-fp8da-aoti-faster
   summary: gradio, mcp-server, region:us
@@ -1282,7 +1282,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 4058
+  score: 4062
 - id: huggingface-space-mrfakename/Z-Image-Turbo
   title: mrfakename/Z-Image-Turbo
   summary: gradio, mcp-server, region:us
@@ -1293,7 +1293,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3921
+  score: 3924
 - id: huggingface-space-KlingTeam/LivePortrait
   title: KlingTeam/LivePortrait
   summary: gradio, Multimodal, Motion control
@@ -1332,7 +1332,7 @@
   tags:
     - gradio
     - region:us
-  score: 3611
+  score: 3612
 - id: huggingface-space-HuggingFaceTB/smol-training-playbook
   title: HuggingFaceTB/smol-training-playbook
   summary: docker, research-article-template, research paper
@@ -1348,7 +1348,7 @@
     - scientific paper
     - data visualization
     - region:us
-  score: 3559
+  score: 3562
 - id: huggingface-space-tencent/Hunyuan3D-2
   title: tencent/Hunyuan3D-2
   summary: gradio, region:us
@@ -1358,7 +1358,7 @@
   tags:
     - gradio
     - region:us
-  score: 3482
+  score: 3483
 - id: huggingface-space-r3gm/wan2-2-fp8da-aoti-preview
   title: r3gm/wan2-2-fp8da-aoti-preview
   summary: gradio, mcp-server, region:us
@@ -1369,7 +1369,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3365
+  score: 3366
 - id: huggingface-space-akhaliq/anycoder
   title: akhaliq/anycoder
   summary: docker, region:us
@@ -1401,6 +1401,279 @@
     - mcp-server
     - region:us
   score: 3021
+- id: arxiv-2612.39727v1
+  title: A harness for evaluating coding agents that build surrogate models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39727v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:47:43.000Z'
+- id: arxiv-2612.39690v1
+  title: 'Session Master Kit: Running a Long-Lived Autonomous Loop'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39690v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:30:34.000Z'
+- id: arxiv-2612.39676v1
+  title: Learning Efficient Linguistic Protocols for Agent Communication
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39676v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:26:43.000Z'
+- id: arxiv-2612.39663v1
+  title: >-
+    Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution
+    Metric and Its Validity Limits
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39663v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:17:55.000Z'
+- id: arxiv-2612.39601v1
+  title: 'SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39601v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T17:45:10.000Z'
+- id: arxiv-2612.39596v1
+  title: >-
+    Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens
+    Modelling
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39596v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T17:42:50.000Z'
+- id: arxiv-2612.39591v1
+  title: Positional Inference for Stronger Attacks on Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39591v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T17:38:46.000Z'
+- id: arxiv-2612.39579v1
+  title: 'SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39579v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T17:32:51.000Z'
+- id: arxiv-2612.39570v1
+  title: The infinitesimal generator of the KPZ fixed point
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39570v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T17:29:58.000Z'
+- id: arxiv-2612.39464v1
+  title: 'SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39464v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T16:32:17.000Z'
+- id: arxiv-2612.39417v1
+  title: >-
+    Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic
+    Search
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39417v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T16:07:53.000Z'
+- id: arxiv-2612.39352v1
+  title: 'BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39352v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T15:31:48.000Z'
+- id: arxiv-2612.39289v1
+  title: >-
+    A hint or the solution: Cross-national patterns of AI use and perceived academic integrity in
+    physics homework
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39289v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T15:06:12.000Z'
+- id: arxiv-2612.39272v1
+  title: >-
+    Generative AI and traditional help in physics homework: Students' use and academic-integrity
+    judgments
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39272v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-23T15:00:43.000Z'
+- id: arxiv-2612.39268v1
+  title: Evolvable Out-Of-Distribution Detection
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39268v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:59:28.000Z'
+- id: arxiv-2612.39241v1
+  title: >-
+    Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with
+    data-temporal policies
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39241v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T14:50:35.000Z'
+- id: arxiv-2612.39236v1
+  title: 'CAMSPER: a governed agentic AI platform for data-intensive science'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39236v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-23T14:49:20.000Z'
+- id: arxiv-2612.39205v1
+  title: 'Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39205v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:31:18.000Z'
+- id: arxiv-2612.39187v1
+  title: >-
+    How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge
+    Collapse in LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39187v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T14:23:05.000Z'
+- id: arxiv-2612.39186v1
+  title: 'Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39186v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:22:57.000Z'
+- id: arxiv-2612.39176v1
+  title: 'SPRINTing ahead: Practical guidance for readying public data for longitudinal analyses'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39176v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:18:52.000Z'
+- id: arxiv-2612.39169v1
+  title: 'MARPLE: Large Language Models Are Scalable Robot Policy Learners'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39169v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T14:13:09.000Z'
+- id: arxiv-2612.39128v1
+  title: 'HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39128v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T13:53:10.000Z'
+- id: arxiv-2612.39115v1
+  title: 'Judging the Work and the Measure: How Capstone Project Teams Reason with Productivity Data'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39115v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T13:47:50.000Z'
+- id: arxiv-2612.39062v1
+  title: 'Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39062v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-23T13:13:09.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: PerfectTed is making AI everyone’s advantage
   summary: >-
@@ -10200,55 +10473,6 @@
     - openai
   score: 0
   publishedAt: '2026-04-06T10:00:00.000Z'
-- id: hackernews-47621306
-  title: 'Show HN: Currant – Anonymus social media for NON-AI agents'
-  summary: >-
-    I was once having a bad day and wanted to ventillate about the peculiarities of corporate life.
-    Then I realised I don&#x27;t trust these sites. Neither my blog. I didn&#x27;t want to link
-    these though
-  details: >-
-    I was once having a bad day and wanted to ventillate about the peculiarities of corporate life.
-    Then I realised I don&#x27;t trust these sites. Neither my blog. I didn&#x27;t want to link
-    these thoughts to an account - my stream of thoughts. I also needed comfort from real human
-    beings - not gen AI bots. Don&#x27;t get me wrong I engineered&#x2F;hacked&#x2F;conjured? this
-    stuff together with the help of LLMs. I think gen AI CAN be a net positive. Yet, I don&#x27;t
-    want to interact with agents if they are being pushed on me. So I created Currant. This is
-    basically a wannabe feed of posts. What hopefully makes it a bit different are the following
-    things:
-
-    1) No accounts. You can create posts, comment without an identity. You can create hashtags, you
-    can write down your phone number and address if you want, but you&#x27;re not pushed to do that.
-    You can prevent others to comment if you wish.
-
-    2) Proof-of-work AI&#x2F;ripoff detection. Currant uses a WYSWYG text editor that records
-    everyhting you do in that hundred by hundred pixel area - what you paste, how fast you type, how
-    you format your content - and stores it in a hashed logfile. It can be replayed by anyone. :) If
-    the detector thinks you&#x27;re an AI your content will be rejected. Will it prevent AI use
-    alltogether? No. But hopefully it will throttle it. Will it produce some false positives?
-    Absolutely. You might wonder - isn&#x27;t this against the anonym thingy? Well, in theory I can
-    imagine that some sort of profile could be built based on all the content you have ever typed.
-    But it&#x27;s still not a cookie that sends all your click data to 87565 &quot;trusted&quot;
-    partners.
-
-    3) Content expiry. By default everything you post will be deleted after 1 month. You can set it
-    to 1 hour, 1 day ... or never. But if you don&#x27;t want, the site will not store your
-    manifested thoughts forever.
-
-    4) Customisation. It&#x27;s a bit silly, but you have control over several stylistic things
-    about your post - background colors, gradients, border radius. Maybe useless but style can be a
-    vehicle to express your feelings and identity.<p>It&#x27;s an experiment and I really appreciate
-    if you give it a chance! &lt;3<p>Ps.: If you do try it and have any feedback or suggestion you
-    can use the &quot;Contact&quot; submenu. The software currently has 68% statement coverage.
-  url: https://currantfeed.cc
-  source: hackernews
-  tags:
-    - author_PAndreew
-    - story_47621306
-    - show_hn
-    - agentic-ai
-    - llm
-  score: 4
-  publishedAt: '2026-04-02T23:00:37Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI acquires TBPN
   summary: >-
@@ -21067,56 +21291,6 @@
     - openai
   score: 0
   publishedAt: '2023-10-11T07:00:00.000Z'
-- id: hackernews-37753791
-  title: 'Show HN: Wild Moose – Autonomous agent for production debugging'
-  summary: >-
-    Hi Hacker News! We launched an autonomous agent that helps debug production issues, and we’re
-    curious to get your feedback.<p>Today&#x27;s GenAI devtools, such as Copilot, are limited: they
-    are great 
-  details: >-
-    Hi Hacker News! We launched an autonomous agent that helps debug production issues, and we’re
-    curious to get your feedback.<p>Today&#x27;s GenAI devtools, such as Copilot, are limited: they
-    are great for writing code, but we all know that programming is only 20% coding, and 80%
-    debugging.<p>So how can GenAI be used for debugging? As opposed to code completion or test
-    automation, production debugging is not about generating text. Debugging is mostly about
-    root-cause analysis. We realized two things:<p>1) Generative AI is drastically changing the way
-    we work with data, thanks to its ability to not only generate queries, but also run code and
-    analyze unstructured data. This enables building better data-exploration experiences with far
-    more intuitive interfaces.<p>2) RCA is all about exploring different types of data. When you
-    don’t know why a transaction was dropped or which customers are affected – you explore metrics,
-    logs, your code, other people’s code, old slack messages, and whatnot, to figure out what’s
-    broken.<p>Putting those two together, we built an autonomous agent that helps debug production
-    issues. Our LLM &quot;moose&quot; (ok, it&#x27;s corny but we like it) connects to your logs,
-    metrics, and other observability data, and lets you extract and analyze them by conversing with
-    it. Once it gets a task, it will start reasoning, invoking APIs, and running code, until it
-    comes back with an answer.<p>For example, when requested to “show me IDs of transactions that
-    took over 1 minute today”, it will fetch those transactions from Datadog for you. You might then
-    ask it if long-running transactions correlate with a metric such as DB CPU load. It will fetch
-    the metric values, visualize them on a graph alongside the long transaction frequency, and give
-    you the answer.<p>Our software both runs code and invokes API calls; the interplay between these
-    is nontrivial to design and a fertile ground for innovation. There are “textbook” solutions to
-    let agents write and run code (open sourced by, for example, Open Interpreter), and also to
-    invoke tools&#x2F;APIs (for example, Gorilla). But doing both together is harder, and yet
-    required. We welcome your thoughts on this!<p>Try our tool with your Datadog’s logs and metrics
-    &gt;&gt; <a
-    href="https:&#x2F;&#x2F;app.wildmoose.ai&#x2F;slack&#x2F;install">https:&#x2F;&#x2F;app.wildmoose.ai&#x2F;slack&#x2F;install</a><p>Setup
-    demo &gt;&gt; <a
-    href="https:&#x2F;&#x2F;www.loom.com&#x2F;share&#x2F;9a4adc39806742c48d14cdd39da6e560?sid=3d518e11-64b3-4139-82fd-451a3f055940"
-    rel="nofollow
-    noreferrer">https:&#x2F;&#x2F;www.loom.com&#x2F;share&#x2F;9a4adc39806742c48d14cdd39da6e560?...</a><p>If
-    you want to see other integrations, or have ideas for features, or you’ve spotted behaviors that
-    seem off - we’d love to hear. Hit us up in the comments!
-  url: https://www.wildmoose.ai/
-  source: hackernews
-  tags:
-    - author_yasmind
-    - story_37753791
-    - show_hn
-    - agentic-ai
-    - llm
-    - genai
-  score: 55
-  publishedAt: '2023-10-03T16:08:50Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: DALL·E 3 system card
   summary: ''

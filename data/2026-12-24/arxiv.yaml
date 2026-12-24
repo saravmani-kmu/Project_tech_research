@@ -1,0 +1,273 @@
+- id: arxiv-2612.39727v1
+  title: A harness for evaluating coding agents that build surrogate models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39727v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:47:43.000Z'
+- id: arxiv-2612.39690v1
+  title: 'Session Master Kit: Running a Long-Lived Autonomous Loop'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39690v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:30:34.000Z'
+- id: arxiv-2612.39676v1
+  title: Learning Efficient Linguistic Protocols for Agent Communication
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39676v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:26:43.000Z'
+- id: arxiv-2612.39663v1
+  title: >-
+    Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution
+    Metric and Its Validity Limits
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39663v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T18:17:55.000Z'
+- id: arxiv-2612.39601v1
+  title: 'SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39601v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T17:45:10.000Z'
+- id: arxiv-2612.39596v1
+  title: >-
+    Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens
+    Modelling
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39596v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T17:42:50.000Z'
+- id: arxiv-2612.39591v1
+  title: Positional Inference for Stronger Attacks on Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39591v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T17:38:46.000Z'
+- id: arxiv-2612.39579v1
+  title: 'SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39579v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T17:32:51.000Z'
+- id: arxiv-2612.39570v1
+  title: The infinitesimal generator of the KPZ fixed point
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39570v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T17:29:58.000Z'
+- id: arxiv-2612.39464v1
+  title: 'SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39464v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T16:32:17.000Z'
+- id: arxiv-2612.39417v1
+  title: >-
+    Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic
+    Search
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39417v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T16:07:53.000Z'
+- id: arxiv-2612.39352v1
+  title: 'BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39352v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T15:31:48.000Z'
+- id: arxiv-2612.39289v1
+  title: >-
+    A hint or the solution: Cross-national patterns of AI use and perceived academic integrity in
+    physics homework
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39289v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T15:06:12.000Z'
+- id: arxiv-2612.39272v1
+  title: >-
+    Generative AI and traditional help in physics homework: Students' use and academic-integrity
+    judgments
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39272v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-23T15:00:43.000Z'
+- id: arxiv-2612.39268v1
+  title: Evolvable Out-Of-Distribution Detection
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39268v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:59:28.000Z'
+- id: arxiv-2612.39241v1
+  title: >-
+    Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with
+    data-temporal policies
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39241v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T14:50:35.000Z'
+- id: arxiv-2612.39236v1
+  title: 'CAMSPER: a governed agentic AI platform for data-intensive science'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39236v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-23T14:49:20.000Z'
+- id: arxiv-2612.39205v1
+  title: 'Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39205v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:31:18.000Z'
+- id: arxiv-2612.39187v1
+  title: >-
+    How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge
+    Collapse in LLMs
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39187v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T14:23:05.000Z'
+- id: arxiv-2612.39186v1
+  title: 'Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39186v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:22:57.000Z'
+- id: arxiv-2612.39176v1
+  title: 'SPRINTing ahead: Practical guidance for readying public data for longitudinal analyses'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39176v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T14:18:52.000Z'
+- id: arxiv-2612.39169v1
+  title: 'MARPLE: Large Language Models Are Scalable Robot Policy Learners'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39169v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-23T14:13:09.000Z'
+- id: arxiv-2612.39128v1
+  title: 'HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39128v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T13:53:10.000Z'
+- id: arxiv-2612.39115v1
+  title: 'Judging the Work and the Measure: How Capstone Project Teams Reason with Productivity Data'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39115v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-23T13:47:50.000Z'
+- id: arxiv-2612.39062v1
+  title: 'Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.39062v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-23T13:13:09.000Z'
