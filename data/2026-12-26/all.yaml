@@ -342,7 +342,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 21630
+  score: 21632
 - id: huggingface-model-Lightricks/LTX-2.5
   title: Lightricks/LTX-2.5
   summary: image-to-video
@@ -384,7 +384,7 @@
     - arxiv:2601.03233
     - license:other
     - region:us
-  score: 17326
+  score: 17399
 - id: huggingface-model-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: text-to-image
@@ -404,7 +404,7 @@
     - endpoints_compatible
     - diffusers:FluxPipeline
     - region:us
-  score: 16383
+  score: 16390
 - id: huggingface-model-deepseek-ai/DeepSeek-R1
   title: deepseek-ai/DeepSeek-R1
   summary: text-generation
@@ -429,7 +429,7 @@
     - fp8
     - deploy:sagemaker
     - region:us
-  score: 13740
+  score: 13741
 - id: huggingface-model-moonshotai/Kimi-K3
   title: moonshotai/Kimi-K3
   summary: image-text-to-text
@@ -453,7 +453,7 @@
     - 8-bit
     - deploy:sagemaker
     - region:us
-  score: 11906
+  score: 11910
 - id: huggingface-model-Qwen/Qwen4-35B-A3B
   title: Qwen/Qwen4-35B-A3B
   summary: image-text-to-text
@@ -473,7 +473,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 11769
+  score: 11812
 - id: huggingface-model-facebook/sam3
   title: facebook/sam3
   summary: mask-generation
@@ -494,7 +494,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 9532
+  score: 9557
 - id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
   title: meta-llama/Llama-3.1-8B-Instruct
   summary: text-generation
@@ -533,7 +533,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 8534
+  score: 8540
 - id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
   title: stabilityai/stable-diffusion-xl-base-1.0
   summary: text-to-image
@@ -558,7 +558,7 @@
     - diffusers:StableDiffusionXLPipeline
     - deploy:sagemaker
     - region:us
-  score: 8498
+  score: 8501
 - id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
   title: meta-llama/Meta-Llama-3-8B-Instruct
   summary: text-generation
@@ -585,7 +585,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 8119
+  score: 8151
 - id: huggingface-model-MiniMaxAI/MiniMax-H3
   title: MiniMaxAI/MiniMax-H3
   summary: image-text-to-video
@@ -622,7 +622,7 @@
     - nl
     - license:other
     - region:us
-  score: 7707
+  score: 7713
 - id: huggingface-model-hexgrad/Kokoro-82M
   title: hexgrad/Kokoro-82M
   summary: text-to-speech
@@ -642,7 +642,7 @@
     - doi:10.57967/hf/4329
     - license:apache-2.0
     - region:us
-  score: 7607
+  score: 7614
 - id: huggingface-model-Qwen/Qwen3.8-Flash-Next
   title: Qwen/Qwen3.8-Flash-Next
   summary: image-text-to-text
@@ -661,7 +661,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 7552
+  score: 7551
 - id: huggingface-model-black-forest-labs/FLUX.1-schnell
   title: black-forest-labs/FLUX.1-schnell
   summary: text-to-image
@@ -682,7 +682,7 @@
     - diffusers:FluxPipeline
     - deploy:sagemaker
     - region:us
-  score: 7223
+  score: 7227
 - id: huggingface-model-CompVis/stable-diffusion-v1-4
   title: CompVis/stable-diffusion-v1-4
   summary: text-to-image
@@ -862,7 +862,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6588
+  score: 6590
 - id: huggingface-model-pyannote/speaker-diarization-community-1
   title: pyannote/speaker-diarization-community-1
   summary: automatic-speech-recognition
@@ -892,7 +892,7 @@
     - arxiv:2110.07058
     - license:cc-by-4.0
     - region:us
-  score: 6458
+  score: 6473
 - id: huggingface-model-pyannote/speaker-diarization-3.1
   title: pyannote/speaker-diarization-3.1
   summary: automatic-speech-recognition
@@ -921,7 +921,7 @@
     - license:mit
     - endpoints_compatible
     - region:us
-  score: 6298
+  score: 6304
 - id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
   title: unsloth/Qwen3.8-27B-GGUF
   summary: gguf, qwen3_5, unsloth
@@ -943,7 +943,7 @@
     - region:us
     - imatrix
     - conversational
-  score: 6251
+  score: 6253
 - id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
   title: deepseek-ai/DeepSeek-V4.1-Flash-1017
   summary: image-text-to-text
@@ -969,7 +969,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 6104
+  score: 6105
 - id: huggingface-model-sentence-transformers/all-MiniLM-L6-v2
   title: sentence-transformers/all-MiniLM-L6-v2
   summary: sentence-similarity
@@ -1037,7 +1037,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 5979
+  score: 5986
 - id: huggingface-model-convaiinnovations/laya
   title: convaiinnovations/laya
   summary: text-classification
@@ -1067,7 +1067,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 5928
+  score: 5930
 - id: huggingface-model-black-forest-labs/flux-3-image-klein-comfy
   title: black-forest-labs/flux-3-image-klein-comfy
   summary: image-to-image
@@ -1091,7 +1091,7 @@
     - base_model:finetune:black-forest-labs/flux-3-image-klein
     - license:other
     - region:us
-  score: 5875
+  score: 5923
 - id: huggingface-model-abenzerps/Qwen-Image-2.1-Turbo-Quantized
   title: abenzerps/Qwen-Image-2.1-Turbo-Quantized
   summary: text-to-image
@@ -1115,7 +1115,7 @@
     - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
     - license:other
     - region:us
-  score: 5762
+  score: 5765
 - id: huggingface-space-enzostvs/deepsite
   title: enzostvs/deepsite
   summary: docker, region:us
@@ -1125,7 +1125,7 @@
   tags:
     - docker
     - region:us
-  score: 16548
+  score: 16546
 - id: huggingface-space-open-llm-leaderboard/open_llm_leaderboard
   title: open-llm-leaderboard/open_llm_leaderboard
   summary: docker, leaderboard, modality:text
@@ -1145,7 +1145,7 @@
     - eval:math
     - region:us
     - llm
-  score: 14179
+  score: 14178
 - id: huggingface-space-jbilcke-hf/ai-comic-factory
   title: jbilcke-hf/ai-comic-factory
   summary: docker, region:us
@@ -1155,7 +1155,7 @@
   tags:
     - docker
     - region:us
-  score: 11363
+  score: 11366
 - id: huggingface-space-Kwai-Kolors/Kolors-Virtual-Try-On
   title: Kwai-Kolors/Kolors-Virtual-Try-On
   summary: gradio, region:us
@@ -1165,7 +1165,7 @@
   tags:
     - gradio
     - region:us
-  score: 10242
+  score: 10244
 - id: huggingface-space-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: gradio, region:us
@@ -1175,7 +1175,7 @@
   tags:
     - gradio
     - region:us
-  score: 9598
+  score: 9600
 - id: huggingface-space-mteb/leaderboard
   title: mteb/leaderboard
   summary: docker, leaderboard, region:us
@@ -1186,7 +1186,7 @@
     - docker
     - leaderboard
     - region:us
-  score: 7826
+  score: 7824
 - id: huggingface-space-dalle-mini/dalle-mini
   title: dalle-mini/dalle-mini
   summary: static, region:us
@@ -1206,7 +1206,7 @@
   tags:
     - gradio
     - region:us
-  score: 5462
+  score: 5460
 - id: huggingface-space-black-forest-labs/FLUX.1-schnell
   title: black-forest-labs/FLUX.1-schnell
   summary: gradio, region:us
@@ -1230,7 +1230,7 @@
     - LLMs
     - region:us
     - llm
-  score: 5127
+  score: 5128
 - id: huggingface-space-lmarena-ai/arena-leaderboard
   title: lmarena-ai/arena-leaderboard
   summary: static, leaderboard, region:us
@@ -1241,7 +1241,7 @@
     - static
     - leaderboard
     - region:us
-  score: 5065
+  score: 5064
 - id: huggingface-space-microsoft/TRELLIS
   title: microsoft/TRELLIS
   summary: gradio, region:us
@@ -1251,7 +1251,7 @@
   tags:
     - gradio
     - region:us
-  score: 4768
+  score: 4769
 - id: huggingface-space-KingNish/OpenGPT-4o
   title: KingNish/OpenGPT-4o
   summary: gradio, region:us
@@ -1271,7 +1271,7 @@
   tags:
     - static
     - region:us
-  score: 4211
+  score: 4209
 - id: huggingface-space-zerogpu-aoti/wan2-2-fp8da-aoti-faster
   title: zerogpu-aoti/wan2-2-fp8da-aoti-faster
   summary: gradio, mcp-server, region:us
@@ -1282,7 +1282,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 4078
+  score: 4075
 - id: huggingface-space-mrfakename/Z-Image-Turbo
   title: mrfakename/Z-Image-Turbo
   summary: gradio, mcp-server, region:us
@@ -1312,7 +1312,7 @@
     - LLMs
     - region:us
     - llm
-  score: 3827
+  score: 3826
 - id: huggingface-space-InstantX/InstantID
   title: InstantX/InstantID
   summary: gradio, region:us
@@ -1322,7 +1322,7 @@
   tags:
     - gradio
     - region:us
-  score: 3668
+  score: 3669
 - id: huggingface-space-hexgrad/Kokoro-TTS
   title: hexgrad/Kokoro-TTS
   summary: gradio, region:us
@@ -1332,7 +1332,7 @@
   tags:
     - gradio
     - region:us
-  score: 3612
+  score: 3613
 - id: huggingface-space-HuggingFaceTB/smol-training-playbook
   title: HuggingFaceTB/smol-training-playbook
   summary: docker, research-article-template, research paper
@@ -1348,7 +1348,7 @@
     - scientific paper
     - data visualization
     - region:us
-  score: 3582
+  score: 3576
 - id: huggingface-space-tencent/Hunyuan3D-2
   title: tencent/Hunyuan3D-2
   summary: gradio, region:us
@@ -1358,7 +1358,7 @@
   tags:
     - gradio
     - region:us
-  score: 3488
+  score: 3489
 - id: huggingface-space-r3gm/wan2-2-fp8da-aoti-preview
   title: r3gm/wan2-2-fp8da-aoti-preview
   summary: gradio, mcp-server, region:us
@@ -1369,7 +1369,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3370
+  score: 3372
 - id: huggingface-space-akhaliq/anycoder
   title: akhaliq/anycoder
   summary: docker, region:us
@@ -1379,7 +1379,7 @@
   tags:
     - docker
     - region:us
-  score: 3328
+  score: 3326
 - id: huggingface-space-selfit-camera/Omni-Image-Editor
   title: selfit-camera/Omni-Image-Editor
   summary: gradio, region:us
@@ -1389,7 +1389,7 @@
   tags:
     - gradio
     - region:us
-  score: 3057
+  score: 3058
 - id: huggingface-space-not-lain/background-removal
   title: not-lain/background-removal
   summary: gradio, mcp-server, region:us
@@ -1842,52 +1842,6 @@
     - agentic-ai
   score: 0
   publishedAt: '2026-12-14T18:00:00.000Z'
-- id: hackernews-50892330
-  title: 'Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)'
-  summary: >-
-    rsim is built to help you test changes to AI agents by isolating the effect of a particular
-    change in the context window of your LLM calls and then verifying + regression testing it
-    against replayed t
-  details: >-
-    rsim is built to help you test changes to AI agents by isolating the effect of a particular
-    change in the context window of your LLM calls and then verifying + regression testing it
-    against replayed traces from production. It can also sit between your agent and the LLM provider
-    as a MITM proxy to grab traces from your dev server. It&#x27;s framework-agnostic and open
-    source.<p>It helps you balance statistical significance vs cost, and has lots of little
-    optimizations to avoid doing expensive LLM work when possible, while maximizing KV cache hit
-    rate when you do hit the real model, and making it easy to replay 1000s of scenarios very
-    rapidly (the only bottleneck should be the model provider).<p>It&#x27;s the core of our
-    simulation engine at [Runtype](<a href="https:&#x2F;&#x2F;www.runtype.com&#x2F;"
-    rel="nofollow">https:&#x2F;&#x2F;www.runtype.com&#x2F;</a>), and we&#x27;ve found it incredibly
-    helpful for common scenarios that teams who have agents in production often face:<p>- Changing
-    models
-
-    - Adding new constraints or conditions to system prompts (including new features&#x2F;new
-    responsibilities for an agent)
-
-    - Decomposing prompts into skills
-
-    - Re-designing tool schemas (w&#x2F; mock or real tools) or changing tool descriptions to
-    improve the performance of agents<p>rsim is generally a lot faster and cheaper than a
-    traditional eval suite, and it&#x27;s meant to provide a tight development loop for the change
-    you&#x27;re trying to make <i>right now</i>. It&#x27;s a good primitive for composing into a
-    larger eval or simulatione engine, and also useful for hillclimbing together with coding
-    agents.<p>Under the hood it&#x27;s Rust + sqlite + OTLP gen_ai spec + statistics. When we trace
-    agents at Runtype we extend the gen_ai spec to be even richer so we can faithfully re-create
-    context windows even many turns deep.<p>Lots of examples here: <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;runtypelabs&#x2F;rsim&#x2F;tree&#x2F;main&#x2F;examples"
-    rel="nofollow">https:&#x2F;&#x2F;github.com&#x2F;runtypelabs&#x2F;rsim&#x2F;tree&#x2F;main&#x2F;examples</a><p>Interested
-    in feedback from people facing these problems!
-  url: https://github.com/runtypelabs/rsim
-  source: hackernews
-  tags:
-    - author_bookernath
-    - story_50892330
-    - show_hn
-    - agentic-ai
-    - llm
-  score: 6
-  publishedAt: '2026-12-14T16:26:53Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Preserving human understanding in the age of superintelligence
   summary: >-
@@ -7290,40 +7244,6 @@
     - openai
   score: 0
   publishedAt: '2026-07-23T00:00:00.000Z'
-- id: hackernews-49011806
-  title: 'Show HN: Millwright – Rust-based, self-hosted LLM router'
-  summary: >-
-    Hey HN,<p>With the news of OpenRouter possibly being acquired and proliferation of hosted LLM
-    routers (i.e. Ramp Router, Vercel’s AI Gateway), I saw the need for a self hosted solution
-    focused on cost
-  details: >-
-    Hey HN,<p>With the news of OpenRouter possibly being acquired and proliferation of hosted LLM
-    routers (i.e. Ramp Router, Vercel’s AI Gateway), I saw the need for a self hosted solution
-    focused on cost savings, transparency, and performance. So, I built an open sourced router with
-    a simple CLI interface that can easily sit between coding agents and GenAI workloads.<p>For the
-    curious and lazy, at the moment, Millwright has the tools for,<p>- Providers: OpenAI-compatible
-    APIs, Anthropic, Amazon Bedrock<p>- Routing: policy-controlled model roles (cheap, mid,
-    frontier), cheapest healthy route selection<p>- Protocols: OpenAI Chat Completions, Anthropic
-    Messages, text and tool translation<p>- Cache Affinity: role-scoped session lanes without
-    serializing concurrent agent traffic<p>- Spend Tracking: per-team costs, cache usage,
-    model&#x2F;provider mix, request traces<p>- Cost Analysis: measured usage and modeled candidate
-    economics (HTML, Markdown, JSON)<p>- Reliability: bounded failover, circuit breakers, timeouts,
-    concurrency limits<p>- Setup: interactive provider, model, and pricing configuration without
-    storing provider secrets<p>- Deployment: one Rust binary, Docker, SQLite or PostgreSQL<p>Full
-    disclosure: parts of the codebase were built with AI coding agents. All feedback is welcome, I’d
-    especially value feedback on the routing policy, provider coverage, and anything that would
-    block you from self-hosting it. Feel free to open feature&#x2F;request and&#x2F;or contribute as
-    well.
-  url: https://github.com/Northwood-Systems/millwright
-  source: hackernews
-  tags:
-    - author_AndrewLiu96
-    - story_49011806
-    - show_hn
-    - llm
-    - genai
-  score: 10
-  publishedAt: '2026-07-22T19:03:50Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Building AI infrastructure with the Effingham County community
   summary: >-
@@ -16873,81 +16793,6 @@
     - openai
   score: 0
   publishedAt: '2025-04-29T18:00:00.000Z'
-- id: hackernews-43812336
-  title: 'Show HN: Mirror AI – LLM agent that takes action, not just chat'
-  summary: >-
-    Hi HN,<p>TL;DR  Mirror AI is a cross-platform desktop <i>action oriented LLM</i>.  
-
-    Instead of just replying with text, it can run terminal commands, move files, hit APIs, send
-    email&#x2F;messages, sc
-  details: >-
-    Hi HN,<p>TL;DR  Mirror AI is a cross-platform desktop <i>action oriented LLM</i>.  
-
-    Instead of just replying with text, it can run terminal commands, move files, hit APIs, send
-    email&#x2F;messages, schedule calendar events, query databases etc. - and chain those steps in
-    one request.<p>Why I built it  
-
-    Chatbots are great for answers but stop at the “OK, now go do it” moment.  
-
-    I was copy-pasting between ChatGPT and my shell&#x2F;IDE&#x2F;Gmail far too often, so on red-eye
-    flights I hacked a bridge that lets an LLM execute tasks under a permission layer. Friends asked
-    for it, feature-creep happened, and here we are.<p>What it can do today  
-
-    - Files &amp; Shell – read&#x2F;write&#x2F;rename&#x2F;compress&#x2F;execute files, run shell
-    commands  
-
-    - Productivity – draft + send Gmail, create Google Calendar events, read&#x2F;write Notion, post
-    to Slack&#x2F;Discord&#x2F;WhatsApp (via Beeper)  
-
-    - Dev&#x2F;Ops – query Postgres&#x2F;Mongo, interact with GitHub, call AWS, curl any REST
-    endpoint  
-
-    - Search&#x2F;GenAI – web search (Perplexity), summarise PDFs, generate images&#x2F;video, keep
-    long-term memory
-
-    - Extensible via MCP (Modular Command Protocol) to add your own skills
-
-    - And a lot more<p>Example prompt after you have added a few integrations
-    (copy-paste):<p><pre><code>  Search Reddit for discussion on LangChain streaming, summarise it,
-    email me the summary, and block 30 min in Calendar tomorrow.
-      
-      OR
-
-      Investigate my AWS account and tell me how to easily save money. Also check my MongoDB and make some proposition to optimize it.
-
-    </code></pre>
-
-    How it works  
-
-    - Desktop app (macOS, Windows, Linux) written in TS  
-
-    - No SaaS backend: everything runs locally; outbound calls only hit the model provider you
-    configure (OpenAI, Claude, local Ollama, etc.)  
-
-    - Safety: every risky actions require approval from the user<p>Status &amp; roadmap  
-
-    - Free alpha download: <a href="https:&#x2F;&#x2F;themirrorai.com"
-    rel="nofollow">https:&#x2F;&#x2F;themirrorai.com</a>  (bring your own API keys)  
-
-    - Planning to open-source core in the coming months after tidying up if there is enough interest
-
-    - Up next: improved working memory, event-driven triggers for autonomous responses, and expanded
-    integrations.<p>Ask  
-
-    Kick the tires, try weird edge-cases, look for security holes, and tell me what hurts or what
-    you wish it did. I will be in the thread checking the comments.<p>Thanks!  
-
-    Sat
-  url: https://themirrorai.com
-  source: hackernews
-  tags:
-    - author_sat13
-    - story_43812336
-    - show_hn
-    - llm
-    - genai
-  score: 5
-  publishedAt: '2025-04-27T14:47:49Z'
 - id: hackernews-43782869
   title: 'Show HN: High-performance GenAI engine now open source'
   summary: >-
@@ -18634,118 +18479,6 @@
     - openai
   score: 0
   publishedAt: '2024-11-19T07:00:00.000Z'
-- id: hackernews-42174829
-  title: 'Show HN: FastGraphRAG – Better RAG using good old PageRank'
-  summary: >-
-    Hey there HN! We’re Antonio, Luca, and Yuhang, and we’re excited to introduce Fast GraphRAG, an
-    open-source RAG approach that leverages knowledge graphs and the 25 years old PageRank for
-    better inform
-  details: >-
-    Hey there HN! We’re Antonio, Luca, and Yuhang, and we’re excited to introduce Fast GraphRAG, an
-    open-source RAG approach that leverages knowledge graphs and the 25 years old PageRank for
-    better information retrieval and reasoning.<p>Building a good RAG pipeline these days takes a
-    lot of manual optimizations. Most engineers intuitively start from naive RAG: throw everything
-    in a vector database and hope that semantic search is powerful enough. This can work for use
-    cases where accuracy isn’t too important and hallucinations are tolerable, but it doesn’t work
-    for more difficult queries that involve multi-hop reasoning or more advanced domain
-    understanding. Also, it’s impossible to debug it.<p>To address these limitations, many engineers
-    find themselves adding extra layers like agent-based preprocessing, custom embeddings, reranking
-    mechanisms, and hybrid search strategies. Much like the early days of machine learning when we
-    manually crafted feature vectors to squeeze out marginal gains, building an effective RAG system
-    often becomes an exercise in crafting engineering “hacks.”<p>Earlier this year, Microsoft seeded
-    the idea of using Knowledge Graphs for RAG and published GraphRAG - i.e. RAG with Knowledge
-    Graphs. We believe that there is an incredible potential in this idea, but existing
-    implementations are naive in the way they create and explore the graph. That’s why we developed
-    Fast GraphRAG with a new algorithmic approach using good old PageRank.<p>There are two main
-    challenges when building a reliable RAG system:<p>(1) Data Noise: Real-world data is often
-    messy. Customer support tickets, chat logs, and other conversational data can include a lot of
-    irrelevant information. If you push noisy data into a vector database, you’re likely to get
-    noisy results.<p>(2) Domain Specialization: For complex use cases, a RAG system must understand
-    the domain-specific context. This requires creating representations that capture not just the
-    words but the deeper relationships and structures within the data.<p>Our solution builds on
-    these insights by incorporating knowledge graphs into the RAG pipeline. Knowledge graphs store
-    entities and their relationships, and can help structure data in a way that enables more
-    accurate and context-aware information retrieval. 12 years ago Google announced the knowledge
-    graph we all know about [1]. It was a pioneering move. Now we have LLMs, meaning that people can
-    finally do RAG on their own data with tools that can be as powerful as Google’s original
-    idea.<p>Before we built this, Antonio was at Amazon, while Luca and Yuhang were finishing their
-    PhDs at Oxford. We had been thinking about this problem for years and we always loved the
-    parallel between pagerank and the human memory [2]. We believe that searching for memories is
-    incredibly similar to searching the web.<p>Here’s how it works:<p>- Entity and Relationship
-    Extraction: Fast GraphRAG uses LLMs to extract entities and their relationships from your data
-    and stores them in a graph format [3].<p>- Query Processing: When you make a query, Fast
-    GraphRAG starts by finding the most relevant entities using vector search, then runs a
-    personalized PageRank algorithm to determine the most important “memories” or pieces of
-    information related to the query [4].<p>- Incremental Updates: Unlike other graph-based RAG
-    systems, Fast GraphRAG natively supports incremental data insertions. This means you can
-    continuously add new data without reprocessing the entire graph.<p>- Faster: These design
-    choices make our algorithm faster and more affordable to run than other graph-based RAG systems
-    because we eliminate the need for communities and clustering.<p>Suppose you’re analyzing a book
-    and want to focus on character interactions, locations, and significant events:<p><pre><code> 
-    from fast_graphrag import GraphRAG
-      
-      DOMAIN = &quot;Analyze this story and identify the characters. Focus on how they interact with each other, the locations they explore, and their relationships.&quot;
-      
-      EXAMPLE_QUERIES = [
-          &quot;What is the significance of Christmas Eve in A Christmas Carol?&quot;,
-          &quot;How does the setting of Victorian London contribute to the story&#x27;s themes?&quot;,
-          &quot;Describe the chain of events that leads to Scrooge&#x27;s transformation.&quot;,
-          &quot;How does Dickens use the different spirits (Past, Present, and Future) to guide Scrooge?&quot;,
-          &quot;Why does Dickens choose to divide the story into \&quot;staves\&quot; rather than chapters?&quot;
-      ]
-      
-      ENTITY_TYPES = [&quot;Character&quot;, &quot;Animal&quot;, &quot;Place&quot;, &quot;Object&quot;, &quot;Activity&quot;, &quot;Event&quot;]
-      
-      grag = GraphRAG(
-          working_dir=&quot;.&#x2F;book_example&quot;,
-          domain=DOMAIN,
-          example_queries=&quot;\n&quot;.join(EXAMPLE_QUERIES),
-          entity_types=ENTITY_TYPES
-      )
-      
-      with open(&quot;.&#x2F;book.txt&quot;) as f:
-          grag.insert(f.read())
-      
-      print(grag.query(&quot;Who is Scrooge?&quot;).response)
-    </code></pre>
-
-    This code creates a domain-specific knowledge graph based on your data, example queries, and
-    specified entity types. Then you can query it in plain English while it automatically handles
-    all the data fetching, entity extractions, co-reference resolutions, memory elections, etc. When
-    you add new data, locking and checkpointing is handled for you as well.<p>This is the kind of
-    infrastructure that GenAI apps need to handle large-scale real-world data. Our goal is to give
-    you this infrastructure so that you can focus on what’s important: building great apps for your
-    users without having to care about manually engineering a retrieval pipeline. In the managed
-    service, we also have a suite of UI tools for you to explore and debug your knowledge
-    graph.<p>We have a free hosted solution with up to 100 monthly requests. When you’re ready to
-    grow, we have paid plans that scale with you. And of course you can self host our open-source
-    engine.<p>Give us a spin today at <a
-    href="https:&#x2F;&#x2F;circlemind.co">https:&#x2F;&#x2F;circlemind.co</a> and see our code at
-    <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;circlemind-ai&#x2F;fast-graphrag">https:&#x2F;&#x2F;github.com&#x2F;circlemind-ai&#x2F;fast-graphrag</a><p>We’d
-    love feedback :)<p>[1] <a
-    href="https:&#x2F;&#x2F;blog.google&#x2F;products&#x2F;search&#x2F;introducing-knowledge-graph-things-not&#x2F;"
-    rel="nofollow">https:&#x2F;&#x2F;blog.google&#x2F;products&#x2F;search&#x2F;introducing-knowledge-gr...</a><p>[2]
-    Griffiths, T. L., Steyvers, M., &amp; Firl, A. (2007). Google and the Mind: Predicting Fluency
-    with PageRank. Psychological Science, 18(12), 1069–1076. <a
-    href="http:&#x2F;&#x2F;www.jstor.org&#x2F;stable&#x2F;40064705"
-    rel="nofollow">http:&#x2F;&#x2F;www.jstor.org&#x2F;stable&#x2F;40064705</a><p>[3] Similarly to
-    Microsoft’s GraphRAG: <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;microsoft&#x2F;graphrag">https:&#x2F;&#x2F;github.com&#x2F;microsoft&#x2F;graphrag</a><p>[4]
-    Similarly to OSU’s HippoRAG: <a
-    href="https:&#x2F;&#x2F;github.com&#x2F;OSU-NLP-Group&#x2F;HippoRAG">https:&#x2F;&#x2F;github.com&#x2F;OSU-NLP-Group&#x2F;HippoRAG</a><p><a
-    href="https:&#x2F;&#x2F;vhs.charm.sh&#x2F;vhs-4fCicgsbsc7UX0pemOcsMp.gif"
-    rel="nofollow">https:&#x2F;&#x2F;vhs.charm.sh&#x2F;vhs-4fCicgsbsc7UX0pemOcsMp.gif</a>
-  url: https://github.com/circlemind-ai/fast-graphrag
-  source: hackernews
-  tags:
-    - author_liukidar
-    - story_42174829
-    - show_hn
-    - llm
-    - genai
-  score: 457
-  publishedAt: '2024-11-18T17:43:13Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: OpenAI en France
   summary: Our first office in continental Europe
@@ -19773,57 +19506,6 @@
     - openai
   score: 0
   publishedAt: '2024-07-18T00:00:00.000Z'
-- id: hackernews-40985609
-  title: 'Launch HN: Traceloop (YC W23) – Detecting LLM Hallucinations with OpenTelemetry'
-  summary: >-
-    Hey everyone, we are Nir and Gal from Traceloop (<a
-    href="https:&#x2F;&#x2F;www.traceloop.com">https:&#x2F;&#x2F;www.traceloop.com</a>). We help
-    teams understand when their LLM apps are failing or hal
-  details: >-
-    Hey everyone, we are Nir and Gal from Traceloop (<a
-    href="https:&#x2F;&#x2F;www.traceloop.com">https:&#x2F;&#x2F;www.traceloop.com</a>). We help
-    teams understand when their LLM apps are failing or hallucinating at scale. See a demo: <a
-    href="https:&#x2F;&#x2F;www.traceloop.com&#x2F;video">https:&#x2F;&#x2F;www.traceloop.com&#x2F;video</a>
-    or try it yourself at <a
-    href="https:&#x2F;&#x2F;www.traceloop.com&#x2F;docs&#x2F;demo">https:&#x2F;&#x2F;www.traceloop.com&#x2F;docs&#x2F;demo</a>.<p>When
-    moving your LLM app to production, significant scale makes it harder for engineers and data
-    scientists alike to understand when their LLM is hallucinating or returning malformed responses.
-    When you get to millions of calls to OpenAI a month, methods like “LLM as a judge” can’t work at
-    a reasonable cost or latency. So, what most people we talked to usually do is sample some
-    generations by hand, maybe for some specific important customers, and manually look for errors
-    or hallucinations.<p>Traceloop is a monitoring platform that detects when your LLM app fails.
-    Under the hood, we built real-time versions of known metrics like faithfulness, relevancy,
-    redundancy, and many others. These are loosely based on some well-known NLP metrics that work
-    well for LLM-generated texts. We correlate them with changes we detect in your system - like
-    updates to prompts or to the model you’re using - to detect regressions automatically.<p>Here
-    are some cool examples we’ve seen with our customers -<p>1. Applying our QA relevancy metric to
-    an entity extraction task, we managed to discover issues where the model was not extracting the
-    right entities (like an address instead of a person’s name); or returning random answers like
-    “I’m here! What can I help you with today?”.<p>2. Our soft-faithfulness metric was able to
-    detect cases in summarization tasks where a model was completely making up stuff that never
-    appeared in the original text.<p>One of the challenges we faced was figuring out how to collect
-    the data that we need from our customers&#x27; LLM apps. That’s where OpenTelemetry came in
-    handy. We built OpenLLMetry (<a
-    href="https:&#x2F;&#x2F;github.com&#x2F;traceloop&#x2F;openllmetry">https:&#x2F;&#x2F;github.com&#x2F;traceloop&#x2F;openllmetry</a>),
-    and announced it here almost a year ago. It standardized the use of OpenTelemetry to observe LLM
-    apps. We realized that the concepts of traces, spans, metrics, and logs that were standardized
-    with OpenTelemetry can easily extend to gen AI. We partnered with 20+ observability platforms to
-    make sure that OpenLLMetry becomes the standard for GenAI observability and that the data that
-    we collect can be sent to other platforms as well.<p>We plan to extend the metrics we provide to
-    support agents that use tools, vision models, and other amazing developments in our fast-paced
-    industry.<p>We invite you to give Traceloop a spin and are eager for your feedback! How do you
-    track and debug hallucinations? How much has that been an issue for you? What types of
-    hallucinations have you encountered?
-  url: https://news.ycombinator.com/item?id=40985609
-  source: hackernews
-  tags:
-    - author_GalKlm
-    - story_40985609
-    - launch_hn
-    - llm
-    - genai
-  score: 101
-  publishedAt: '2024-07-17T13:19:03Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: Prover-Verifier Games improve legibility of language model outputs
   summary: >-
