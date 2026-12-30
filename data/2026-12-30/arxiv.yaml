@@ -1,0 +1,278 @@
+- id: arxiv-2612.47153v1
+  title: Trojan Workers in Decentralized LLM Inference
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47153v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T18:47:22.000Z'
+- id: arxiv-2612.47121v1
+  title: >-
+    Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on
+    Language Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47121v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T18:27:29.000Z'
+- id: arxiv-2612.47103v1
+  title: Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47103v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T18:18:09.000Z'
+- id: arxiv-2612.47083v1
+  title: 'Rethinking Evaluation Awareness in LLMs: What are we Measuring?'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47083v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T18:08:07.000Z'
+- id: arxiv-2612.47078v1
+  title: >-
+    Shall be machined: A Framework for Reliable Generative AI over Industrial Governance
+    Documentation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47078v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-29T18:06:09.000Z'
+- id: arxiv-2612.47068v1
+  title: Toward Calibrating Mental Models of LLM-Infused Search through Onboarding
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47068v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T18:02:22.000Z'
+- id: arxiv-2612.47059v1
+  title: 'Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47059v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T17:56:38.000Z'
+- id: arxiv-2612.47046v1
+  title: 'DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47046v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T17:53:27.000Z'
+- id: arxiv-2612.47034v1
+  title: >-
+    LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A
+    Comparative Study of Four Instruction-Tuned Models
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.47034v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T17:47:39.000Z'
+- id: arxiv-2612.46986v1
+  title: 'TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46986v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T17:16:23.000Z'
+- id: arxiv-2612.46970v1
+  title: Self-improving AI successfully performs spine interventions
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46970v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T17:11:04.000Z'
+- id: arxiv-2612.46899v1
+  title: 'Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46899v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-29T16:31:57.000Z'
+- id: arxiv-2612.46885v1
+  title: The Ramsey number $R(C_4,C_4,K_4)$ is 20
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46885v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T16:20:32.000Z'
+- id: arxiv-2612.46877v1
+  title: Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46877v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T16:15:34.000Z'
+- id: arxiv-2612.46862v1
+  title: >-
+    LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification
+    in Equation Discovery
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46862v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T16:07:32.000Z'
+- id: arxiv-2612.46852v1
+  title: Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46852v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T16:01:27.000Z'
+- id: arxiv-2612.46805v1
+  title: Discovering explicit mechanics formulations with agentic AI
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46805v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-29T15:33:30.000Z'
+- id: arxiv-2612.46804v1
+  title: 'Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46804v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T15:33:28.000Z'
+- id: arxiv-2612.46789v1
+  title: 'AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46789v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T15:24:14.000Z'
+- id: arxiv-2612.46786v1
+  title: >-
+    Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization
+    Modeling
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46786v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T15:20:21.000Z'
+- id: arxiv-2612.46774v1
+  title: 'Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46774v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T15:13:22.000Z'
+- id: arxiv-2612.46772v1
+  title: A Deep Dive into Privileged Critics for Agentic RL
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46772v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-29T15:11:17.000Z'
+- id: arxiv-2612.46770v1
+  title: >-
+    Large language models reflect clinical relatedness and social stigma, not patient-perceived
+    illness control
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46770v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T15:09:42.000Z'
+- id: arxiv-2612.46765v1
+  title: >-
+    Investigating Memorization of Training Data in Large Language Models for Personalized Federated
+    Learning
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46765v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-29T15:08:02.000Z'
+- id: arxiv-2612.46736v1
+  title: 'FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.46736v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-29T14:54:13.000Z'
