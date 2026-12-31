@@ -1,0 +1,271 @@
+- id: arxiv-2612.49146v1
+  title: Agentic exploration of topological quantum matter
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49146v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-30T18:57:32.000Z'
+- id: arxiv-2612.49083v1
+  title: 'Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49083v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T18:41:28.000Z'
+- id: arxiv-2612.49062v1
+  title: Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49062v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T18:36:41.000Z'
+- id: arxiv-2612.49045v1
+  title: 'Video-as-Code: Compressing Videos into Executable Scene Programs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49045v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T18:27:02.000Z'
+- id: arxiv-2612.49042v1
+  title: Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49042v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-30T18:24:34.000Z'
+- id: arxiv-2612.48986v1
+  title: Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48986v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T17:56:21.000Z'
+- id: arxiv-2612.48971v1
+  title: >-
+    Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human
+    Agreement Ceiling on Public Benchmarks
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48971v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T17:51:07.000Z'
+- id: arxiv-2612.48956v1
+  title: Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48956v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T17:42:54.000Z'
+- id: arxiv-2612.48917v1
+  title: 'SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48917v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T17:26:34.000Z'
+- id: arxiv-2612.48887v1
+  title: What Must an Agent Remember to Undo Its Work?
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48887v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T17:10:46.000Z'
+- id: arxiv-2612.48808v1
+  title: 'NL2QConfig: Translating Non-Functional Requirements into Quantum Settings'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48808v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:37:25.000Z'
+- id: arxiv-2612.48804v1
+  title: Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48804v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T16:36:16.000Z'
+- id: arxiv-2612.48754v1
+  title: 'Beyond Shared Context: Infrastructuring Human-Agent Work'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48754v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:14:01.000Z'
+- id: arxiv-2612.48743v1
+  title: 'GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48743v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T16:09:42.000Z'
+- id: arxiv-2612.48731v1
+  title: 'VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48731v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:04:31.000Z'
+- id: arxiv-2612.48724v1
+  title: 'AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48724v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:02:44.000Z'
+- id: arxiv-2612.48712v1
+  title: >-
+    TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations
+    in Clinical Decision Support System
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48712v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T15:58:12.000Z'
+- id: arxiv-2612.48682v1
+  title: Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48682v1
+  source: arxiv
+  tags:
+    - arxiv
+    - genai
+  score: 0
+  publishedAt: '2026-12-30T15:41:48.000Z'
+- id: arxiv-2612.48677v1
+  title: >-
+    UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient
+    Recovery and Sampling
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48677v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T15:38:37.000Z'
+- id: arxiv-2612.48673v1
+  title: >-
+    "No Errors Found": Review Verdicts Shift the Threshold at Which Large Language Models Flag
+    Medical Errors
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48673v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T15:37:47.000Z'
+- id: arxiv-2612.48653v1
+  title: >-
+    Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module
+    Replacement in Robotics and Computer Vision
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48653v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T15:31:49.000Z'
+- id: arxiv-2612.48633v1
+  title: 'Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48633v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T15:23:16.000Z'
+- id: arxiv-2612.48565v1
+  title: 'Same Event, Different National Images: National Bias in LLM-Generated News'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48565v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T14:48:28.000Z'
+- id: arxiv-2612.48564v1
+  title: Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48564v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T14:48:27.000Z'
+- id: arxiv-2612.48563v1
+  title: Risk-Averse Counterfactual Decision-Making under Bandit Feedback
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48563v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T14:47:52.000Z'

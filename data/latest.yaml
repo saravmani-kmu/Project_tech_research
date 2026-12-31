@@ -342,7 +342,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 21709
+  score: 21725
 - id: huggingface-model-Lightricks/LTX-2.5
   title: Lightricks/LTX-2.5
   summary: image-to-video
@@ -384,7 +384,7 @@
     - arxiv:2601.03233
     - license:other
     - region:us
-  score: 18170
+  score: 18200
 - id: huggingface-model-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: text-to-image
@@ -404,7 +404,7 @@
     - endpoints_compatible
     - diffusers:FluxPipeline
     - region:us
-  score: 16480
+  score: 16487
 - id: huggingface-model-deepseek-ai/DeepSeek-R1
   title: deepseek-ai/DeepSeek-R1
   summary: text-generation
@@ -429,7 +429,7 @@
     - fp8
     - deploy:sagemaker
     - region:us
-  score: 13763
+  score: 13767
 - id: huggingface-model-Qwen/Qwen4-35B-A3B
   title: Qwen/Qwen4-35B-A3B
   summary: image-text-to-text
@@ -449,7 +449,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 12482
+  score: 12541
 - id: huggingface-model-moonshotai/Kimi-K3
   title: moonshotai/Kimi-K3
   summary: image-text-to-text
@@ -473,7 +473,7 @@
     - 8-bit
     - deploy:sagemaker
     - region:us
-  score: 11917
+  score: 11919
 - id: huggingface-model-facebook/sam3
   title: facebook/sam3
   summary: mask-generation
@@ -494,7 +494,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 9884
+  score: 9908
 - id: huggingface-model-meta-llama/Llama-3.1-8B-Instruct
   title: meta-llama/Llama-3.1-8B-Instruct
   summary: text-generation
@@ -533,7 +533,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 8596
+  score: 8599
 - id: huggingface-model-meta-llama/Meta-Llama-3-8B-Instruct
   title: meta-llama/Meta-Llama-3-8B-Instruct
   summary: text-generation
@@ -560,7 +560,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 8540
+  score: 8568
 - id: huggingface-model-stabilityai/stable-diffusion-xl-base-1.0
   title: stabilityai/stable-diffusion-xl-base-1.0
   summary: text-to-image
@@ -585,7 +585,7 @@
     - diffusers:StableDiffusionXLPipeline
     - deploy:sagemaker
     - region:us
-  score: 8529
+  score: 8532
 - id: huggingface-model-MiniMaxAI/MiniMax-H3
   title: MiniMaxAI/MiniMax-H3
   summary: image-text-to-video
@@ -622,7 +622,7 @@
     - nl
     - license:other
     - region:us
-  score: 7915
+  score: 7928
 - id: huggingface-model-hexgrad/Kokoro-82M
   title: hexgrad/Kokoro-82M
   summary: text-to-speech
@@ -642,7 +642,7 @@
     - doi:10.57967/hf/4329
     - license:apache-2.0
     - region:us
-  score: 7686
+  score: 7703
 - id: huggingface-model-Qwen/Qwen3.8-Flash-Next
   title: Qwen/Qwen3.8-Flash-Next
   summary: image-text-to-text
@@ -661,7 +661,7 @@
     - eval-results
     - endpoints_compatible
     - region:us
-  score: 7587
+  score: 7593
 - id: huggingface-model-black-forest-labs/FLUX.1-schnell
   title: black-forest-labs/FLUX.1-schnell
   summary: text-to-image
@@ -682,7 +682,7 @@
     - diffusers:FluxPipeline
     - deploy:sagemaker
     - region:us
-  score: 7270
+  score: 7274
 - id: huggingface-model-CompVis/stable-diffusion-v1-4
   title: CompVis/stable-diffusion-v1-4
   summary: text-to-image
@@ -708,7 +708,7 @@
     - endpoints_compatible
     - diffusers:StableDiffusionPipeline
     - region:us
-  score: 7072
+  score: 7073
 - id: huggingface-model-meta-llama/Meta-Llama-3-8B
   title: meta-llama/Meta-Llama-3-8B
   summary: text-generation
@@ -734,7 +734,7 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6781
+  score: 6782
 - id: huggingface-model-pyannote/speaker-diarization-community-1
   title: pyannote/speaker-diarization-community-1
   summary: automatic-speech-recognition
@@ -764,7 +764,7 @@
     - arxiv:2110.07058
     - license:cc-by-4.0
     - region:us
-  score: 6739
+  score: 6763
 - id: huggingface-model-openai/whisper-large-v3
   title: openai/whisper-large-v3
   summary: automatic-speech-recognition
@@ -892,7 +892,31 @@
     - endpoints_compatible
     - deploy:sagemaker
     - region:us
-  score: 6617
+  score: 6619
+- id: huggingface-model-black-forest-labs/flux-3-image-klein-comfy
+  title: black-forest-labs/flux-3-image-klein-comfy
+  summary: image-to-image
+  details: >-
+    Model · diffusion-single-file, comfyui, image-generation, image-editing, flux, flux-3,
+    black-forest-labs, image-to-image, en, base_model:black-forest-labs/flux-3-image-klein,
+    base_model:finetune:black-forest-labs/flux-3-image-klein, license:other, region:us
+  url: https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy
+  source: huggingface
+  tags:
+    - diffusion-single-file
+    - comfyui
+    - image-generation
+    - image-editing
+    - flux
+    - flux-3
+    - black-forest-labs
+    - image-to-image
+    - en
+    - base_model:black-forest-labs/flux-3-image-klein
+    - base_model:finetune:black-forest-labs/flux-3-image-klein
+    - license:other
+    - region:us
+  score: 6400
 - id: huggingface-model-pyannote/speaker-diarization-3.1
   title: pyannote/speaker-diarization-3.1
   summary: automatic-speech-recognition
@@ -921,31 +945,7 @@
     - license:mit
     - endpoints_compatible
     - region:us
-  score: 6370
-- id: huggingface-model-black-forest-labs/flux-3-image-klein-comfy
-  title: black-forest-labs/flux-3-image-klein-comfy
-  summary: image-to-image
-  details: >-
-    Model · diffusion-single-file, comfyui, image-generation, image-editing, flux, flux-3,
-    black-forest-labs, image-to-image, en, base_model:black-forest-labs/flux-3-image-klein,
-    base_model:finetune:black-forest-labs/flux-3-image-klein, license:other, region:us
-  url: https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy
-  source: huggingface
-  tags:
-    - diffusion-single-file
-    - comfyui
-    - image-generation
-    - image-editing
-    - flux
-    - flux-3
-    - black-forest-labs
-    - image-to-image
-    - en
-    - base_model:black-forest-labs/flux-3-image-klein
-    - base_model:finetune:black-forest-labs/flux-3-image-klein
-    - license:other
-    - region:us
-  score: 6366
+  score: 6374
 - id: huggingface-model-unsloth/Qwen3.8-27B-GGUF
   title: unsloth/Qwen3.8-27B-GGUF
   summary: gguf, qwen3_5, unsloth
@@ -967,7 +967,7 @@
     - region:us
     - imatrix
     - conversational
-  score: 6284
+  score: 6285
 - id: huggingface-model-deepseek-ai/DeepSeek-V4.1-Flash-1017
   title: deepseek-ai/DeepSeek-V4.1-Flash-1017
   summary: image-text-to-text
@@ -993,7 +993,7 @@
     - deploy:sagemaker
     - region:us
     - azure
-  score: 6120
+  score: 6121
 - id: huggingface-model-sentence-transformers/all-MiniLM-L6-v2
   title: sentence-transformers/all-MiniLM-L6-v2
   summary: sentence-similarity
@@ -1061,7 +1061,7 @@
     - deploy:azure
     - region:us
     - azure
-  score: 6024
+  score: 6026
 - id: huggingface-model-convaiinnovations/laya
   title: convaiinnovations/laya
   summary: text-classification
@@ -1117,7 +1117,7 @@
     - base_model:quantized:Qwen/Qwen-Image-2.1-Turbo
     - license:other
     - region:us
-  score: 5808
+  score: 5810
 - id: huggingface-space-enzostvs/deepsite
   title: enzostvs/deepsite
   summary: docker, region:us
@@ -1127,7 +1127,7 @@
   tags:
     - docker
     - region:us
-  score: 16560
+  score: 16562
 - id: huggingface-space-open-llm-leaderboard/open_llm_leaderboard
   title: open-llm-leaderboard/open_llm_leaderboard
   summary: docker, leaderboard, modality:text
@@ -1147,7 +1147,7 @@
     - eval:math
     - region:us
     - llm
-  score: 14194
+  score: 14197
 - id: huggingface-space-jbilcke-hf/ai-comic-factory
   title: jbilcke-hf/ai-comic-factory
   summary: docker, region:us
@@ -1157,7 +1157,7 @@
   tags:
     - docker
     - region:us
-  score: 11382
+  score: 11383
 - id: huggingface-space-Kwai-Kolors/Kolors-Virtual-Try-On
   title: Kwai-Kolors/Kolors-Virtual-Try-On
   summary: gradio, region:us
@@ -1167,7 +1167,7 @@
   tags:
     - gradio
     - region:us
-  score: 10250
+  score: 10251
 - id: huggingface-space-black-forest-labs/FLUX.1-dev
   title: black-forest-labs/FLUX.1-dev
   summary: gradio, region:us
@@ -1188,7 +1188,7 @@
     - docker
     - leaderboard
     - region:us
-  score: 7842
+  score: 7843
 - id: huggingface-space-dalle-mini/dalle-mini
   title: dalle-mini/dalle-mini
   summary: static, region:us
@@ -1198,7 +1198,7 @@
   tags:
     - static
     - region:us
-  score: 5772
+  score: 5773
 - id: huggingface-space-AP123/IllusionDiffusion
   title: AP123/IllusionDiffusion
   summary: gradio, region:us
@@ -1208,7 +1208,7 @@
   tags:
     - gradio
     - region:us
-  score: 5475
+  score: 5478
 - id: huggingface-space-black-forest-labs/FLUX.1-schnell
   title: black-forest-labs/FLUX.1-schnell
   summary: gradio, region:us
@@ -1218,7 +1218,7 @@
   tags:
     - gradio
     - region:us
-  score: 5202
+  score: 5203
 - id: huggingface-space-facebook/MusicGen
   title: facebook/MusicGen
   summary: gradio, music generation, language models
@@ -1232,7 +1232,7 @@
     - LLMs
     - region:us
     - llm
-  score: 5138
+  score: 5139
 - id: huggingface-space-lmarena-ai/arena-leaderboard
   title: lmarena-ai/arena-leaderboard
   summary: static, leaderboard, region:us
@@ -1243,7 +1243,7 @@
     - static
     - leaderboard
     - region:us
-  score: 5076
+  score: 5077
 - id: huggingface-space-microsoft/TRELLIS
   title: microsoft/TRELLIS
   summary: gradio, region:us
@@ -1263,7 +1263,7 @@
   tags:
     - gradio
     - region:us
-  score: 4315
+  score: 4316
 - id: huggingface-space-nanotron/ultrascale-playbook
   title: nanotron/ultrascale-playbook
   summary: static, region:us
@@ -1284,7 +1284,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 4118
+  score: 4120
 - id: huggingface-space-mrfakename/Z-Image-Turbo
   title: mrfakename/Z-Image-Turbo
   summary: gradio, mcp-server, region:us
@@ -1295,7 +1295,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3941
+  score: 3944
 - id: huggingface-space-KlingTeam/LivePortrait
   title: KlingTeam/LivePortrait
   summary: gradio, Multimodal, Motion control
@@ -1314,7 +1314,7 @@
     - LLMs
     - region:us
     - llm
-  score: 3841
+  score: 3843
 - id: huggingface-space-InstantX/InstantID
   title: InstantX/InstantID
   summary: gradio, region:us
@@ -1324,7 +1324,7 @@
   tags:
     - gradio
     - region:us
-  score: 3677
+  score: 3678
 - id: huggingface-space-hexgrad/Kokoro-TTS
   title: hexgrad/Kokoro-TTS
   summary: gradio, region:us
@@ -1334,7 +1334,7 @@
   tags:
     - gradio
     - region:us
-  score: 3630
+  score: 3631
 - id: huggingface-space-HuggingFaceTB/smol-training-playbook
   title: HuggingFaceTB/smol-training-playbook
   summary: docker, research-article-template, research paper
@@ -1350,7 +1350,7 @@
     - scientific paper
     - data visualization
     - region:us
-  score: 3625
+  score: 3629
 - id: huggingface-space-tencent/Hunyuan3D-2
   title: tencent/Hunyuan3D-2
   summary: gradio, region:us
@@ -1360,7 +1360,7 @@
   tags:
     - gradio
     - region:us
-  score: 3512
+  score: 3516
 - id: huggingface-space-r3gm/wan2-2-fp8da-aoti-preview
   title: r3gm/wan2-2-fp8da-aoti-preview
   summary: gradio, mcp-server, region:us
@@ -1371,7 +1371,7 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3397
+  score: 3398
 - id: huggingface-space-akhaliq/anycoder
   title: akhaliq/anycoder
   summary: docker, region:us
@@ -1381,7 +1381,7 @@
   tags:
     - docker
     - region:us
-  score: 3341
+  score: 3342
 - id: huggingface-space-selfit-camera/Omni-Image-Editor
   title: selfit-camera/Omni-Image-Editor
   summary: gradio, region:us
@@ -1402,285 +1402,278 @@
     - gradio
     - mcp-server
     - region:us
-  score: 3034
-- id: arxiv-2612.47153v1
-  title: Trojan Workers in Decentralized LLM Inference
+  score: 3036
+- id: arxiv-2612.49146v1
+  title: Agentic exploration of topological quantum matter
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.47153v1
+  url: http://arxiv.org/abs/2612.49146v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-30T18:57:32.000Z'
+- id: arxiv-2612.49083v1
+  title: 'Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49083v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T18:41:28.000Z'
+- id: arxiv-2612.49062v1
+  title: Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49062v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T18:36:41.000Z'
+- id: arxiv-2612.49045v1
+  title: 'Video-as-Code: Compressing Videos into Executable Scene Programs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49045v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T18:27:02.000Z'
+- id: arxiv-2612.49042v1
+  title: Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.49042v1
+  source: arxiv
+  tags:
+    - arxiv
+    - agentic-ai
+  score: 0
+  publishedAt: '2026-12-30T18:24:34.000Z'
+- id: arxiv-2612.48986v1
+  title: Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48986v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-29T18:47:22.000Z'
-- id: arxiv-2612.47121v1
+  publishedAt: '2026-12-30T17:56:21.000Z'
+- id: arxiv-2612.48971v1
   title: >-
-    Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on
-    Language Models
+    Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human
+    Agreement Ceiling on Public Benchmarks
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.47121v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T18:27:29.000Z'
-- id: arxiv-2612.47103v1
-  title: Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.47103v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T18:18:09.000Z'
-- id: arxiv-2612.47083v1
-  title: 'Rethinking Evaluation Awareness in LLMs: What are we Measuring?'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.47083v1
+  url: http://arxiv.org/abs/2612.48971v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-29T18:08:07.000Z'
-- id: arxiv-2612.47078v1
-  title: >-
-    Shall be machined: A Framework for Reliable Generative AI over Industrial Governance
-    Documentation
+  publishedAt: '2026-12-30T17:51:07.000Z'
+- id: arxiv-2612.48956v1
+  title: Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.47078v1
+  url: http://arxiv.org/abs/2612.48956v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T17:42:54.000Z'
+- id: arxiv-2612.48917v1
+  title: 'SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48917v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T17:26:34.000Z'
+- id: arxiv-2612.48887v1
+  title: What Must an Agent Remember to Undo Its Work?
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48887v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T17:10:46.000Z'
+- id: arxiv-2612.48808v1
+  title: 'NL2QConfig: Translating Non-Functional Requirements into Quantum Settings'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48808v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:37:25.000Z'
+- id: arxiv-2612.48804v1
+  title: Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48804v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T16:36:16.000Z'
+- id: arxiv-2612.48754v1
+  title: 'Beyond Shared Context: Infrastructuring Human-Agent Work'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48754v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:14:01.000Z'
+- id: arxiv-2612.48743v1
+  title: 'GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48743v1
+  source: arxiv
+  tags:
+    - arxiv
+    - llm
+  score: 0
+  publishedAt: '2026-12-30T16:09:42.000Z'
+- id: arxiv-2612.48731v1
+  title: 'VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48731v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:04:31.000Z'
+- id: arxiv-2612.48724v1
+  title: 'AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48724v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T16:02:44.000Z'
+- id: arxiv-2612.48712v1
+  title: >-
+    TRIAGE: Trustworthy Retrieval-based Interpretability with Abstention for Grounded Explanations
+    in Clinical Decision Support System
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48712v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T15:58:12.000Z'
+- id: arxiv-2612.48682v1
+  title: Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48682v1
   source: arxiv
   tags:
     - arxiv
     - genai
   score: 0
-  publishedAt: '2026-12-29T18:06:09.000Z'
-- id: arxiv-2612.47068v1
-  title: Toward Calibrating Mental Models of LLM-Infused Search through Onboarding
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.47068v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-29T18:02:22.000Z'
-- id: arxiv-2612.47059v1
-  title: 'Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.47059v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T17:56:38.000Z'
-- id: arxiv-2612.47046v1
-  title: 'DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.47046v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-29T17:53:27.000Z'
-- id: arxiv-2612.47034v1
+  publishedAt: '2026-12-30T15:41:48.000Z'
+- id: arxiv-2612.48677v1
   title: >-
-    LoRA Fine-Tuning of Small Language Models for CWE-Aware Software Vulnerability Detection: A
-    Comparative Study of Four Instruction-Tuned Models
+    UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient
+    Recovery and Sampling
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.47034v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T17:47:39.000Z'
-- id: arxiv-2612.46986v1
-  title: 'TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46986v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T17:16:23.000Z'
-- id: arxiv-2612.46970v1
-  title: Self-improving AI successfully performs spine interventions
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46970v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T17:11:04.000Z'
-- id: arxiv-2612.46899v1
-  title: 'Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46899v1
-  source: arxiv
-  tags:
-    - arxiv
-    - agentic-ai
-  score: 0
-  publishedAt: '2026-12-29T16:31:57.000Z'
-- id: arxiv-2612.46885v1
-  title: The Ramsey number $R(C_4,C_4,K_4)$ is 20
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46885v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T16:20:32.000Z'
-- id: arxiv-2612.46877v1
-  title: Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46877v1
+  url: http://arxiv.org/abs/2612.48677v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-29T16:15:34.000Z'
-- id: arxiv-2612.46862v1
+  publishedAt: '2026-12-30T15:38:37.000Z'
+- id: arxiv-2612.48673v1
   title: >-
-    LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification
-    in Equation Discovery
+    "No Errors Found": Review Verdicts Shift the Threshold at Which Large Language Models Flag
+    Medical Errors
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.46862v1
+  url: http://arxiv.org/abs/2612.48673v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-29T16:07:32.000Z'
-- id: arxiv-2612.46852v1
-  title: Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46852v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-29T16:01:27.000Z'
-- id: arxiv-2612.46805v1
-  title: Discovering explicit mechanics formulations with agentic AI
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46805v1
-  source: arxiv
-  tags:
-    - arxiv
-    - agentic-ai
-  score: 0
-  publishedAt: '2026-12-29T15:33:30.000Z'
-- id: arxiv-2612.46804v1
-  title: 'Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46804v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T15:33:28.000Z'
-- id: arxiv-2612.46789v1
-  title: 'AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46789v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T15:24:14.000Z'
-- id: arxiv-2612.46786v1
+  publishedAt: '2026-12-30T15:37:47.000Z'
+- id: arxiv-2612.48653v1
   title: >-
-    Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization
-    Modeling
+    Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module
+    Replacement in Robotics and Computer Vision
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.46786v1
+  url: http://arxiv.org/abs/2612.48653v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T15:31:49.000Z'
+- id: arxiv-2612.48633v1
+  title: 'Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48633v1
+  source: arxiv
+  tags:
+    - arxiv
+  score: 0
+  publishedAt: '2026-12-30T15:23:16.000Z'
+- id: arxiv-2612.48565v1
+  title: 'Same Event, Different National Images: National Bias in LLM-Generated News'
+  summary: ''
+  details: ''
+  url: http://arxiv.org/abs/2612.48565v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-29T15:20:21.000Z'
-- id: arxiv-2612.46774v1
-  title: 'Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations'
+  publishedAt: '2026-12-30T14:48:28.000Z'
+- id: arxiv-2612.48564v1
+  title: Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.46774v1
-  source: arxiv
-  tags:
-    - arxiv
-  score: 0
-  publishedAt: '2026-12-29T15:13:22.000Z'
-- id: arxiv-2612.46772v1
-  title: A Deep Dive into Privileged Critics for Agentic RL
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46772v1
-  source: arxiv
-  tags:
-    - arxiv
-    - agentic-ai
-  score: 0
-  publishedAt: '2026-12-29T15:11:17.000Z'
-- id: arxiv-2612.46770v1
-  title: >-
-    Large language models reflect clinical relatedness and social stigma, not patient-perceived
-    illness control
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46770v1
+  url: http://arxiv.org/abs/2612.48564v1
   source: arxiv
   tags:
     - arxiv
     - llm
   score: 0
-  publishedAt: '2026-12-29T15:09:42.000Z'
-- id: arxiv-2612.46765v1
-  title: >-
-    Investigating Memorization of Training Data in Large Language Models for Personalized Federated
-    Learning
+  publishedAt: '2026-12-30T14:48:27.000Z'
+- id: arxiv-2612.48563v1
+  title: Risk-Averse Counterfactual Decision-Making under Bandit Feedback
   summary: ''
   details: ''
-  url: http://arxiv.org/abs/2612.46765v1
-  source: arxiv
-  tags:
-    - arxiv
-    - llm
-  score: 0
-  publishedAt: '2026-12-29T15:08:02.000Z'
-- id: arxiv-2612.46736v1
-  title: 'FlipBack: Self-Cued Back-and-Forth Reading for Long-Context Understanding'
-  summary: ''
-  details: ''
-  url: http://arxiv.org/abs/2612.46736v1
+  url: http://arxiv.org/abs/2612.48563v1
   source: arxiv
   tags:
     - arxiv
   score: 0
-  publishedAt: '2026-12-29T14:54:13.000Z'
+  publishedAt: '2026-12-30T14:47:52.000Z'
 - id: rss-OpenAI-aHR0cHM6Ly9vcGVuYWkuY29t
   title: PerfectTed is making AI everyone’s advantage
   summary: >-
